@@ -1,4 +1,5 @@
 import { phrases, siteFacts } from './site-facts';
+import { longtailArticles } from './longtailArticles';
 
 export interface BlogArticle {
   slug: string;
@@ -16,6 +17,7 @@ export interface BlogArticle {
     bullets?: string[];
     steps?: string[];
     links?: { href: string; label: string }[];
+    table?: { headers: string[]; rows: string[][] };
   }[];
   faqs: { question: string; answer: string }[];
   clusterPage: { href: string; label: string; anchor: string };
@@ -735,6 +737,7 @@ export const blogArticles: BlogArticle[] = [
       { href: '/qr-code-loyalty-program/', label: 'QR code loyalty program' },
     ],
   },
+  ...longtailArticles,
 ];
 
 export function getBlogArticle(slug: string): BlogArticle | undefined {

@@ -113,6 +113,20 @@ if (article.namedVendors) {
           <div class="glass-card reveal" style="margin-bottom:1.5rem;">
             <h2 class="feature-card__title" style="font-size:1.25rem;">{s.heading}</h2>
             {s.body && <p class="feature-card__desc" style="margin-top:0.5rem; font-size:1rem;">{s.body}</p>}
+            {s.table && (
+              <div style="margin-top:0.75rem; overflow-x:auto;">
+                <table class="comparison-table">
+                  <thead>
+                    <tr>{s.table.headers.map((h) => <th>{h}</th>)}</tr>
+                  </thead>
+                  <tbody>
+                    {s.table.rows.map((row) => (
+                      <tr>{row.map((c) => <td>{c}</td>)}</tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            )}
             <SectionList bullets={s.bullets} steps={s.steps} />
             {s.links && (
               <p style="margin-top:0.75rem;">

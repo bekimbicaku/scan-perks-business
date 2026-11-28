@@ -1,0 +1,255 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import Nav from '../../../components/Nav.astro';
+import Footer from '../../../components/Footer.astro';
+import AppCta from '../../../components/AppCta.astro';
+import { phrases } from '../../../data/site-facts';
+
+const path = '/tools/printable-stamp-card/';
+---
+
+<BaseLayout
+  title="Free Printable Stamp Card for Cafes and Pubs | Scan Perks"
+  description="Type your venue name, reward and stamp count, then print ten loyalty stamp cards on one sheet. Free, no sign-up, works on A4 and Letter."
+  path={path}
+  breadcrumbs={[
+    { name: 'Home', path: '/' },
+    { name: 'Printable stamp card', path },
+  ]}
+>
+  <Nav pageId="home" />
+
+  <section class="page-hero no-print">
+    <div class="container reveal">
+      <span class="section__label">Free tool</span>
+      <h1 class="page-hero__title">Free printable stamp card</h1>
+      <p class="page-hero__desc">
+        Type your venue name, the reward and how many stamps it takes. Print ten cards on one sheet, cut them, and start today. No sign-up.
+      </p>
+      <div class="hero__actions" style="justify-content:center; margin-top:1.5rem;">
+        <a href="/blog/how-many-stamps-for-a-free-coffee/" class="btn btn--glass btn--lg">How many stamps?</a>
+        <a href="/tools/stamp-card-cost/" class="btn btn--glass btn--lg">Stamp card cost</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--sm tool-section">
+    <div class="container">
+      <div class="glass-card contact-form no-print">
+        <div class="form-group">
+          <label for="card-venue">Venue name</label>
+          <input id="card-venue" type="text" autocomplete="organization" placeholder="Your venue" />
+        </div>
+        <div class="form-group">
+          <label for="card-reward">Reward</label>
+          <input id="card-reward" type="text" placeholder="Free coffee of your choice" />
+        </div>
+        <div class="form-group">
+          <label for="card-count">Stamps needed (4 to 12)</label>
+          <input id="card-count" type="number" min="4" max="12" value="8" inputmode="numeric" />
+        </div>
+        <button type="button" class="btn btn--glass" id="print-cards">Print ten cards</button>
+        <p class="tool-note">
+          Set the page to 100% scale, not "fit to page". Each card prints at about 3.5 by 2 inches (89 by 51 mm). Stamp each circle with a rubber stamp or a pen.
+        </p>
+      </div>
+
+      <div class="sheet" id="sheet">
+        <div class="punch-card">
+          <p class="punch-card__name is-empty">Your venue</p>
+          <p class="punch-card__reward is-empty">Your reward</p>
+          <div class="punch-card__dots"><span class="punch-card__dot">1</span><span class="punch-card__dot">2</span><span class="punch-card__dot">3</span><span class="punch-card__dot">4</span><span class="punch-card__dot">5</span><span class="punch-card__dot">6</span><span class="punch-card__dot">7</span><span class="punch-card__dot">8</span></div>
+          <p class="punch-card__foot">One stamp per visit. Ask at the counter.</p>
+        </div>
+        <div class="punch-card">
+          <p class="punch-card__name is-empty">Your venue</p>
+          <p class="punch-card__reward is-empty">Your reward</p>
+          <div class="punch-card__dots"><span class="punch-card__dot">1</span><span class="punch-card__dot">2</span><span class="punch-card__dot">3</span><span class="punch-card__dot">4</span><span class="punch-card__dot">5</span><span class="punch-card__dot">6</span><span class="punch-card__dot">7</span><span class="punch-card__dot">8</span></div>
+          <p class="punch-card__foot">One stamp per visit. Ask at the counter.</p>
+        </div>
+        <div class="punch-card">
+          <p class="punch-card__name is-empty">Your venue</p>
+          <p class="punch-card__reward is-empty">Your reward</p>
+          <div class="punch-card__dots"><span class="punch-card__dot">1</span><span class="punch-card__dot">2</span><span class="punch-card__dot">3</span><span class="punch-card__dot">4</span><span class="punch-card__dot">5</span><span class="punch-card__dot">6</span><span class="punch-card__dot">7</span><span class="punch-card__dot">8</span></div>
+          <p class="punch-card__foot">One stamp per visit. Ask at the counter.</p>
+        </div>
+        <div class="punch-card">
+          <p class="punch-card__name is-empty">Your venue</p>
+          <p class="punch-card__reward is-empty">Your reward</p>
+          <div class="punch-card__dots"><span class="punch-card__dot">1</span><span class="punch-card__dot">2</span><span class="punch-card__dot">3</span><span class="punch-card__dot">4</span><span class="punch-card__dot">5</span><span class="punch-card__dot">6</span><span class="punch-card__dot">7</span><span class="punch-card__dot">8</span></div>
+          <p class="punch-card__foot">One stamp per visit. Ask at the counter.</p>
+        </div>
+        <div class="punch-card">
+          <p class="punch-card__name is-empty">Your venue</p>
+          <p class="punch-card__reward is-empty">Your reward</p>
+          <div class="punch-card__dots"><span class="punch-card__dot">1</span><span class="punch-card__dot">2</span><span class="punch-card__dot">3</span><span class="punch-card__dot">4</span><span class="punch-card__dot">5</span><span class="punch-card__dot">6</span><span class="punch-card__dot">7</span><span class="punch-card__dot">8</span></div>
+          <p class="punch-card__foot">One stamp per visit. Ask at the counter.</p>
+        </div>
+        <div class="punch-card">
+          <p class="punch-card__name is-empty">Your venue</p>
+          <p class="punch-card__reward is-empty">Your reward</p>
+          <div class="punch-card__dots"><span class="punch-card__dot">1</span><span class="punch-card__dot">2</span><span class="punch-card__dot">3</span><span class="punch-card__dot">4</span><span class="punch-card__dot">5</span><span class="punch-card__dot">6</span><span class="punch-card__dot">7</span><span class="punch-card__dot">8</span></div>
+          <p class="punch-card__foot">One stamp per visit. Ask at the counter.</p>
+        </div>
+        <div class="punch-card">
+          <p class="punch-card__name is-empty">Your venue</p>
+          <p class="punch-card__reward is-empty">Your reward</p>
+          <div class="punch-card__dots"><span class="punch-card__dot">1</span><span class="punch-card__dot">2</span><span class="punch-card__dot">3</span><span class="punch-card__dot">4</span><span class="punch-card__dot">5</span><span class="punch-card__dot">6</span><span class="punch-card__dot">7</span><span class="punch-card__dot">8</span></div>
+          <p class="punch-card__foot">One stamp per visit. Ask at the counter.</p>
+        </div>
+        <div class="punch-card">
+          <p class="punch-card__name is-empty">Your venue</p>
+          <p class="punch-card__reward is-empty">Your reward</p>
+          <div class="punch-card__dots"><span class="punch-card__dot">1</span><span class="punch-card__dot">2</span><span class="punch-card__dot">3</span><span class="punch-card__dot">4</span><span class="punch-card__dot">5</span><span class="punch-card__dot">6</span><span class="punch-card__dot">7</span><span class="punch-card__dot">8</span></div>
+          <p class="punch-card__foot">One stamp per visit. Ask at the counter.</p>
+        </div>
+        <div class="punch-card">
+          <p class="punch-card__name is-empty">Your venue</p>
+          <p class="punch-card__reward is-empty">Your reward</p>
+          <div class="punch-card__dots"><span class="punch-card__dot">1</span><span class="punch-card__dot">2</span><span class="punch-card__dot">3</span><span class="punch-card__dot">4</span><span class="punch-card__dot">5</span><span class="punch-card__dot">6</span><span class="punch-card__dot">7</span><span class="punch-card__dot">8</span></div>
+          <p class="punch-card__foot">One stamp per visit. Ask at the counter.</p>
+        </div>
+        <div class="punch-card">
+          <p class="punch-card__name is-empty">Your venue</p>
+          <p class="punch-card__reward is-empty">Your reward</p>
+          <div class="punch-card__dots"><span class="punch-card__dot">1</span><span class="punch-card__dot">2</span><span class="punch-card__dot">3</span><span class="punch-card__dot">4</span><span class="punch-card__dot">5</span><span class="punch-card__dot">6</span><span class="punch-card__dot">7</span><span class="punch-card__dot">8</span></div>
+          <p class="punch-card__foot">One stamp per visit. Ask at the counter.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="container no-print tool-cta">
+      <p>
+        Paper cards get lost and show you nothing about who your regulars are. If you would rather run it on phones,
+        <a href="/cafe-loyalty-app/">Scan Perks</a> is a stamp card in a free app: {phrases.en.starterPerMonth} after a {phrases.en.trial}, {phrases.en.noCard}.
+      </p>
+      <AppCta class="btn btn--primary btn--lg" position="after-tool">Start free trial</AppCta>
+      <p><a href="/blog/paper-punch-card-vs-digital-stamp-card-coffee-shop/">Paper punch card vs digital stamp card</a></p>
+    </div>
+  </section>
+
+  <Footer />
+  <script is:inline src="/js/printable-card.js" defer></script>
+</BaseLayout>
+
+<style>
+  .tool-note {
+    margin-top: 1rem;
+    color: var(--text-secondary);
+    font-size: 0.95rem;
+  }
+
+  .sheet {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 1rem;
+    margin-top: 2rem;
+  }
+
+  .punch-card {
+    background: #fff;
+    color: #0f172a;
+    border: 1px dashed #94a3b8;
+    border-radius: 6px;
+    padding: 0.6rem 0.75rem;
+    aspect-ratio: 3.5 / 2;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    overflow: hidden;
+  }
+
+  .punch-card__name {
+    font-size: 1.05rem;
+    font-weight: 800;
+    line-height: 1.15;
+    overflow-wrap: anywhere;
+  }
+
+  .punch-card__reward {
+    font-size: 0.8rem;
+    line-height: 1.25;
+    overflow-wrap: anywhere;
+  }
+
+  .punch-card__name.is-empty,
+  .punch-card__reward.is-empty {
+    color: #64748b;
+  }
+
+  .punch-card__dots {
+    display: grid;
+    grid-template-columns: repeat(4, 0.4in);
+    gap: 0.08in;
+    justify-content: start;
+  }
+
+  .punch-card__dots :global(.punch-card__dot) {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 0.4in;
+    height: 0.4in;
+    border: 1.5px solid #0f172a;
+    border-radius: 50%;
+    font-size: 0.6rem;
+    color: #94a3b8;
+  }
+
+  .punch-card__foot {
+    font-size: 0.6rem;
+    color: #475569;
+  }
+
+  .tool-cta {
+    margin-top: 2.5rem;
+    text-align: center;
+  }
+
+  .tool-cta p {
+    margin: 0.75rem auto;
+    max-width: 640px;
+    color: var(--text-secondary);
+  }
+
+  .tool-cta a {
+    color: var(--cyan-400);
+    font-weight: 600;
+  }
+
+  @media print {
+    :global(body) {
+      background: #fff !important;
+    }
+
+    :global(.bg-canvas),
+    :global(.nav),
+    :global(.nav__mobile),
+    :global(.footer) {
+      display: none !important;
+    }
+
+    .no-print {
+      display: none !important;
+    }
+
+    .tool-section {
+      padding: 0;
+    }
+
+    .sheet {
+      display: grid;
+      grid-template-columns: repeat(2, 3.5in);
+      grid-auto-rows: 2in;
+      gap: 0;
+      margin: 0 auto;
+      width: 7in;
+    }
+
+    .punch-card {
+      aspect-ratio: auto;
+      border-radius: 0;
+      break-inside: avoid;
+    }
+  }
+</style>

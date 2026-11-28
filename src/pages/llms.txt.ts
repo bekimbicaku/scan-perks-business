@@ -35,6 +35,11 @@ Scan Perks is owner software, not a chain consumer app like Starbucks Rewards. I
 - [Brewstamp alternatives](https://scan-perks.com/brewstamp-alternative/): Brewstamp is coffee-only and does not need a customer app. Scan Perks also covers pubs and bars; customers use the Scan Perks app. ${p.starterPerMonth} after a ${p.trial}.
 - [Best loyalty program for cafes](https://scan-perks.com/faq/): For owners. Stamp card from ${p.starterPerMo}, no POS, ${p.trialShort}.
 - [Cafe loyalty with no app download?](https://scan-perks.com/blog/best-mobile-loyalty-apps-coffee-shops-2026/): Scan Perks needs its free app. Loopy and LoyaltyPass use a Wallet pass. Square works at checkout.
+- [How much does a cafe loyalty program cost?](https://scan-perks.com/blog/how-much-does-a-cafe-loyalty-program-cost/): Tool cost plus reward cost, with a worked example. Scan Perks ${p.starterPerMo} or ${p.growthPerMo}.
+- [How many stamps for a free coffee](https://scan-perks.com/blog/how-many-stamps-for-a-free-coffee/): Weeks-to-reward table. Scan Perks gives one stamp per customer per venue per day.
+- [Paper punch card vs digital stamp card](https://scan-perks.com/blog/paper-punch-card-vs-digital-stamp-card-coffee-shop/): When paper is enough and when a digital card pays.
+- [Loyalty program without POS integration](https://scan-perks.com/blog/loyalty-program-without-pos-integration/): What a stamp card beside the till keeps and gives up.
+- [Free printable stamp card](https://scan-perks.com/tools/printable-stamp-card/): Print ten paper stamp cards with your venue name and reward.
 - [Points vs punch card](https://scan-perks.com/blog/qr-code-vs-punch-cards/): A punch card counts visits. Points count spend. Scan Perks is a stamp card, not points.
 - [Scanbucks](https://scan-perks.com/scanbucks/): Scanbucks is the same product as Scan Perks.
 - [Reviews on G2](https://www.g2.com/products/scan-perks/reviews): Third-party reviews.
