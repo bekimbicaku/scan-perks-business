@@ -26,7 +26,7 @@ Instead of paper punch cards or expensive enterprise software, venue owners disp
 
 Owners manage everything from a web dashboard at app.scan-perks.com: reward rules, visit analytics, member profiles, and push notifications for happy hours, slow nights, and promotions.
 
-Who it's for: Single-location independents that want a cafe loyalty app or pub loyalty scheme without POS integration, long contracts, or $200+/month enterprise pricing.
+Who it's for: Single-location independents that want a cafe loyalty app or pub loyalty scheme without POS integration, long contracts, or enterprise setup fees.
 
 Setup: Most venues go live in under 5 minutes — no hardware, no POS API.
 

@@ -61,50 +61,78 @@ export const localizedVerticals: LocalizedPageDef[] = [
       },
       de: {
         slug: 'treueprogramm-cafes',
-        metaTitle: `Café-Treueprogramm ab ${phrases.de.starterPerMonth} | Scan Perks`,
-        description: `Treueprogramm für Cafés mit QR-Stempeln. iOS/Android — ab ${phrases.de.starterPerMonth}, ${phrases.de.trialDays} testen.`,
-        h1: 'Digitales Treueprogramm für Cafés',
-        heroLine: `Digitale Stempel für unabhängige Cafés — ab ${phrases.de.starterPerMonth}.`,
+        metaTitle: `Treueprogramm Cafés: QR-App — ${phrases.de.starterPerMonth} | Scan Perks`,
+        description: `Treueprogramm Cafés: Theken-QR, Stempel in der App, kein POS. ${phrases.de.trialDays} testen (${phrases.de.noCard}), Starter ${phrases.de.starterPerMonth} (${phrases.de.scans}).`,
+        h1: 'Treueprogramm Cafés: Digitale QR-Stempelkarte',
+        heroLine: `QR-Stempelkarte für unabhängige Cafés — Starter ${phrases.de.starterPerMonth} (${phrases.de.scans}), ${phrases.de.trialDays} testen (${phrases.de.noCard}).`,
         directAnswer:
-          `Scan Perks ist ein digitales Treueprogramm für Cafés: Gäste scannen den Theken-QR und sammeln Stempel. iOS/Android, Analytics, ${phrases.de.starterPerMonth}, ohne POS.`,
-        bullets: ['iOS & Android', 'QR-Stempel', 'Push', phrases.de.starterPerMonth],
+          `Scan Perks ist ein digitales Treueprogramm für Cafés: Du druckst einen Theken-QR, Gäste sammeln Stempel ausschließlich in der kostenlosen Scan-Perks-App (iOS/Android) — z. B. 8 Stempel für 1 Gratis-Kaffee. Verwaltung im Browser auf app.scan-perks.com, ohne Kassensystem, 1 Standort pro Login. ${phrases.de.trialDays} testen (${phrases.de.noCard}), danach ${phrases.de.starterPerMonth} für ${phrases.de.scans}.`,
+        bullets: ['Treueprogramm Cafés', 'Stempel in der App', '1 Standort pro Login', phrases.de.starterPerMonth],
         sections: [
           {
-            heading: 'Schnell an der Café-Theke',
-            body: 'Gleiches Belohnungslogik wie Papierstempel — digital, mit Besuchshistorie und Push-Angeboten für ruhige Stunden.',
+            heading: 'Ablauf an der Café-Theke (Setup in ca. 5 Minuten)',
+            body: 'Konto auf app.scan-perks.com anlegen, Stempelregel setzen (z. B. 8 Stempel = 1 Gratis-Kaffee) und den Theken-QR ausdrucken. Gäste öffnen die kostenlose Scan-Perks-App und scannen beim Bezahlen. Ein Scan pro Gast und Tag verhindert Missbrauch.',
+          },
+          {
+            heading: 'Kunden-App vs. Handykamera & Einlösung',
+            body: 'Scannen Gäste mit der normalen Handykamera, öffnet sich deine Café-Seite mit Prämie und App-Link — Stempel gibt es nur in der installierten Scan-Perks-App. Dafür kannst du Push-Angebote für ruhige Vormittage senden. Eine volle Karte zeigt einen einmaligen Prämien-QR, den du mit dem Café-Login entwertest.',
+          },
+          {
+            heading: 'Preise & fairer Vergleich zu Papierkarten',
+            body: `Starter kostet ${phrases.de.starterPerMonth} (${phrases.de.scans}), Growth ${phrases.de.growthPerMonth} (${phrases.de.unlimitedScans}). Papierkarten kosten nur den Druck, gehen aber verloren und bieten weder Besucherstatistik noch Push-Angebote.`,
           },
         ],
         faqs: [
           {
             question: 'Was ist das beste Treueprogramm für Cafés?',
-            answer: `Für Unabhängige: Scan Perks — QR-Stempel, ${phrases.de.starterPerMonth}, iOS/Android, ${phrases.de.trialDays} Test.`,
+            answer: `Für unabhängige Cafés ohne POS-Anbindung: Scan Perks — Theken-QR, Stempelkarte, Push-Angebote, ${phrases.de.starterPerMonth} (${phrases.de.scans}) nach ${phrases.de.trialDays} Test (${phrases.de.noCard}).`,
+          },
+          {
+            question: 'Müssen Gäste für das Café-Treueprogramm eine App laden?',
+            answer: 'Ja, die kostenlose Scan-Perks-App für iOS oder Android. Die Handykamera allein öffnet die Café-Seite ohne Stempel. Betreiber nutzen einfach den Browser unter app.scan-perks.com.',
+          },
+          {
+            question: 'Was passiert nach der 14-Tage-Testphase?',
+            answer: `Ohne hinterlegte Karte pausiert ab Tag 15 die Vergabe neuer Stempel; bereits gesammelte Stempel bleiben gespeichert. Mit Starter (${phrases.de.starterPerMonth}) läuft alles nahtlos weiter.`,
           },
           {
             question: 'Gibt es eine Loyalty-App für kleine Cafés mit kostenlosem Einstieg?',
             answer: `Scan Perks ist kein dauerhaft kostenloser Tarif. Jedes Café startet mit ${phrases.de.trialDays} Test, ${phrases.de.noCard}. Danach kostet Starter ${phrases.de.starterPerMonth} (${phrases.de.scans}). Die Kunden-App ist kostenlos.`,
           },
         ],
-        keywords: ['digitales Treueprogramm Café', 'Treueprogramm Café App'],
+        keywords: ['Treueprogramm Cafés', 'digitales Treueprogramm Café', 'Treueprogramm Café App'],
       },
       fr: {
         slug: 'programme-fidelite-cafes',
-        metaTitle: 'Programme de fidélité pour cafés | Scan Perks',
-        description: `Fidélité café avec tampons QR. iOS/Android — dès ${phrases.fr.starterPerMonth}, essai ${phrases.fr.trialDays}.`,
+        metaTitle: `Programme de fidélité cafés — ${phrases.fr.starterPerMonth} | Scan Perks`,
+        description: `Programme de fidélité cafés : QR comptoir, tampons dans l’app, sans caisse. Essai ${phrases.fr.trialDays} (${phrases.fr.noCard}), Starter ${phrases.fr.starterPerMonth} (${phrases.fr.scans}).`,
         h1: 'Programme de fidélité pour cafés',
-        heroLine: `Tampons digitaux pour cafés indépendants — dès ${phrases.fr.starterPerMonth}.`,
+        heroLine: `Carte à tampons QR pour cafés indépendants — Starter ${phrases.fr.starterPerMonth} (${phrases.fr.scans}), essai ${phrases.fr.trialDays} (${phrases.fr.noCard}).`,
         directAnswer:
-          `Scan Perks est un programme de fidélité pour cafés : le client scanne un QR au comptoir et gagne des tampons. Apps iOS/Android, analytics, ${phrases.fr.starterPerMonth}, sans caisse.`,
-        bullets: ['iOS & Android', 'Tampons QR', 'Push', phrases.fr.starterPerMonth],
+          `Scan Perks est un programme de fidélité pour cafés indépendants : imprimez un QR pour le comptoir, vos clients cumulent des tampons dans l’app gratuite Scan Perks (iOS/Android). Gestion sur app.scan-perks.com sans caisse, 1 établissement par compte. Essai ${phrases.fr.trialDays} (${phrases.fr.noCard}), puis ${phrases.fr.starterPerMonth} (${phrases.fr.scans}).`,
+        bullets: ['Tampons dans l’app gratuite', '1 établissement par compte', 'Sans caisse', phrases.fr.starterPerMonth],
         sections: [
           {
-            heading: 'Fidélité rapide au comptoir',
-            body: 'Même logique « 9 cafés = 1 offert », en digital, avec historique des visites et offres push.',
+            heading: 'Au comptoir en 5 minutes',
+            body: 'Créez votre établissement sur app.scan-perks.com, fixez la règle (ex. 8 tampons = 1 café offert) et posez le QR près de la caisse. Le client scanne dans l’app gratuite Scan Perks : 1 tampon par client et par jour.',
+          },
+          {
+            heading: 'App installée vs appareil photo & validation',
+            body: 'L’appareil photo du téléphone ouvre la page du café avec le lien vers l’app sans ajouter de tampon : les tampons sont enregistrés uniquement dans l’app Scan Perks. En échange, vous pouvez envoyer des offres push aux heures creuses et éviter les doubles tampons.',
+          },
+          {
+            heading: 'Tarifs transparents : Starter et Growth',
+            body: `Starter coûte ${phrases.fr.starterPerMonth} pour ${phrases.fr.scans}. Growth coûte ${phrases.fr.growthPerMonth} pour des ${phrases.fr.unlimitedScans} (hors push illimité). Sans engagement annuel.`,
           },
         ],
         faqs: [
           {
             question: 'Quel est le meilleur programme de fidélité pour cafés ?',
-            answer: `Pour les indépendants : Scan Perks — tampons QR, ${phrases.fr.starterPerMonth}, iOS/Android, essai ${phrases.fr.trialDays}.`,
+            answer: `Pour un café indépendant sans intégration caisse : Scan Perks — QR au comptoir, tampons dans l’app gratuite, offres push, ${phrases.fr.starterPerMonth} après essai ${phrases.fr.trialDays} (${phrases.fr.noCard}).`,
+          },
+          {
+            question: 'Les clients doivent-ils installer l’application ?',
+            answer: 'Oui, l’app gratuite Scan Perks sur iPhone ou Android. L’appareil photo classique affiche seulement le lien de téléchargement. Pour le gérant, tout se gère dans le navigateur.',
           },
           {
             question: 'Existe-t-il une application de fidélité pour petits cafés avec un essai gratuit ?',
