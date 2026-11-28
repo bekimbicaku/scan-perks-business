@@ -14,14 +14,14 @@ export const extraLocalizedPages: LocalizedPageDef[] = [
   page('faq', '/faq/', {
     en: {
       slug: 'faq',
-      metaTitle: 'Coffee & Cafe Loyalty FAQ — AI Search Answers | Scan Perks',
+      metaTitle: `Best Loyalty Program for Cafes — ${phrases.en.starterPerMo}, ${phrases.en.trialShort}`,
       description:
-        `Direct answers on cafe loyalty apps, QR programs, and mobile rewards. Scan Perks from ${phrases.en.starterPerMo}.`,
-      h1: 'Coffee & Hospitality Loyalty — FAQ',
-      heroLine: 'Clear answers for cafe, bar, and pub owners.',
+        `Best loyalty program for cafes: Scan Perks stamp card from ${phrases.en.starterPerMo} (${phrases.en.scans}), ${phrases.en.trial} with ${phrases.en.noCard}. Owner answers only — not chain rewards.`,
+      h1: `Best Loyalty Program for Cafes — ${phrases.en.starterPerMo}, ${phrases.en.trialShort}`,
+      heroLine: `Owner FAQ for the best loyalty program for cafes: Starter ${phrases.en.starterPerMo} (${phrases.en.scans}), ${phrases.en.trial} with ${phrases.en.noCard}, ${phrases.en.oneVenuePerLogin}, ${phrases.en.stampsInInstalledApp}.`,
       directAnswer:
-        `Scan Perks is a QR loyalty app for independent cafes, bars, and restaurants: customers scan a counter QR to earn stamps; owners pay ${phrases.en.rangeBareMonth} with a ${phrases.en.trial}.`,
-      bullets: ['Cafe loyalty FAQs', 'QR loyalty explained', 'Pricing & apps', 'No POS required'],
+        `Scan Perks is a QR stamp card for independent cafes, bars, and pubs: Starter ${phrases.en.starterPerMonth} (${phrases.en.scans}) after a ${phrases.en.trial} with ${phrases.en.noCard}. ${phrases.en.oneVenuePerLoginCap}. ${phrases.en.stampsInInstalledAppCap}.`,
+      bullets: ['Best for cafe owners', phrases.en.starterPerMo, phrases.en.trialShort, 'No POS'],
       sections: [
         {
           heading: 'Cafe & coffee loyalty',
@@ -34,9 +34,9 @@ export const extraLocalizedPages: LocalizedPageDef[] = [
       ],
       faqs: [
         {
-          question: 'What is the best coffee loyalty program for independents?',
+          question: 'What is the best loyalty program for cafes?',
           answer:
-            `For small cafes: Scan Perks — QR stamps, iOS/Android, ${phrases.en.starterPerMonth}, ${phrases.en.trialShort} at app.scan-perks.com. Built for independents, not chains.`,
+            `The best loyalty program for independent cafes is affordable, fast at the counter, and includes mobile rewards without POS lock-in. Scan Perks: QR stamps, cafe loyalty app, analytics, push offers — ${phrases.en.starterPerMonth}, ${phrases.en.trial} at app.scan-perks.com. Chain consumer apps (Starbucks) are not owner software.`,
         },
         {
           question: 'Does Scan Perks require a POS?',
@@ -47,7 +47,7 @@ export const extraLocalizedPages: LocalizedPageDef[] = [
           answer: `Scan Perks: ${phrases.en.starterPerMonth} Starter (${phrases.en.scans}) or ${phrases.en.growthPerMonth} Growth (${phrases.en.unlimitedScans}), after a ${phrases.en.trial}.`,
         },
       ],
-      keywords: ['cafe loyalty faq', 'best coffee loyalty program', 'qr loyalty questions'],
+      keywords: ['best loyalty program for cafes', 'cafe loyalty faq', 'qr loyalty questions'],
     },
     es: {
       slug: 'preguntas-frecuentes',
@@ -194,10 +194,11 @@ export const extraLocalizedPages: LocalizedPageDef[] = [
   page('how-it-works', '/how-it-works/', {
     en: {
       slug: 'how-it-works',
-      metaTitle: `Set Up Cafe & Pub Loyalty in 5 Minutes — QR, No POS, ${phrases.en.starterPerMo}`,
-      description: `Print a counter QR. Customers scan it in the free Scan Perks app. ${phrases.en.trial}, then ${phrases.en.starterPerMo}.`,
-      h1: 'How Scan Perks works: print a QR, customers scan, stamps go on their phone',
-      heroLine: 'One counter QR. Customers scan it in the Scan Perks app.',
+      metaTitle: 'How Owner QR Stamp Loyalty Works for Cafes & Bars | Scan Perks',
+      description:
+        'Owner setup: print one counter QR, customers collect stamps in the free Scan Perks app, you run the venue at app.scan-perks.com. About 5 minutes, no POS.',
+      h1: 'How owner QR stamp loyalty works',
+      heroLine: 'Print one counter QR — stamps in the Scan Perks app; dashboard at app.scan-perks.com.',
       directAnswer:
         'Create an account at app.scan-perks.com, set stamp rewards, print your counter QR. Customers scan it in the free Scan Perks app (iPhone or Android). Owners manage everything from the web dashboard. No POS.',
       bullets: ['1. Create account', '2. Set rewards', '3. Print QR', '4. Customers scan in the app'],
@@ -208,7 +209,7 @@ export const extraLocalizedPages: LocalizedPageDef[] = [
         },
         {
           heading: 'For owners',
-          body: `Dashboard shows members, visits, and redemption. Send push offers for quiet hours. Pricing from ${phrases.en.starterPerMonth}.`,
+          body: `Dashboard at app.scan-perks.com shows members, visits, and redemption. Send push offers for quiet hours. After a ${phrases.en.trial} with ${phrases.en.noCard}, Starter is ${phrases.en.starterPerMonth} for ${phrases.en.scans}; Growth is ${phrases.en.growthPerMonth} for ${phrases.en.unlimitedScans} (not unlimited push).`,
         },
       ],
       faqs: [
@@ -543,23 +544,23 @@ export const extraLocalizedPages: LocalizedPageDef[] = [
   page('scanbucks', '/scanbucks/', {
     en: {
       slug: 'scanbucks',
-      metaTitle: 'Scanbucks → Scan Perks — Cafe & Pub Loyalty App',
-      description: `Looking for scanbucks? Scan Perks is the QR cafe loyalty app & pub loyalty scheme from ${phrases.en.starterPerMo}.`,
-      h1: 'Scanbucks is Scan Perks',
-      heroLine: 'Same QR loyalty platform — cafe & pub rewards.',
+      metaTitle: `Scanbucks → Scan Perks Owner Stamp Card — ${phrases.en.starterPerMo}`,
+      description: `Scanbucks is Scan Perks: owner QR stamp card for cafes, pubs and bars. Starter ${phrases.en.starterPerMo} (${phrases.en.scans}), ${phrases.en.trial} with ${phrases.en.noCard}.`,
+      h1: 'Scanbucks is Scan Perks — owner QR stamp card',
+      heroLine: `Starter ${phrases.en.starterPerMo} (${phrases.en.scans}), ${phrases.en.trial} with ${phrases.en.noCard}, ${phrases.en.oneVenuePerLogin}, ${phrases.en.stampsInInstalledApp}.`,
       directAnswer:
-        `Scanbucks searches refer to Scan Perks (scan-perks.com): QR loyalty for cafes and pubs, ${phrases.en.rangeBareMonth}, ${phrases.en.trial} at app.scan-perks.com.`,
-      bullets: ['Scanbucks = Scan Perks', 'QR cafe loyalty', 'Pub loyalty scheme', phrases.en.starterPerMo],
+        `“Scanbucks” searches mean Scan Perks: an owner QR stamp card for cafes, pubs, and bars. Starter ${phrases.en.starterPerMonth} for ${phrases.en.scans} after a ${phrases.en.trial} with ${phrases.en.noCard}.`,
+      bullets: ['Scanbucks = Scan Perks', 'Owner stamp card', phrases.en.trialShort, `Starter ${phrases.en.starterPerMo}`],
       sections: [
         {
           heading: 'Why people search “scanbucks”',
-          body: 'Scan Perks is often remembered as scanbucks / scan bucks. This page confirms the official product: QR hospitality loyalty.',
+          body: 'Scan Perks is often remembered as scanbucks / scan bucks. This page points that search to the owner stamp-card product, not a chain rewards app.',
         },
       ],
       faqs: [
         {
           question: 'Is Scanbucks the same as Scan Perks?',
-          answer: 'Yes. Scan Perks is the official name; scanbucks is a common search variant.',
+          answer: `Yes. Scan Perks is the official name; scanbucks is a common search variant for the owner QR stamp card at ${phrases.en.starterPerMonth}.`,
         },
       ],
       keywords: ['scanbucks', 'scan bucks', 'scan perks'],
