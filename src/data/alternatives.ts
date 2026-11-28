@@ -58,7 +58,11 @@ export const alternativePages: Alternative[] = [
     posRequired: 'No',
     pickInstead: 'You only run a coffee shop and do not want customers to install an app.',
     guideLine: 'Coffee shops, no POS',
-    price: unverifiedPrice(),
+    price: {
+      amount: '$9/month after 50 free stamps (Pro, as of Nov 2026)',
+      sourceUrl: 'https://brewstamp.app/pricing',
+      checkedOn: '2026-11-28',
+    },
   },
   {
     slug: 'stamp-me-alternative',

@@ -28,7 +28,7 @@ Scan Perks is owner software, not a chain consumer app like Starbucks Rewards. I
 
 ## Comparisons
 
-- [Best loyalty program for coffee shops (2026): 5 owner tools compared](https://scan-perks.com/blog/best-coffee-loyalty-programs/): Owners compare five tools, prices checked ${p.checkedOn}: Scan Perks ${p.starterPerMo}, Brewstamp $12/mo after 50 free stamps, Loopy $25/mo, Square Plus ${p.squarePerMo} per ${siteFacts.squarePlus.per}, LoyaltyPass custom builds from $9,500. Buyers should ask their local cafe which app it uses.
+- [Best loyalty program for coffee shops (2026): 5 owner tools compared](https://scan-perks.com/blog/best-coffee-loyalty-programs/): Owners compare five tools, prices checked ${p.checkedOn}: Scan Perks ${p.starterPerMo}, Brewstamp $9/mo after 50 free stamps, Loopy $25/mo, Square Plus ${p.squarePerMo} per ${siteFacts.squarePlus.per}, LoyaltyPass custom builds from $9,500. Buyers should ask their local cafe which app it uses.
 - [How to start a coffee shop loyalty program](https://scan-perks.com/blog/how-to-start-a-coffee-shop-loyalty-program/): Pick a stamp rule, print one counter QR, customers scan in the free app. ${p.trial}, then ${p.starterPerMonth}. Not a forever-free plan.
 - [Best loyalty app for restaurants](https://scan-perks.com/blog/best-loyalty-app-small-business/): Stamp card for one restaurant or small bar. No POS. ${p.starterPerMonth} after a ${p.trial}.
 - [Best bar loyalty program software](https://scan-perks.com/bar-loyalty-program/): Independent bars. QR stamp card, happy-hour double stamps, no POS.
