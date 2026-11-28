@@ -35,21 +35,17 @@ export const loyaltyPages: LoyaltyPage[] = [
   {
     slug: 'bar-loyalty-program',
     title: 'Bar Loyalty Program: QR Stamp Card for Bar Owners',
-    metaTitle: `Bar Loyalty Program for Bar Owners — QR Stamp Card, ${phrases.en.starterPerMo} | Scan Perks`,
+    metaTitle: `Bar Loyalty Program for Owners — ${phrases.en.starterPerMo} QR | Scan Perks`,
     description:
-      `Bar loyalty programs for US bar owners: QR stamp card, happy-hour double stamps, ${phrases.en.trial} with ${phrases.en.noCard}, then Starter ${phrases.en.starterPerMo} for ${phrases.en.scans}.`,
+      `Bar loyalty program for US bar owners: bar QR stamp card, happy-hour double stamps, no POS. ${phrases.en.trial} (${phrases.en.noCard}), then ${phrases.en.starterPerMo} for ${phrases.en.scans}.`,
     primaryKeyword: 'bar loyalty programs',
     heroSeoLine:
-      `Owner QR stamp card for bars — Starter ${phrases.en.starterPerMo} (${phrases.en.scans}) after a ${phrases.en.trialShort} with ${phrases.en.noCard}.`,
+      `US bar QR stamp card — Starter ${phrases.en.starterPerMo} (${phrases.en.scans}) after a ${phrases.en.trialShort} with ${phrases.en.noCard}.`,
     quickAnswer:
-      `A bar loyalty program rewards regulars with free drinks after repeat visits. Scan Perks runs it with a bar QR: guests scan it in the free Scan Perks app, earn stamps on a digital card, and you send happy-hour pushes from app.scan-perks.com — no POS. UK pubs looking for a pub loyalty card or scheme should use those pages; this one is for US bar owners.`,
+      `A bar loyalty program rewards regulars with free drinks after repeat visits. Scan Perks runs it with one bar QR: guests scan it in the free Scan Perks app, earn stamps on a digital card, and you send happy-hour pushes from app.scan-perks.com — no POS. UK owners looking for a pub loyalty card or pub loyalty scheme should use those dedicated pages; this guide is for US bars.`,
     keywordCluster: [
-      'pub loyalty scheme',
-      'pub loyalty card',
-      'pub loyalty cards',
       'bar loyalty programs',
       'bar loyalty program',
-      'pub loyalty program',
       'bar loyal customers',
       'bar customer rewards program',
       'repeat customers bar',
@@ -62,10 +58,10 @@ export const loyaltyPages: LoyaltyPage[] = [
       phrases.en.oneVenuePerLogin,
       'No POS',
     ],
-    localMarkets: ['Sports bars', 'Craft beer pubs', 'Cocktail lounges', 'Neighborhood bars'],
+    localMarkets: ['Sports bars', 'Neighborhood bars', 'Cocktail lounges', 'Taprooms'],
     featureBullets: [
       'QR scan at bar for visit rewards',
-      'Pub loyalty scheme with free-drink tiers',
+      'Bar loyalty card with free-drink tiers',
       'Happy-hour and event push notifications',
       'Regular customer visit analytics',
       `No POS integration — ${phrases.en.rangeBareMonth}`,
@@ -140,24 +136,29 @@ export const loyaltyPages: LoyaltyPage[] = [
           `For an independent bar that does not want to change its till: Scan Perks. Guests scan a bar QR in the free app and collect stamps toward a drink you choose. ${phrases.en.starterPerMonth} after a ${phrases.en.trial} with ${phrases.en.noCard}. No POS. If you already take every payment on Square, Square Loyalty comes with Square Plus.`,
       },
       {
-        question: 'What are the best bar loyalty programs for pubs?',
+        question: 'What are the best bar loyalty programs for independent bars?',
         answer:
-          `For independent bars: Scan Perks — QR stamp card, happy-hour double stamps, visit tracking. ${phrases.en.trial} with ${phrases.en.noCard}, then Starter ${phrases.en.starterPerMonth} for ${phrases.en.scans}.`,
+          `For independent US bars: Scan Perks — QR stamp card, happy-hour double stamps, visit tracking. ${phrases.en.trial} with ${phrases.en.noCard}, then Starter ${phrases.en.starterPerMonth} for ${phrases.en.scans}.`,
       },
       {
-        question: 'What is a pub loyalty card and how does it work?',
+        question: 'How does stamping work at a busy bar without slowing down service?',
         answer:
-          `A pub loyalty card tracks visits toward free drinks or perks. Scan Perks replaces plastic pub loyalty cards with a digital card on the customer's phone — scan your bar QR each visit, rewards accumulate automatically, from ${phrases.en.starterPerMonth}.`,
+          'Put one printed QR on the bar top or register. Guests open the free Scan Perks app, tap Scan, and scan it themselves while paying. You only scan their phone when they redeem a full card.',
       },
       {
-        question: 'What are the best pub loyalty cards for independent pubs?',
+        question: 'How do you stop guests from scanning the bar QR twice in one night?',
         answer:
-          `Digital pub loyalty cards outperform paper: they cannot be lost and provide visit data. Scan Perks pub loyalty cards work via QR scan at the bar — free-drink tiers, push notifications, analytics from ${phrases.en.starterPerMonth} with ${phrases.en.trial}.`,
+          'Scan Perks enforces a limit of 1 scan per customer per venue per day, and each redeemed reward shows a single-use QR that only works once when scanned from your venue account.',
       },
       {
-        question: 'What is a pub loyalty scheme and how does it work?',
+        question: 'Do bar regulars have to download an app?',
         answer:
-          'A pub loyalty scheme rewards repeat drinkers with perks after each visit. Scan Perks digitizes this with a QR code — customers scan to earn rewards; you track regulars and send happy-hour alerts from one app.',
+          `${phrases.en.stampsInInstalledAppCap}. Pointing the phone camera at the bar QR opens your bar page with the reward and app download link, without adding a stamp. That install lets you send happy-hour push offers.`,
+      },
+      {
+        question: 'Looking for a UK pub loyalty card or pub loyalty scheme instead?',
+        answer:
+          'It is the same QR stamp card and pricing. See our dedicated UK guides for pub loyalty cards and pub loyalty schemes.',
       },
       {
         question: 'How do bar loyalty programs increase repeat visits?',

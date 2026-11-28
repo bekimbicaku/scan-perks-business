@@ -45,7 +45,7 @@ export function findByLocaleSlug(
 }
 
 export function getHreflangLinks(def: LocalizedPageDef): { hreflang: string; href: string }[] {
-  const links = (['en', 'es', 'de', 'fr', 'it'] as Locale[])
+  const links: { hreflang: string; href: string }[] = (['en', 'es', 'de', 'fr', 'it'] as Locale[])
     .filter((locale) => def.content[locale]?.slug !== undefined)
     .map((locale) => ({
       hreflang: locale,

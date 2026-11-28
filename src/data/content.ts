@@ -56,9 +56,9 @@ export interface LandingContent {
 }
 
 export const landingContent: LandingContent = {
-  metaTitle: 'Scan Perks — QR Stamp Card for Cafes, Pubs & Bars (Official Site)',
+  metaTitle: 'Scan Perks (Official Site) — Cafe & Pub QR Stamp Card',
   metaDescription:
-    `Scan Perks is the loyalty app for cafe, pub and bar owners: one counter QR, stamps in the free Scan Perks app for iPhone and Android. ${phrases.en.trial}, ${phrases.en.noCard}, then ${phrases.en.starterPerMo}. No POS.`,
+    `Official Scan Perks site for cafe, pub & bar owners: counter QR stamp card in the free iOS/Android app. ${phrases.en.trial}, ${phrases.en.noCard}, then ${phrases.en.starterPerMo}. No POS.`,
   metaKeywords: [
     'qr code loyalty program',
     'qr code loyalty card',
