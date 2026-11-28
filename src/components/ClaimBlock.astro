@@ -1,0 +1,46 @@
+---
+import { quotableClaims, type QuotableClaimKey } from '../data/quotableClaims';
+
+interface Props {
+  keys: QuotableClaimKey[];
+  title?: string;
+}
+
+const { keys, title = 'Scan Perks facts' } = Astro.props;
+---
+
+<section class="section section--sm" aria-labelledby="claim-block-title">
+  <div class="container">
+    <div class="glass-card claim-block reveal">
+      <h2 id="claim-block-title" class="feature-card__title" style="font-size:1.35rem;">{title}</h2>
+      <dl class="claim-block__list">
+        {keys.map((key) => (
+          <div class="claim-block__item">
+            <dt>{quotableClaims[key].label}</dt>
+            <dd>{quotableClaims[key].text}</dd>
+          </div>
+        ))}
+      </dl>
+    </div>
+  </div>
+</section>
+
+<style>
+  .claim-block__list {
+    margin: 1rem 0 0;
+    display: grid;
+    gap: 0.9rem;
+  }
+  .claim-block__item dt {
+    font-size: 0.8rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--text-muted);
+  }
+  .claim-block__item dd {
+    margin: 0.2rem 0 0;
+    color: var(--text-secondary);
+    line-height: 1.65;
+  }
+</style>

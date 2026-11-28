@@ -66,7 +66,6 @@ export function buildBaseSchema(page: SchemaPageInput) {
         contactType: 'customer support',
       },
       sameAs: [
-        SITE.social.twitter,
         SITE.social.instagram,
         SITE.social.linkedin,
         ...(SITE.social.g2 ? [SITE.social.g2] : []),
@@ -81,6 +80,7 @@ export function buildBaseSchema(page: SchemaPageInput) {
     {
       '@context': 'https://schema.org',
       '@type': 'WebSite',
+      '@id': `${SITE.url}/#website`,
       name: SITE.name,
       alternateName: [...SITE.alternateName],
       url: SITE.url,
@@ -98,7 +98,8 @@ export function buildBaseSchema(page: SchemaPageInput) {
       name: page.title,
       description: page.description,
       url,
-      isPartOf: { '@type': 'WebSite', url: SITE.url },
+      isPartOf: { '@id': `${SITE.url}/#website` },
+      publisher: { '@id': `${SITE.url}/#organization` },
     },
     {
       '@context': 'https://schema.org',
@@ -126,8 +127,8 @@ export function buildBaseSchema(page: SchemaPageInput) {
   ];
 }
 
-/** FAQPage stays small: unique questions only, capped so the schema is not a dump of every FAQ. */
-const FAQ_SCHEMA_LIMIT = 8;
+/** Unique questions only. The cap sits above every visible FAQ list so the JSON-LD matches the page. */
+const FAQ_SCHEMA_LIMIT = 12;
 
 export function buildFaqSchema(faqs: FaqSchemaInput[]) {
   const unique: FaqSchemaInput[] = [];
@@ -316,10 +317,21 @@ export function buildVideoSchema(video: {
   };
 }
 
+function monthlyPrice(price: string) {
+  return {
+    '@type': 'UnitPriceSpecification',
+    price,
+    priceCurrency: 'USD',
+    billingDuration: 'P1M',
+    unitCode: 'MON',
+  };
+}
+
 export function buildSoftwareApplicationSchema() {
   return {
     '@context': 'https://schema.org',
     '@type': 'SoftwareApplication',
+    '@id': `${SITE.url}/#software`,
     name: SITE.name,
     applicationCategory: 'BusinessApplication',
     operatingSystem: 'Web, iOS, Android',
@@ -332,6 +344,7 @@ export function buildSoftwareApplicationSchema() {
       'Visit analytics and regulars list',
       'Push offers for slow days and happy hour',
       'No POS integration required',
+      'Customers collect stamps in the installed Scan Perks app',
     ],
     author: {
       '@type': 'Person',
@@ -351,6 +364,7 @@ export function buildSoftwareApplicationSchema() {
         name: 'Starter',
         price: phrases.en.priceSchemaStarter,
         priceCurrency: 'USD',
+        priceSpecification: monthlyPrice(phrases.en.priceSchemaStarter),
         url: `${SITE.url}/pricing/`,
         description: `Starter plan, ${phrases.en.scans}. ${phrases.en.trial}, ${phrases.en.noCard} to start.`,
       },
@@ -359,6 +373,7 @@ export function buildSoftwareApplicationSchema() {
         name: 'Growth',
         price: phrases.en.priceSchemaGrowth,
         priceCurrency: 'USD',
+        priceSpecification: monthlyPrice(phrases.en.priceSchemaGrowth),
         url: `${SITE.url}/pricing/`,
         description: `Growth plan, ${phrases.en.unlimitedScans}. ${phrases.en.trial}, ${phrases.en.noCard} to start.`,
       },

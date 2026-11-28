@@ -13,7 +13,7 @@ export const longtailArticles: BlogArticle[] = [
     description: `A cafe loyalty program has two costs: the tool and the free coffees. Worked example, plan limits, and Scan Perks from ${p.starterPerMo} after a ${p.trialShort}.`,
     keywords: ['how much does a cafe loyalty program cost', 'cafe loyalty program cost', 'loyalty program cost for small business'],
     publishedAt: '2026-11-28',
-    answer: `A cafe loyalty program has two costs: the tool you run it with, and the free drinks you give away. Paper cards cost only printing. Scan Perks is ${p.starterPerMonth} or ${p.growthPerMonth}, and Square Loyalty comes with Square Plus at ${p.squarePerMonthLocation} (checked ${p.checkedOn}). The free drinks are usually the smaller number: about 3% of what a customer spends on an 8-stamp card in the example below.`,
+    answer: `A cafe loyalty program has two costs: the tool and the free drinks. Paper cards cost only printing. Scan Perks is ${p.orMonth}; Square Loyalty comes with Square Plus at ${p.squarePerMonthLocation} (checked ${p.checkedOn}). The free drinks are usually the smaller cost: about 3% of spend on an 8-stamp card in the example below.`,
     sections: [
       {
         heading: 'The two costs',
@@ -96,7 +96,7 @@ export const longtailArticles: BlogArticle[] = [
     description: `Paper is free and instant. Digital shows you who your regulars are. When each wins for a coffee shop, plus Scan Perks at ${p.starterPerMo} after a ${p.trialShort}.`,
     keywords: ['paper punch card vs digital stamp card', 'paper vs digital loyalty card coffee shop', 'digital stamp card coffee shop'],
     publishedAt: '2026-11-28',
-    answer: `Paper punch cards win when you want to start today for the price of printing and your regulars are few enough that you know them by name. A digital stamp card wins when you want to know who your regulars are, stop losing cards, and stop reprinting. Scan Perks is the digital kind: customers collect stamps in the free app, ${p.starterPerMonth} after a ${p.trial}. Some regulars will not install an app, and that is the main cost of going digital.`,
+    answer: `Paper punch cards win when you want to start today for the price of printing and know your regulars by name. A digital stamp card wins when you want to see who your regulars are and stop reprinting. Scan Perks is the digital kind: ${p.starterPerMonth} after a ${p.trial}. The main cost is that some regulars will not install an app.`,
     sections: [
       {
         heading: 'When paper is the right call',
@@ -177,7 +177,7 @@ export const longtailArticles: BlogArticle[] = [
     description: `Pick the stamp count from how often your regulars visit. Weeks-to-reward table, what the free coffee costs you, and how Scan Perks counts one stamp a day.`,
     keywords: ['how many stamps for a free coffee', 'coffee loyalty card how many stamps', 'stamp card reward math'],
     publishedAt: '2026-11-28',
-    answer: `Use 6 stamps if your regulars come once a week, 8 if they come two or three times a week, and 10 only if they come most days. Divide the stamps by their visits per week to get the wait: 8 stamps at 2 visits a week is 4 weeks. Past about 8 weeks, many customers forget the card. With Scan Perks a customer earns at most one stamp per venue per day, so 8 stamps takes at least 8 days.`,
+    answer: `Use 6 stamps for weekly regulars, 8 for two or three visits a week, and 10 only for near-daily visitors. Divide stamps by visits per week to get the wait: 8 stamps at 2 visits a week is 4 weeks. Past about 8 weeks, many customers forget the card. Scan Perks gives at most one stamp per venue per day.`,
     sections: [
       {
         heading: 'Weeks to a free coffee',
@@ -255,7 +255,7 @@ export const longtailArticles: BlogArticle[] = [
     description: `Six pub loyalty ideas for quiet midweek nights: food rewards, quiz stamps, soft-drink rewards. One stamp per visit, no POS. ${p.trial}, then ${p.starterPerMo}.`,
     keywords: ['pub loyalty scheme ideas', 'pub loyalty ideas', 'pub rewards ideas', 'loyalty scheme for pubs'],
     publishedAt: '2026-11-28',
-    answer: `The best pub loyalty ideas reward the trip to the pub, not the size of the round. Give food, a soft drink or a quiz entry as the reward, set one stamp per visit, and put the card where quiet nights need it. A standing discount pays your heaviest drinkers most and reprices your bar. Scan Perks runs the stamp card from one counter QR with no POS change, ${p.starterPerMonth} after a ${p.trial}.`,
+    answer: `The best pub loyalty ideas reward the trip to the pub, not the size of the round. Give food, a soft drink, or a quiz entry as the reward, set one stamp per visit, and aim it at quiet nights. A standing discount mostly pays your heaviest drinkers. Scan Perks runs it from one counter QR: ${p.starterPerMonth} after a ${p.trial}.`,
     sections: [
       {
         heading: 'Why not a standing discount',
@@ -327,7 +327,7 @@ export const longtailArticles: BlogArticle[] = [
     description: `Bar loyalty ideas by venue: cocktail bar, taproom, sports bar. Reward the visit, not the round. One stamp a day, no POS. ${p.trial}, then ${p.starterPerMo}.`,
     keywords: ['bar loyalty program ideas', 'bar rewards ideas', 'taproom loyalty program', 'cocktail bar loyalty'],
     publishedAt: '2026-11-28',
-    answer: `A bar loyalty program works best when it rewards coming in, not how much someone drinks: one stamp per visit, and a reward that is food, an alcohol-free drink, or access to something. Which reward fits depends on the bar. A cocktail bar, a taproom and a sports bar each have a different regular. Scan Perks runs a one-stamp-a-day card from a single QR, ${p.starterPerMonth} after a ${p.trial}.`,
+    answer: `A bar loyalty program works best when it rewards coming in, not how much someone drinks: one stamp per visit, and a reward such as food, an alcohol-free drink, or access to something. The right reward depends on whether you run a cocktail bar, taproom, or sports bar. Scan Perks costs ${p.starterPerMonth} after a ${p.trial}.`,
     sections: [
       {
         heading: 'Rewards by type of bar',
@@ -401,7 +401,7 @@ export const longtailArticles: BlogArticle[] = [
     description: `Copied stamps, pen top-ups, free extras from staff: the weak spots in paper and digital stamp cards, a weekly check, and what Scan Perks does and does not stop.`,
     keywords: ['how to stop fake stamps', 'stamp card fraud', 'loyalty card fraud cafe', 'stop loyalty card cheating'],
     publishedAt: '2026-11-28',
-    answer: `Stop fake stamps by keeping the stamp or the QR where only staff control it, giving at most one stamp per customer per day, and checking once a week that rewards given match visits. Paper cards fail on copied stamps and extra stamps from staff. A digital card fails on codes that can be photographed. Scan Perks caps each customer at one stamp per venue per day and makes each reward QR single-use.`,
+    answer: `Stop fake stamps by keeping the stamp or QR where only staff control it, allowing one stamp per customer per day, and checking weekly that rewards match visits. Paper fails on copied and extra stamps; digital fails on photographed codes. Scan Perks caps each customer at one stamp per venue per day and makes each reward QR single-use.`,
     sections: [
       {
         heading: 'How paper cards get cheated',
@@ -547,7 +547,7 @@ export const longtailArticles: BlogArticle[] = [
     description: `A stamp card that runs beside your till, not inside it. What you keep, what you give up, and when a POS-native add-on is the better choice.`,
     keywords: ['loyalty program without pos integration', 'loyalty app no pos', 'stamp card no pos required', 'loyalty program that works with any pos'],
     publishedAt: '2026-11-28',
-    answer: `A loyalty program without POS integration is a stamp card that runs beside your till. You keep your POS and card processor as they are, and the customer collects the stamp by scanning a QR. What you give up is automatic stamping from the sale. Scan Perks works this way: one counter QR, ${p.starterPerMonth} after a ${p.trial}, and the stamp comes from the customer's scan, not from the till.`,
+    answer: `A loyalty program without POS integration is a stamp card that runs beside your till. You keep your POS and card processor as they are, and the customer earns the stamp by scanning a QR, not from the sale. Scan Perks works this way: one counter QR, ${p.starterPerMonth} after a ${p.trial}. You give up automatic stamping from the sale.`,
     sections: [
       {
         heading: 'What you keep',
@@ -972,6 +972,90 @@ export const longtailArticles: BlogArticle[] = [
       { href: '/blog/how-many-stamps-for-a-free-coffee/', label: 'How many stamps for a free coffee' },
       { href: '/blog/how-much-does-a-cafe-loyalty-program-cost/', label: 'What a cafe loyalty program costs' },
       { href: '/coffee-shop-loyalty-programs/', label: 'Coffee shop loyalty programs' },
+    ],
+  },
+  {
+    slug: 'what-is-a-digital-stamp-card',
+    title: 'What Is a Digital Stamp Card? How It Works for Cafes and Bars',
+    metaTitle: 'What Is a Digital Stamp Card? How It Works | Scan Perks',
+    description: `A digital stamp card is a loyalty card kept on a phone. How a counter QR adds stamps, what it replaces, and what it costs a venue. Scan Perks from ${p.starterPerMo}.`,
+    keywords: ['what is a digital stamp card', 'digital stamp card meaning', 'how does a digital stamp card work', 'digital loyalty stamp card'],
+    publishedAt: '2026-11-28',
+    answer: `A digital stamp card is a loyalty card that lives on the customer's phone instead of in their wallet. Each visit adds one stamp, and a full card earns a reward the venue sets. With Scan Perks the venue prints one counter QR and customers scan it in the free app. Plans start at ${p.starterPerMonth} after a ${p.trial} with ${p.noCard}.`,
+    sections: [
+      {
+        heading: 'What a digital stamp card is',
+        body: 'It is the paper punch card, moved to the phone. The rule stays the same: a set number of visits earns one reward, such as 8 stamps for a free coffee. What changes is where the card is kept and who can see it. The customer cannot lose it, and the venue sees members and visits.',
+      },
+      {
+        heading: 'How a digital stamp card works with Scan Perks',
+        steps: [
+          `The owner sets a stamp rule and a reward at app.scan-perks.com, then taps Create my QR. The ${p.trial} starts, with ${p.noCard}.`,
+          'The owner prints the QR and puts it by the till or on the bar.',
+          'The customer installs the free Scan Perks app once, taps Scan, and points the camera at the QR.',
+          `One stamp lands on that venue's card. ${p.stampsInInstalledAppCap}, and a customer earns at most one stamp per venue per day.`,
+          'When the card is full, the app shows a single-use reward QR. Staff scan it from the Scan Perks app signed in as the venue.',
+        ],
+        links: [{ href: '/how-it-works/', label: 'How the counter QR works' }],
+      },
+      {
+        heading: 'Digital stamp card, paper punch card, and points',
+        table: {
+          headers: ['', 'Digital stamp card', 'Paper punch card', 'Points program'],
+          rows: [
+            ['What it counts', 'Visits', 'Visits', 'Spend'],
+            ['Where it lives', 'Customer phone', 'Customer wallet', 'App or account'],
+            ['Lost card', 'Stamps stay in the app', 'Stamps lost', 'Balance stays'],
+            ['Visit list for the owner', 'Yes', 'No', 'Yes'],
+            ['Customer must install an app', 'Yes, for Scan Perks', 'No', 'Usually yes'],
+          ],
+        },
+        links: [
+          { href: '/blog/paper-punch-card-vs-digital-stamp-card-coffee-shop/', label: 'Paper vs digital: which wins for a coffee shop' },
+          { href: '/blog/qr-code-vs-punch-cards/', label: 'Points vs punch card vs QR loyalty' },
+        ],
+      },
+      {
+        heading: 'What a digital stamp card costs',
+        body: `Scan Perks Starter is ${p.starterPerMonth} for ${p.scans}. Growth is ${p.growthPerMonth} for ${p.unlimitedScans}. ${p.oneVenuePerLoginCap}. The free drinks you give as rewards are a separate cost; the cost guide works through an example.`,
+        links: [
+          { href: '/pricing/', label: 'Pricing' },
+          { href: '/blog/how-much-does-a-cafe-loyalty-program-cost/', label: 'What a cafe loyalty program costs' },
+        ],
+      },
+      {
+        heading: 'What a digital stamp card does not do',
+        bullets: [
+          'It does not take payment or connect to your POS. The stamp comes from the customer’s scan, not from the sale.',
+          'The browser and the phone camera app do not add a stamp. The scan has to happen inside the Scan Perks app.',
+          'It is not a points balance. Scan Perks counts visits, one stamp per customer per day.',
+        ],
+        links: [{ href: '/blog/loyalty-program-without-pos-integration/', label: 'Loyalty program without POS integration' }],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Is a digital stamp card the same as a loyalty app?',
+        answer: 'A digital stamp card is one kind of loyalty program, the visit-counting kind. A loyalty app is the software that holds it. Scan Perks is a stamp card: customers use the free Scan Perks app, and the venue runs the program from a web dashboard.',
+      },
+      {
+        question: 'Do customers need to download an app for a digital stamp card?',
+        answer: 'For Scan Perks, yes. Stamps are collected in the free Scan Perks app on iPhone or Android. Some other tools use a Wallet pass instead, which needs no extra app.',
+      },
+      {
+        question: 'How much does a digital stamp card cost a small business?',
+        answer: `For one venue, Scan Perks Starter is ${p.starterPerMonth} and Growth is ${p.growthPerMonth}, after a ${p.trial} with ${p.noCard}. Reward costs come on top.`,
+      },
+      {
+        question: 'Can a digital stamp card work without a POS?',
+        answer: 'Yes. Scan Perks runs beside the till. You print a QR, customers scan it in the app, and nothing connects to your POS or card reader.',
+      },
+    ],
+    clusterPage: { href: '/cafe-loyalty-app/', label: 'Cafe Loyalty App', anchor: 'cafe loyalty app on Scan Perks' },
+    relatedLinks: [
+      { href: '/blog/how-many-stamps-for-a-free-coffee/', label: 'How many stamps for a free coffee' },
+      { href: '/blog/stop-fake-stamps-stamp-card-fraud/', label: 'How to stop fake stamps' },
+      { href: '/qr-code-loyalty-program/', label: 'QR code loyalty program' },
     ],
   },
 ];

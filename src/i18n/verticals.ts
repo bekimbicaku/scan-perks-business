@@ -81,6 +81,10 @@ export const localizedVerticals: LocalizedPageDef[] = [
             heading: 'Preise & fairer Vergleich zu Papierkarten',
             body: `Starter kostet ${phrases.de.starterPerMonth} (${phrases.de.scans}), Growth ${phrases.de.growthPerMonth} (${phrases.de.unlimitedScans}). Papierkarten kosten nur den Druck, gehen aber verloren und bieten weder Besucherstatistik noch Push-Angebote.`,
           },
+          {
+            heading: 'Scan Perks in vier Fakten',
+            body: `Starter kostet ${phrases.de.starterPerMonth} (${phrases.de.scans}), Growth ${phrases.de.growthPerMonth} (${phrases.de.unlimitedScans}, nicht unbegrenzte Push-Nachrichten). Der Test dauert ${phrases.de.trialDays} (${phrases.de.noCard}). Gäste sammeln Stempel nur in der installierten Scan-Perks-App, höchstens einen pro Café und Tag. Ein Login gilt für einen Standort.`,
+          },
         ],
         faqs: [
           {
@@ -98,6 +102,18 @@ export const localizedVerticals: LocalizedPageDef[] = [
           {
             question: 'Gibt es eine Loyalty-App für kleine Cafés mit kostenlosem Einstieg?',
             answer: `Scan Perks ist kein dauerhaft kostenloser Tarif. Jedes Café startet mit ${phrases.de.trialDays} Test, ${phrases.de.noCard}. Danach kostet Starter ${phrases.de.starterPerMonth} (${phrases.de.scans}). Die Kunden-App ist kostenlos.`,
+          },
+          {
+            question: 'Wie viele Stempel braucht ein Gratis-Kaffee?',
+            answer: 'Faustregel: 6 Stempel für Gäste, die einmal pro Woche kommen, 8 bei zwei bis drei Besuchen pro Woche, 10 nur bei fast täglichen Besuchen. Bei Scan Perks gibt es höchstens einen Stempel pro Gast, Café und Tag. Eine Karte mit 8 Stempeln braucht also mindestens 8 Tage.',
+          },
+          {
+            question: 'Brauche ich ein Kassensystem oder zusätzliche Geräte?',
+            answer: 'Nein. Scan Perks läuft neben der Kasse und ist nicht mit ihr verbunden. Du druckst den Theken-QR, Gäste scannen ihn in der App, und du verwaltest alles im Browser auf app.scan-perks.com.',
+          },
+          {
+            question: 'Was kostet ein digitales Treueprogramm für ein Café?',
+            answer: `Für ein Café kostet Scan Perks ${phrases.de.orPerMonth}, nach ${phrases.de.trialDays} Test (${phrases.de.noCard}). Die Kosten für die Gratis-Getränke kommen dazu.`,
           },
         ],
         keywords: ['Treueprogramm Cafés', 'digitales Treueprogramm Café', 'Treueprogramm Café App'],
@@ -124,6 +140,10 @@ export const localizedVerticals: LocalizedPageDef[] = [
             heading: 'Tarifs transparents : Starter et Growth',
             body: `Starter coûte ${phrases.fr.starterPerMonth} pour ${phrases.fr.scans}. Growth coûte ${phrases.fr.growthPerMonth} pour des ${phrases.fr.unlimitedScans} (hors push illimité). Sans engagement annuel.`,
           },
+          {
+            heading: 'Scan Perks en quatre faits',
+            body: `Starter coûte ${phrases.fr.starterPerMonth} (${phrases.fr.scans}), Growth ${phrases.fr.growthPerMonth} (${phrases.fr.unlimitedScans}, hors push illimité). L’essai dure ${phrases.fr.trialDays} (${phrases.fr.noCard}). Les clients cumulent des tampons uniquement dans l’app Scan Perks installée, au maximum un par établissement et par jour. Un compte correspond à un établissement.`,
+          },
         ],
         faqs: [
           {
@@ -137,6 +157,18 @@ export const localizedVerticals: LocalizedPageDef[] = [
           {
             question: 'Existe-t-il une application de fidélité pour petits cafés avec un essai gratuit ?',
             answer: `Scan Perks n’est pas un forfait gratuit à vie. Chaque café commence par ${phrases.fr.trialDays} d’essai, ${phrases.fr.noCard}. Ensuite Starter coûte ${phrases.fr.starterPerMonth} (${phrases.fr.scans}). L’app client est gratuite.`,
+          },
+          {
+            question: 'Combien de tampons faut-il pour un café offert ?',
+            answer: 'En règle générale : 6 tampons pour les clients qui viennent une fois par semaine, 8 pour deux ou trois visites par semaine, 10 seulement pour des visites presque quotidiennes. Avec Scan Perks, un client gagne au plus un tampon par établissement et par jour : une carte de 8 tampons demande donc au moins 8 jours.',
+          },
+          {
+            question: 'Faut-il une caisse connectée ou du matériel en plus ?',
+            answer: 'Non. Scan Perks fonctionne à côté de la caisse sans s’y connecter. Vous imprimez le QR du comptoir, les clients le scannent dans l’app, et vous gérez tout dans le navigateur sur app.scan-perks.com.',
+          },
+          {
+            question: 'Combien coûte un programme de fidélité numérique pour un café ?',
+            answer: `Pour un café, Scan Perks coûte ${phrases.fr.orPerMonth}, après un essai de ${phrases.fr.trialDays} (${phrases.fr.noCard}). Le coût des boissons offertes s’y ajoute.`,
           },
         ],
         keywords: ['programme de fidélité pour cafés', 'app fidélité café'],

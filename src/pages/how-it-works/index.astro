@@ -11,6 +11,7 @@ import FAQSection from '../../components/FAQSection.astro';
 import PromoVideos from '../../components/PromoVideos.astro';
 import GuideScreens from '../../components/GuideScreens.astro';
 import InternalLinks from '../../components/InternalLinks.astro';
+import ClaimBlock from '../../components/ClaimBlock.astro';
 import { promoVideos } from '../../data/videos';
 import { howItWorksGuideScreenIds } from '../../data/guideScreens';
 import {
@@ -40,6 +41,16 @@ const howFaqs = [
     question: 'How long does Scan Perks take to set up and what does it cost?',
     answer:
       `Most cafes and bars go live in about 5 minutes: create the venue, set a stamp rule, print the QR. Starter is ${phrases.en.starterPerMonth} for ${phrases.en.scans}, Growth is ${phrases.en.growthPerMonth} for ${phrases.en.unlimitedScans}. ${phrases.en.trial} with ${phrases.en.noCard}, no POS, cancel anytime.`,
+  },
+  {
+    question: 'How many stamps can a customer earn in one day?',
+    answer:
+      'One per venue per day. A second scan of the same QR on the same day adds nothing. That stops repeat scans at the counter and means an 8-stamp card takes at least 8 separate days to fill.',
+  },
+  {
+    question: 'Do I need a POS or any hardware to run a QR stamp card?',
+    answer:
+      'No. Scan Perks does not connect to a POS and needs no scanner or tablet. You print the counter QR, customers scan it in the Scan Perks app on their own phones, and you manage the program in a web browser.',
   },
 ];
 
@@ -120,6 +131,8 @@ const howToSchema = buildHowToSchema({
       </div>
     </div>
   </section>
+
+  <ClaimBlock keys={['stamps', 'noPos', 'trial', 'oneVenue']} title="How Scan Perks works in four facts" />
 
   <GuideScreens
     ids={howItWorksGuideScreenIds}

@@ -11,6 +11,7 @@ import Hero from '../../components/Hero.astro';
 import StepList from '../../components/StepList.astro';
 import Step from '../../components/Step.astro';
 import CTASection from '../../components/CTASection.astro';
+import FAQSection from '../../components/FAQSection.astro';
 import type { Locale } from '../../i18n/config';
 import { ui } from '../../i18n/ui';
 import { getPageDef, pageHref, getHreflangLinks } from '../../i18n/pages';
@@ -111,6 +112,8 @@ const how = getPageDef('how-it-works')!;
       </div>
     </div>
   </section>
+
+  {content.faqs.length > 0 && <FAQSection faqs={content.faqs} locale={lang} />}
 
   <CTASection title={content.h1} description={content.heroLine}>
     <AppCta class="btn btn--primary btn--lg">{t.cta.startTrial}</AppCta>

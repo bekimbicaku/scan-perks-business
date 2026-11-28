@@ -403,7 +403,7 @@ export const blogArticles: BlogArticle[] = [
     publishedAt: '2026-07-01',
     updatedAt: '2026-11-28',
     answer:
-      `The best loyalty program for a coffee shop is the one that fits the till you already have. On Square: Square Loyalty, included in Square Plus at ${phrases.en.squarePerMonthLocation}. Coffee only and no customer app: Brewstamp, free for the first 50 stamps, then $9/month. A Wallet card: Loopy Loyalty at $25/month. A cafe, pub or bar that wants a counter QR, no POS change and push offers to members: Scan Perks at ${phrases.en.starterPerMonth}, with a ${phrases.en.trial} and ${phrases.en.noCard}. Scan Perks is our product; the other prices come from each vendor’s public page, checked ${phrases.en.checkedOn}.`,
+      `The best coffee shop loyalty program is the one that fits the till you already have. Square Loyalty suits Square shops, Brewstamp is coffee-only, Loopy is a Wallet card, and Scan Perks is a counter QR stamp card for cafes, pubs, and bars. Scan Perks is our product. Other prices are from each vendor’s public page, checked ${phrases.en.checkedOn}.`,
     sections: [
       {
         heading: 'Four questions that decide it',
@@ -546,7 +546,7 @@ export const blogArticles: BlogArticle[] = [
     publishedAt: '2026-01-10',
     updatedAt: '2026-11-28',
     answer:
-      `This guide covers one specific decision: how a customer joins your coffee shop loyalty program. For the full five-tool price comparison, read Best Loyalty Program for Coffee Shops (2026) first. A Wallet pass (Loopy Loyalty, LoyaltyPass) adds the card to Apple or Google Wallet with no extra app. Checkout loyalty (Square Loyalty) earns by phone number at your Square till (${phrases.en.squarePerMonthLocation}). An installed app (Scan Perks) needs one install per customer, then stamps by QR and lets you push offers (${phrases.en.starterPerMonth} after a ${phrases.en.trial}, ${phrases.en.noCard}). Prices checked ${phrases.en.checkedOn}.`,
+      `A customer joins your coffee shop loyalty program one of three ways: a Wallet pass (Loopy, LoyaltyPass) with no extra app, Square checkout by phone number, or an installed app (Scan Perks, ${phrases.en.starterPerMonth} after a ${phrases.en.trial}) that needs one install per customer. The five-tool price comparison is in the main guide.`,
     sections: [
       {
         heading: 'The three ways a customer can join',
@@ -595,6 +595,16 @@ export const blogArticles: BlogArticle[] = [
         question: 'Is a Wallet pass better than an app for coffee shop loyalty?',
         answer:
           `A Wallet pass skips the app install but gives you fewer ways to reach the customer later. An app costs one install and lets you push offers. Loopy Loyalty ($25/month) is Wallet-first. Brewstamp ($9/month after 50 stamps, as of Nov 2026) opens in the browser. Scan Perks (${phrases.en.starterPerMonth}) is app-based.`,
+      },
+      {
+        question: 'What happens when a customer points the phone camera at a Scan Perks QR?',
+        answer:
+          'The camera opens your venue page with the reward and a link to the Scan Perks app. It does not add a stamp. The stamp lands only when the customer scans the QR inside the installed app.',
+      },
+      {
+        question: 'Does the Scan Perks app cost customers anything?',
+        answer:
+          'No. The customer app is free on iPhone and Android. The owner pays for the plan, not the customer.',
       },
     ],
     clusterPage: {
@@ -679,8 +689,9 @@ export const blogArticles: BlogArticle[] = [
       'start a cafe stamp card',
     ],
     publishedAt: '2026-11-23',
+    updatedAt: '2026-11-28',
     answer:
-      `To start a loyalty program for a coffee shop, pick a simple rule (for example 8 stamps for a free coffee), print one counter QR, and ask every customer to scan it in a free app. Scan Perks does that without a POS install. One stamp per customer per shop per day. ${phrases.en.starterPerMonth} for ${phrases.en.scans} after a ${phrases.en.trial} with ${phrases.en.noCard}. Open app.scan-perks.com, Business tab, then Create my QR.`,
+      `To start a coffee shop loyalty program, pick a rule such as 8 stamps for a free coffee, print one counter QR, and ask customers to scan it in the free app. Scan Perks needs no POS: ${phrases.en.starterPerMonth} for ${phrases.en.scans} after a ${phrases.en.trial} with ${phrases.en.noCard}. Open app.scan-perks.com, then Create my QR.`,
     sections: [
       {
         heading: '1. Choose the reward before the software',

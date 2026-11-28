@@ -42,7 +42,7 @@ export const loyaltyPages: LoyaltyPage[] = [
     heroSeoLine:
       `US bar QR stamp card — Starter ${phrases.en.starterPerMo} (${phrases.en.scans}) after a ${phrases.en.trialShort} with ${phrases.en.noCard}.`,
     quickAnswer:
-      `A bar loyalty program rewards regulars with free drinks after repeat visits. Scan Perks runs it with one bar QR: guests scan it in the free Scan Perks app, earn stamps on a digital card, and you send happy-hour pushes from app.scan-perks.com — no POS. UK owners looking for a pub loyalty card or pub loyalty scheme should use those dedicated pages; this guide is for US bars.`,
+      `A bar loyalty program rewards regulars with a free drink after repeat visits. Scan Perks runs it from one bar QR scanned in the free app, with happy-hour double stamps and no POS. Starter is ${phrases.en.starterPerMonth} after a ${phrases.en.trial} with ${phrases.en.noCard}. This page is for US bars; UK pubs should read the pub loyalty card page.`,
     keywordCluster: [
       'bar loyalty programs',
       'bar loyalty program',

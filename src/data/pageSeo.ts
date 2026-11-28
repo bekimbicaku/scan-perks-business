@@ -2,16 +2,16 @@ import { phrases } from './site-facts';
 /** CTR-optimized titles & descriptions (GSC Oct 2026: pricing pos~5 / how~7 / features~10, near-zero CTR) */
 
 export const featuresSeo = {
-  title: `Scan Perks Features — QR Stamps & Offers | ${phrases.en.trialCap}`,
+  title: 'Features: QR Stamp Card, Offers, Analytics | Scan Perks',
   description:
-    `Scan Perks features for cafes and pubs: counter QR, free customer app, offers, analytics. ${phrases.en.trial}, then ${phrases.en.starterPerMo}. No POS.`,
+    `Scan Perks features for cafes and pubs: counter QR, stamp card in the free customer app, offers, visit analytics. ${phrases.en.trial}, then ${phrases.en.starterPerMo}. No POS.`,
   h1: 'Scan Perks Features for Cafes and Pubs',
   heroSeoLine:
     'Everything owners need for a cafe loyalty app or pub loyalty card: counter QR, stamps, offers and visit analytics.',
   heroDesc:
     'QR stamps, push offers, visit analytics, and print-ready posters. No POS. Setup in about 5 minutes — then open the app and go live.',
   directAnswer:
-    `Scan Perks includes a QR code loyalty program, digital stamp rewards, offers pushed to members, happy-hour double stamps, birthday treats, visit analytics, local discovery listing, and print-ready QR posters. It does not require POS integration or extra hardware — setup takes about 5 minutes. ${phrases.en.stampLine}`,
+    'Scan Perks includes a counter QR, digital stamp cards, push offers, happy-hour double stamps, birthday treats, and visit analytics. It needs no POS or extra hardware, and setup takes about 5 minutes. Customers collect stamps in the installed Scan Perks app; owners use the web dashboard.',
 };
 
 export const pricingSeo = {

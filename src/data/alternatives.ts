@@ -110,7 +110,7 @@ export function getAlternative(slug: string): Alternative | undefined {
 export function alternativeMeta(page: Alternative): { title: string; description: string; heading: string } {
   if (page.slug === 'brewstamp-alternative') {
     return {
-      title: 'Brewstamp Alternatives (2026) | Scan Perks',
+      title: 'Brewstamp Alternatives for Cafes and Pubs | Scan Perks',
       description: `Brewstamp alternatives for cafe and pub owners. Compare how customers join and whether a POS is required. Scan Perks is ${phrases.en.rangePerMonth} after a ${phrases.en.trial}.`,
       heading: 'Brewstamp alternatives',
     };
@@ -132,5 +132,5 @@ export function alternativeSiblings(slug: string): Alternative[] {
 export function alternativeOpening(page: Alternative): string {
   const competitorPrice = competitorPriceLabel(page.price).text;
   const pos = page.posRequired.endsWith('.') ? page.posRequired : `${page.posRequired}.`;
-  return `Owners comparing ${page.name} to Scan Perks use a counter QR stamp card for cafes, pubs, and bars. Customers collect stamps only in the installed Scan Perks app; ${phrases.en.oneVenuePerLogin}. After a ${phrases.en.trial} with ${phrases.en.noCard}, Starter is ${phrases.en.starterPerMonth} for ${phrases.en.scans} and Growth is ${phrases.en.growthPerMonth} for ${phrases.en.unlimitedScans} (not unlimited push). ${page.name} price: ${competitorPrice}. Customers join via ${page.joinMethod}. POS required: ${pos} When to pick ${page.name} instead: ${page.pickInstead}`;
+  return `Scan Perks is a counter QR stamp card for cafes, pubs, and bars; customers collect stamps only in the installed Scan Perks app. Starter is ${phrases.en.starterPerMonth} after a ${phrases.en.trial} with ${phrases.en.noCard}. ${page.name} price: ${competitorPrice}. Customers join via ${page.joinMethod}. POS required: ${pos}`;
 }
