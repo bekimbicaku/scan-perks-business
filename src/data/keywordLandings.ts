@@ -171,7 +171,7 @@ export const keywordLandings: LoyaltyPage[] = [
         answer: '8 to 10 stamps for one free drink is the usual range for independent cafes. Scan Perks suggests 8 stamps and a free coffee.',
       },
     ],
-    supportingPosts: ['best-coffee-loyalty-programs', 'best-mobile-loyalty-apps-coffee-shops-2026'],
+    supportingPosts: ['best-coffee-loyalty-programs', 'best-mobile-loyalty-apps-coffee-shops-2026', 'how-much-does-a-cafe-loyalty-program-cost', 'paper-punch-card-vs-digital-stamp-card-coffee-shop', 'how-many-stamps-for-a-free-coffee'],
     localMarkets: ['Coffee shops', 'Bakeries', 'Tea houses'],
   },
   {
@@ -314,7 +314,7 @@ export const keywordLandings: LoyaltyPage[] = [
           'For an independent, yes: same QR stamp idea. UK says “pub loyalty scheme”; US often says “bar loyalty program”. See /bar-loyalty-program/ and /pub-loyalty-card/.',
       },
     ],
-    supportingPosts: ['bar-customer-retention-tips'],
+    supportingPosts: ['bar-customer-retention-tips', 'pub-loyalty-scheme-ideas'],
     localMarkets: ['Independent pubs', 'UK free houses', 'US sports bars', 'Craft beer bars'],
   },
   {
@@ -452,7 +452,7 @@ export const keywordLandings: LoyaltyPage[] = [
           'The card is what the regular holds. The scheme is the whole offer: the rules, the reward, the happy-hour nights and how staff redeem it. Scan Perks covers both. See /pub-loyalty-scheme/.',
       },
     ],
-    supportingPosts: ['bar-customer-retention-tips'],
+    supportingPosts: ['bar-customer-retention-tips', 'pub-loyalty-scheme-ideas'],
     localMarkets: ['UK pubs', 'US sports bars', 'Neighborhood bars', 'Craft beer bars'],
   },
   {
@@ -568,7 +568,7 @@ export const keywordLandings: LoyaltyPage[] = [
           `No. Scan Perks runs independently of your till using one printed counter QR and app.scan-perks.com in any browser. If you already run Square POS, Square Loyalty is built into Square Plus at ${phrases.en.squarePerMonthLocation}.`,
       },
     ],
-    supportingPosts: ['best-coffee-loyalty-programs', 'how-to-choose-qr-loyalty-program-cafe'],
+    supportingPosts: ['best-coffee-loyalty-programs', 'how-to-choose-qr-loyalty-program-cafe', 'coffee-shop-loyalty-reward-ideas', 'do-loyalty-programs-work-for-small-cafes'],
     localMarkets: ['Coffee shops', 'Brunch cafes', 'Bakeries'],
   },
   {
@@ -701,7 +701,7 @@ export const keywordLandings: LoyaltyPage[] = [
           `The same thing as a QR code loyalty program: customers scan one code and collect stamps toward a reward. With Scan Perks that is a counter QR and the free Scan Perks app, from ${phrases.en.starterPerMonth}, with no POS.`,
       },
     ],
-    supportingPosts: ['how-to-choose-qr-loyalty-program-cafe'],
+    supportingPosts: ['how-to-choose-qr-loyalty-program-cafe', 'loyalty-program-without-pos-integration'],
     localMarkets: ['Cafes', 'Bars', 'Restaurants'],
   },
   {
@@ -762,7 +762,7 @@ export const keywordLandings: LoyaltyPage[] = [
           `Free for customers. For coffee shop owners: ${phrases.en.starterPerMonth} Starter or ${phrases.en.growthPerMonth} Growth. ${phrases.en.trial}, no annual contract.`,
       },
     ],
-    supportingPosts: ['best-mobile-loyalty-apps-coffee-shops-2026', 'best-coffee-loyalty-programs'],
+    supportingPosts: ['best-mobile-loyalty-apps-coffee-shops-2026', 'best-coffee-loyalty-programs', 'how-to-get-customers-to-join-your-cafe-loyalty-program'],
     localMarkets: ['US coffee shops', 'UK cafes', 'Canadian cafes'],
   },
   {

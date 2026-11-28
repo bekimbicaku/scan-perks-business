@@ -171,7 +171,7 @@ export const loyaltyPages: LoyaltyPage[] = [
           'Yes. Scan Perks push notifications reach loyalty members — ideal for happy hours, live music nights, and pub events.',
       },
     ],
-    supportingPosts: ['how-to-increase-repeat-customers-restaurant', 'best-loyalty-app-small-business'],
+    supportingPosts: ['how-to-increase-repeat-customers-restaurant', 'best-loyalty-app-small-business', 'bar-loyalty-program-ideas'],
   },
   {
     slug: 'restaurant-loyalty-program',
@@ -329,7 +329,7 @@ export const loyaltyPages: LoyaltyPage[] = [
           `Yes. Scan Perks Starter is ${phrases.en.starterPerMonth} for ${phrases.en.scansUpTo} — designed for independent cafes and coffee shops.`,
       },
     ],
-    supportingPosts: ['best-coffee-loyalty-programs', 'best-mobile-loyalty-apps-coffee-shops-2026', 'best-loyalty-app-small-business', 'qr-code-vs-punch-cards'],
+    supportingPosts: ['best-coffee-loyalty-programs', 'best-mobile-loyalty-apps-coffee-shops-2026', 'best-loyalty-app-small-business', 'qr-code-vs-punch-cards', 'how-much-does-a-cafe-loyalty-program-cost', 'how-many-stamps-for-a-free-coffee'],
   },
   {
     slug: 'qr-loyalty-program',
