@@ -41,14 +41,14 @@ export const localizedPages: LocalizedPageDef[] = [
   page('home', '/', {
     en: {
       slug: '',
-      metaTitle: `Scan Perks — QR Loyalty for Cafes & Pubs, ${phrases.en.starterPerMo}`,
+      metaTitle: `QR Stamp Card for Cafes, Pubs & Bars — ${phrases.en.starterPerMo} | Scan Perks`,
       description:
-        `Scan Perks is a QR stamp card for independent cafes, pubs and bars. Print one counter QR; customers scan it in the free app. No POS. ${phrases.en.trial}, then ${phrases.en.starterPerMo}.`,
+        `Owner QR stamp card for cafes, pubs and bars. Starter ${phrases.en.starterPerMo} (${phrases.en.scans}), ${phrases.en.trial} with ${phrases.en.noCard}. ${phrases.en.oneVenuePerLoginCap}. ${phrases.en.stampsInInstalledAppCap}. No POS.`,
       h1: 'Cafe Loyalty App & Pub Loyalty Scheme',
-      heroLine: `QR loyalty for cafe & bar owners — from ${phrases.en.starterPerMonth}.`,
+      heroLine: `QR stamp card for cafe & bar owners — Starter ${phrases.en.starterPerMo} (${phrases.en.scans}), ${phrases.en.trialShort}.`,
       directAnswer:
-        `Scan Perks is QR loyalty software for independent cafe, bar, and restaurant owners — not a chain consumer rewards app. Customers scan your venue QR to earn stamps; you manage programs at app.scan-perks.com from ${phrases.en.starterPerMonth}.`,
-      bullets: ['For venue owners', 'QR stamp rewards', 'iOS & Android', `${phrases.en.starterPerMo} Starter`],
+        `Scan Perks is a QR stamp card for independent cafe, pub, and bar owners — not a chain consumer rewards app. Starter is ${phrases.en.starterPerMonth} for ${phrases.en.scans} after a ${phrases.en.trial} with ${phrases.en.noCard}. ${phrases.en.oneVenuePerLoginCap}. ${phrases.en.stampsInInstalledAppCap}.`,
+      bullets: ['For venue owners', 'QR stamp card', phrases.en.trialShort, `Starter ${phrases.en.starterPerMo}`],
       sections: [],
       faqs: [],
       keywords: ['cafe loyalty app', 'pub loyalty scheme', 'qr code loyalty program'],
@@ -166,12 +166,14 @@ export const localizedPages: LocalizedPageDef[] = [
   page('pricing', '/pricing/', {
     en: {
       slug: 'pricing',
-      metaTitle: `Cafe Loyalty App — ${phrases.en.starterPerMo}, ${phrases.en.trialCap} | Scan Perks`,
-      description: `Coffee shop & pub loyalty from ${phrases.en.starterPerMo}. QR rewards, push offers. No $200/mo contracts.`,
-      h1: `Cafe & Pub Loyalty — From ${phrases.en.starterPrice}/Month`,
-      heroLine: `Starter is ${phrases.en.starterPerMonth} for ${phrases.en.scans}. Growth is ${phrases.en.growthPerMonth} for ${phrases.en.unlimitedScans}.`,
+      metaTitle: `Owner Loyalty Pricing — Starter ${phrases.en.starterPerMo}, Growth ${phrases.en.growthPerMo}`,
+      description:
+        `Cafe and pub owner pricing: Starter ${phrases.en.starterPerMo} (${phrases.en.scans}), Growth ${phrases.en.growthPerMo} (${phrases.en.unlimitedScans}). ${phrases.en.trial} with ${phrases.en.noCard}. No POS.`,
+      h1: 'Owner loyalty pricing for cafes, pubs & bars',
+      heroLine:
+        `Starter ${phrases.en.starterPerMo} (${phrases.en.scans}) or Growth ${phrases.en.growthPerMo} (${phrases.en.unlimitedScans}) after a ${phrases.en.trialShort} with ${phrases.en.noCard}.`,
       directAnswer:
-        `Scan Perks costs ${phrases.en.starterPerMonth} (Starter, ${phrases.en.scans}) or ${phrases.en.growthPerMonth} (Growth, ${phrases.en.unlimitedScans}). ${phrases.en.trial} with ${phrases.en.noCard}, no annual contract.`,
+        `Scan Perks is self-serve owner pricing: Starter ${phrases.en.starterPerMonth} for ${phrases.en.scans}, Growth ${phrases.en.growthPerMonth} for ${phrases.en.unlimitedScans} (not unlimited push). ${phrases.en.trial} with ${phrases.en.noCard}, no annual contract.`,
       bullets: [`Starter ${phrases.en.starterPerMo}`, `Growth ${phrases.en.growthPerMo}`, phrases.en.trial, 'Cancel anytime'],
       sections: [],
       faqs: [

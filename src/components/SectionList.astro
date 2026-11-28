@@ -1,0 +1,30 @@
+---
+interface Props {
+  bullets?: string[];
+  steps?: string[];
+}
+
+const { bullets, steps } = Astro.props;
+const items = steps ?? bullets ?? [];
+const Tag = steps ? 'ol' : 'ul';
+---
+
+{items.length > 0 && (
+  <Tag class="section-list">
+    {items.map((item) => <li>{item}</li>)}
+  </Tag>
+)}
+
+<style>
+  .section-list {
+    margin: 0.85rem 0 0;
+    padding-left: 1.3rem;
+    color: var(--text-secondary);
+    line-height: 1.7;
+    font-size: 1rem;
+  }
+
+  .section-list li + li {
+    margin-top: 0.4rem;
+  }
+</style>

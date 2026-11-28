@@ -22,13 +22,13 @@ export const directAnswers = {
   features:
     'Scan Perks includes a counter QR, digital stamp cards with an owner-set reward, an optional welcome stamp, birthday treats, happy-hour double stamps, offers that are pushed to members, and visit analytics. It does not need POS integration or hardware — setup takes about 5 minutes at app.scan-perks.com. Customers use the Scan Perks app on iPhone or Android.',
   pricing:
-    `Scan Perks costs ${phrases.en.starterPerMonth} (Starter, ${phrases.en.scansUpTo}) or ${phrases.en.growthPerMonth} (Growth, ${phrases.en.unlimitedScans}). Every venue starts with a ${phrases.en.trial} with ${phrases.en.noCard}; no annual contract. Enterprise hospitality loyalty tools typically cost $200+/month; Scan Perks is built for single-location independents.`,
+    `Scan Perks costs ${phrases.en.starterPerMonth} (Starter, ${phrases.en.scansUpTo}) or ${phrases.en.growthPerMonth} (Growth, ${phrases.en.unlimitedScans}). Every venue starts with a ${phrases.en.trial} with ${phrases.en.noCard}; no annual contract. Scan Perks is built for single-location independents.`,
   cafe:
-    `An independent cafe can replace paper punch cards with a counter QR: customers scan it in the free Scan Perks app and collect stamps toward a free drink you choose. Scan Perks is ${phrases.en.starterPerMonth} (${phrases.en.scans}) after a ${phrases.en.trial}, with no POS. Pick Loopy or LoyaltyPass if you want Apple/Google Wallet cards with no app; pick Square Loyalty if you already run Square POS.`,
+    `An independent cafe can replace paper punch cards with a counter QR: customers collect stamps only in the installed Scan Perks app toward a free drink you choose. Starter is ${phrases.en.starterPerMonth} for ${phrases.en.scans} after a ${phrases.en.trial} with ${phrases.en.noCard}. ${phrases.en.oneVenuePerLoginCap}. No POS. Pick Loopy or LoyaltyPass if you want Apple/Google Wallet cards with no app; pick Square Loyalty if you already run Square POS.`,
   qr:
-    `A QR code loyalty program is one code at the counter that customers scan to earn a stamp per visit. With Scan Perks the customer scans it in the free Scan Perks app; a phone camera opens the venue page with the reward and the app link. It is ${phrases.en.starterPerMonth}, no POS, about 5 minutes to set up, with a ${phrases.en.trial}.`,
+    'A QR code loyalty program is one code at the counter that customers scan to earn a stamp per visit. With Scan Perks the customer scans it in the free Scan Perks app; a phone camera opens the venue page with the reward and the app link. Owners run the venue at app.scan-perks.com — about 5 minutes, no POS.',
   bar:
-    `Scan Perks runs pub loyalty schemes and bar loyalty cards with a QR at the bar: regulars scan it in the Scan Perks app, collect stamps toward a free drink, and can earn double stamps during your happy hour. ${phrases.en.rangeBareMonth} after a ${phrases.en.trial}. It replaces paper and plastic pub loyalty cards.`,
+    `Scan Perks runs pub loyalty schemes and bar loyalty cards with a QR at the bar: regulars scan it in the Scan Perks app, collect stamps toward a free drink, and can earn double stamps during your happy hour. Owners manage the venue at app.scan-perks.com — no POS. It replaces paper and plastic pub loyalty cards.`,
 } as const;
 
 export const platformStats = {
@@ -88,7 +88,7 @@ export const scanPerksFeatureList = [
 ] as const;
 
 export const loyaltyComparisonTable: ComparisonRow[] = [
-  { feature: 'Monthly cost', scanPerks: phrases.en.rangeBare, punchCards: '$0–20 printing', enterprise: '$200–500+', competitor: `Square Plus ${phrases.en.squarePerMo}` },
+  { feature: 'Monthly cost', scanPerks: phrases.en.rangeBare, punchCards: '$0–20 printing', enterprise: 'Varies by vendor', competitor: `Square Plus ${phrases.en.squarePerMo}` },
   { feature: 'Setup time', scanPerks: '~5 minutes', punchCards: 'Immediate', enterprise: 'Weeks', competitor: '1–3 days' },
   { feature: 'POS required', scanPerks: 'No', punchCards: 'No', enterprise: 'Often yes', competitor: 'Square POS only' },
   { feature: 'Mobile app (customer)', scanPerks: 'iOS + Android (required)', punchCards: 'No', enterprise: 'Yes', competitor: 'Varies' },
