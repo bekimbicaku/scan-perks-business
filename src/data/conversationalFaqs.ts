@@ -9,7 +9,7 @@ export const pricingFaqs: FaqItem[] = [
   {
     question: 'How much does a cafe or bar loyalty program cost per month?',
     answer:
-      `Scan Perks costs ${phrases.en.starterPerMonth} (Starter, ${phrases.en.scansUpTo}) or ${phrases.en.growthPerMonth} (Growth, ${phrases.en.unlimitedScans}). Both include QR loyalty, analytics, and a ${phrases.en.trial} — vs $200+/month for enterprise loyalty software.`,
+      `Scan Perks costs ${phrases.en.starterPerMonth} (Starter, ${phrases.en.scansUpTo}) or ${phrases.en.growthPerMonth} (Growth, ${phrases.en.unlimitedScans}). Both include QR loyalty, analytics, and a ${phrases.en.trial}.`,
   },
   {
     question: 'Is there a free trial for Scan Perks loyalty software?',

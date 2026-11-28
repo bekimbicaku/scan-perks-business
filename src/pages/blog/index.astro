@@ -2,12 +2,16 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Nav from '../../components/Nav.astro';
 import Footer from '../../components/Footer.astro';
+import AnswerFirst from '../../components/AnswerFirst.astro';
+import AppCta from '../../components/AppCta.astro';
+import InternalLinks from '../../components/InternalLinks.astro';
+import { phrases } from '../../data/site-facts';
 import { blogArticles } from '../../data/blogArticles';
 ---
 
 <BaseLayout
-  title="Coffee & Bar Loyalty Guides | Scan Perks"
-  description="Guides for cafe and bar owners: best coffee loyalty apps, how to start a stamp card, QR loyalty, and restaurant apps. Prices from the Scan Perks plans."
+  title="Coffee Shop, Pub & Bar Loyalty Guides | Scan Perks"
+  description={`Owner guides on coffee shop loyalty programs, wallet pass vs app, QR stamp cards, and bar retention. Starter ${phrases.en.starterPerMo} after a ${phrases.en.trialShort}.`}
   path="/blog/"
   breadcrumbs={[{ name: 'Home', path: '/' }, { name: 'Blog', path: '/blog/' }]}
 >
@@ -15,9 +19,26 @@ import { blogArticles } from '../../data/blogArticles';
 
   <section class="page-hero">
     <div class="container reveal">
-      <span class="section__label">Blog</span>
-      <h1 class="page-hero__title">Grow Your Business with <span class="gradient-text">Loyalty Insights</span></h1>
-      <p class="page-hero__desc">Guides on bar loyal customers, restaurant retention, and affordable loyalty programs.</p>
+      <span class="section__label">Owner Guides</span>
+      <h1 class="page-hero__title">Coffee Shop, Pub &amp; Bar Loyalty Guides</h1>
+      <p class="page-hero__desc">Practical comparisons and counter playbooks for independent venue owners — pricing, setup, and retention without POS lock-in.</p>
+      <div class="hero__actions" style="justify-content:center; margin-top:1.5rem;">
+        <AppCta class="btn btn--primary btn--lg" position="hero">Start free trial</AppCta>
+        <a href="/cafe-loyalty-app/" class="btn btn--glass btn--lg">Cafe Loyalty App</a>
+        <a href="/pricing/" class="btn btn--glass btn--lg">Pricing ({phrases.en.starterPerMo})</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--sm">
+    <div class="container">
+      <AnswerFirst
+        label="Start with our 2026 comparison"
+        answer={`Comparing tools for a cafe? Read our five-tool breakdown at Best Loyalty Program for Coffee Shops (2026) — covering Scan Perks (${phrases.en.starterPerMo}), Brewstamp ($9/mo), Loopy ($25/mo), Square Plus (${phrases.en.squarePerMo}), and LoyaltyPass — or jump straight to the Cafe Loyalty App overview.`}
+      />
+      <p style="margin-top:0.85rem; font-size:0.95rem;">
+        <a href="/blog/best-coffee-loyalty-programs/" style="color:var(--cyan-400); font-weight:600;">Read: Best Loyalty Program for Coffee Shops (2026) →</a>
+      </p>
     </div>
   </section>
 
@@ -35,5 +56,6 @@ import { blogArticles } from '../../data/blogArticles';
     </div>
   </section>
 
+  <InternalLinks />
   <Footer />
 </BaseLayout>

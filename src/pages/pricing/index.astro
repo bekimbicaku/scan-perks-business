@@ -13,7 +13,8 @@ import { pricingSeo } from '../../data/pageSeo';
 import { pricingFaqs } from '../../data/conversationalFaqs';
 import { loyaltyComparisonTable, competitorComparisonIntro } from '../../data/geoContent';
 import { getHreflangLinks, getPageDef } from '../../i18n/pages';
-import { phrases } from '../../data/site-facts';
+import SectionList from '../../components/SectionList.astro';
+import { phrases, siteFacts } from '../../data/site-facts';
 ---
 
 <BaseLayout
@@ -30,11 +31,14 @@ import { phrases } from '../../data/site-facts';
   <Hero>
     <span class="section__label">Pricing</span>
     <h1 class="page-hero__title">{pricingSeo.h1}</h1>
-    <p class="page-hero__desc">{pricingSeo.heroDesc}</p>
+    <p class="page-hero__seo-line">{pricingSeo.heroSeoLine}</p>
     <div class="hero__actions hero__actions--center">
       <AppCta class="btn btn--primary btn--lg" position="hero">Start free trial</AppCta>
-      <a href="/how-it-works/" class="btn btn--glass btn--lg">See How It Works</a>
+      <a href="/cafe-loyalty-app/" class="btn btn--glass btn--lg">Cafe Loyalty App</a>
     </div>
+    <p class="page-hero__note">
+      Owners: web dashboard at app.scan-perks.com · No POS · Cancel anytime
+    </p>
   </Hero>
 
   <section class="section section--sm">
@@ -47,9 +51,26 @@ import { phrases } from '../../data/site-facts';
     <div class="container">
       <PricingCards />
       <p style="text-align:center; margin-top:1.25rem; color:var(--text-secondary); font-weight:600;">{phrases.en.noCardNeeded}</p>
-      <p style="text-align:center; margin-top:1.5rem; color:var(--text-muted); font-size:0.9rem;">
-        vs $200+/mo enterprise loyalty — <a href="/features/" style="color:var(--cyan-400);">compare features</a>
-      </p>
+    </div>
+  </section>
+
+  <section class="section section--sm">
+    <div class="container">
+      <div class="glass-card reveal">
+        <h2 class="feature-card__title" style="font-size:1.35rem;">From trial to paying: what happens to your QR</h2>
+        <SectionList
+          steps={[
+            `You tap Create my QR at app.scan-perks.com. The ${phrases.en.trial} starts, with ${phrases.en.noCard}.`,
+            `Customers collect stamps in the Scan Perks app for ${siteFacts.trial.days} days. Nothing is billed.`,
+            `Before day ${siteFacts.trial.days}, add a card to continue on Starter at ${phrases.en.starterPerMonth} for ${phrases.en.scans}.`,
+            `If your counter is busier than that, switch to Growth at ${phrases.en.growthPerMonth} for ${phrases.en.unlimitedScans}. Unlimited scans does not mean unlimited push.`,
+            'If you add no card, the QR stops adding new stamps. Stamps customers already earned are kept.',
+          ]}
+        />
+        <p class="feature-card__desc" style="margin-top:1rem; font-size:1rem;">
+          {phrases.en.oneVenuePerLoginCap}. {phrases.en.stampsInInstalledAppCap}. Plans are month-to-month; cancel anytime.
+        </p>
+      </div>
     </div>
   </section>
 

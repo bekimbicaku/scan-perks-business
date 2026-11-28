@@ -41,14 +41,14 @@ export const localizedPages: LocalizedPageDef[] = [
   page('home', '/', {
     en: {
       slug: '',
-      metaTitle: `Scan Perks — QR Loyalty for Cafes & Pubs, ${phrases.en.starterPerMo}`,
+      metaTitle: `QR Stamp Card for Cafes, Pubs & Bars — ${phrases.en.starterPerMo} | Scan Perks`,
       description:
-        `Scan Perks is a QR stamp card for independent cafes, pubs and bars. Print one counter QR; customers scan it in the free app. No POS. ${phrases.en.trial}, then ${phrases.en.starterPerMo}.`,
+        `Owner QR stamp card for cafes, pubs and bars. Starter ${phrases.en.starterPerMo} (${phrases.en.scans}), ${phrases.en.trial} with ${phrases.en.noCard}. ${phrases.en.oneVenuePerLoginCap}. ${phrases.en.stampsInInstalledAppCap}. No POS.`,
       h1: 'Cafe Loyalty App & Pub Loyalty Scheme',
-      heroLine: `QR loyalty for cafe & bar owners — from ${phrases.en.starterPerMonth}.`,
+      heroLine: `QR stamp card for cafe & bar owners — Starter ${phrases.en.starterPerMo} (${phrases.en.scans}), ${phrases.en.trialShort}.`,
       directAnswer:
-        `Scan Perks is QR loyalty software for independent cafe, bar, and restaurant owners — not a chain consumer rewards app. Customers scan your venue QR to earn stamps; you manage programs at app.scan-perks.com from ${phrases.en.starterPerMonth}.`,
-      bullets: ['For venue owners', 'QR stamp rewards', 'iOS & Android', `${phrases.en.starterPerMo} Starter`],
+        `Scan Perks is a QR stamp card for independent cafe, pub, and bar owners — not a chain consumer rewards app. Starter is ${phrases.en.starterPerMonth} for ${phrases.en.scans} after a ${phrases.en.trial} with ${phrases.en.noCard}. ${phrases.en.oneVenuePerLoginCap}. ${phrases.en.stampsInInstalledAppCap}.`,
+      bullets: ['For venue owners', 'QR stamp card', phrases.en.trialShort, `Starter ${phrases.en.starterPerMo}`],
       sections: [],
       faqs: [],
       keywords: ['cafe loyalty app', 'pub loyalty scheme', 'qr code loyalty program'],
@@ -69,8 +69,8 @@ export const localizedPages: LocalizedPageDef[] = [
           body: 'Un programa de fidelización para cafeterías debe ser rápido en barra. Con Scan Perks el cliente escanea el QR, acumula sellos (p. ej. 9 cafés = 1 gratis) y el dueño ve quiénes son los habituales.',
         },
         {
-          heading: 'Más barato que el software enterprise',
-          body: `Las suites de fidelización cuestan a menudo 200 $/mes o más. Scan Perks cuesta ${phrases.es.rangePerMonth}, con prueba de ${phrases.es.trialDays} y sin contrato anual.`,
+          heading: 'Más barato que las suites enterprise',
+          body: `Scan Perks cuesta ${phrases.es.rangePerMonth}, con prueba de ${phrases.es.trialDays} (${phrases.es.noCard}) y sin contrato anual.`,
         },
       ],
       faqs: [
@@ -84,57 +84,71 @@ export const localizedPages: LocalizedPageDef[] = [
     },
     de: {
       slug: '',
-      metaTitle: `Scan Perks — QR-Stempelkarte ab ${phrases.de.starterPerMonth}, ${phrases.de.trialDays} testen`,
+      metaTitle: `Scan Perks — Treueprogramm Cafés & QR-Stempelkarte`,
       description:
-        `Digitales Treueprogramm für Cafés, Bars & Restaurants. QR-Stempel ab ${phrases.de.starterPerMonth}. ${phrases.de.trialDays} kostenlos testen.`,
+        `Treueprogramm Cafés, Bars & Pubs: QR-Stempelkarte in der App. ${phrases.de.trialDays} testen (${phrases.de.noCard}), Starter ${phrases.de.starterPerMonth} (${phrases.de.scans}).`,
       h1: 'QR-Stempelkarte für Cafés, Pubs und Bars',
-      heroLine: `QR-Treueprogramm für unabhängige Cafés — ab ${phrases.de.starterPerMonth}.`,
+      heroLine: `Treueprogramm Cafés & Bars — Starter ${phrases.de.starterPerMonth} (${phrases.de.scans}), ${phrases.de.trialDays} testen (${phrases.de.noCard}).`,
       directAnswer:
-        `Scan Perks ist ein digitales Treueprogramm für Cafés, Bars und Restaurants. Gäste scannen einen QR-Code und sammeln Stempel; Betreiber steuern Belohnungen unter app.scan-perks.com ab ${phrases.de.starterPerMonth} — ohne Kassensystem-Anbindung.`,
-      bullets: ['QR-Stempelkarten', 'iOS- & Android-Apps', 'Kein POS nötig', `Ab ${phrases.de.starterPerMonth}`],
+        `Scan Perks ist eine QR-Stempelkarte für unabhängige Cafés, Bars und Restaurants. Gäste sammeln Stempel in der kostenlosen Scan-Perks-App (iOS/Android); Betreiber verwalten alles unter app.scan-perks.com ab ${phrases.de.starterPerMonth} — ohne Kassensystem und 1 Standort pro Login.`,
+      bullets: ['Treueprogramm Cafés', 'Stempel in der App', '1 Standort pro Login', `Ab ${phrases.de.starterPerMonth}`],
       sections: [
         {
-          heading: 'Treueprogramm für Cafés — schnell an der Theke',
-          body: 'Scan Perks ersetzt Papier-Stempelkarten: Gäste scannen den QR-Code, sammeln z. B. 9 Stempel für einen Gratis-Kaffee. Ideal für unabhängige Cafés in Deutschland, Österreich und der Schweiz.',
+          heading: 'Treueprogramm Cafés — Ablauf an der Theke',
+          body: 'Du druckst einen QR-Code für die Theke und legst fest, ab wie vielen Stempeln es ein Gratisgetränk gibt (z. B. 8 Stempel). Gäste scannen in der kostenlosen Scan-Perks-App; die Handykamera allein öffnet nur die Standort-Seite mit App-Link ohne Stempel. Maximal 1 Scan pro Gast und Tag.',
         },
         {
-          heading: 'Günstiger als Enterprise-Loyalty',
-          body: `Enterprise-Lösungen kosten oft 200 $+ /Monat. Scan Perks startet bei ${phrases.de.starterPerMonth}, ${phrases.de.trialDays} Test, ${phrases.de.noCard}, monatlich kündbar.`,
+          heading: 'Feste monatliche Preise ohne Enterprise-Vertrag',
+          body: `Starter kostet ${phrases.de.starterPerMonth} (${phrases.de.scans}), Growth ${phrases.de.growthPerMonth} (${phrases.de.unlimitedScans}, keine unbegrenzten Push-Nachrichten). Vorab ${phrases.de.trialDays} testen, ${phrases.de.noCard}, monatlich kündbar.`,
         },
       ],
       faqs: [
         {
           question: 'Was ist ein digitales Treueprogramm für Cafés?',
           answer:
-            `Ein System, das Stammgäste mit Stempeln oder Gratisgetränken belohnt. Scan Perks digitalisiert das per QR — ab ${phrases.de.starterPerMonth}, ohne POS.`,
+            `Ein System, das Stammgäste mit Stempeln und Gratisgetränken belohnt. Scan Perks digitalisiert das per Theken-QR — ${phrases.de.starterPerMonth}, ohne POS-Integration.`,
+        },
+        {
+          question: 'Müssen Gäste für Scan Perks eine App installieren?',
+          answer:
+            'Ja, die kostenlose Scan-Perks-App für iPhone oder Android. Nur in der installierten App werden Stempel gutgeschrieben; über die App kannst du auch Push-Angebote senden.',
         },
       ],
-      keywords: ['QR-Stempelkarte für Cafés, Pubs und Bars', 'Treueprogramm Café', 'QR Stempelkarte Café'],
+      keywords: ['Treueprogramm Cafés', 'QR-Stempelkarte Café', 'Treueprogramm für Cafés'],
     },
     fr: {
       slug: '',
-      metaTitle: `Scan Perks — Fidélité café dès ${phrases.fr.starterPerMonth}, essai ${phrases.fr.trialDays}`,
+      metaTitle: `Scan Perks — Programme de fidélité cafés dès ${phrases.fr.starterPerMonth}`,
       description:
-        `Programme de fidélité QR pour cafés, bars et restaurants. Tampons digitaux dès ${phrases.fr.starterPerMonth}. Essai ${phrases.fr.trialDays}.`,
+        `Fidélité QR pour cafés, bars & restos : tampons dans l’app gratuite. Essai ${phrases.fr.trialDays} (${phrases.fr.noCard}), puis ${phrases.fr.starterPerMonth} (${phrases.fr.scans}).`,
       h1: 'Programme de fidélité numérique pour cafés',
-      heroLine: `Fidélité QR pour cafés indépendants — dès ${phrases.fr.starterPerMonth}.`,
+      heroLine: `Fidélité QR pour cafés indépendants — Starter ${phrases.fr.starterPerMonth} (${phrases.fr.scans}), essai ${phrases.fr.trialDays} (${phrases.fr.noCard}).`,
       directAnswer:
-        `Scan Perks est un programme de fidélité QR pour cafés, bars et restaurants indépendants. Les clients scannent un QR pour gagner des tampons ; le commerçant gère les récompenses sur app.scan-perks.com dès ${phrases.fr.starterPerMonth}, sans intégration caisse.`,
-      bullets: ['Tampons QR', 'Apps iOS & Android', 'Sans caisse obligatoire', `Dès ${phrases.fr.starterPerMonth}`],
+        `Scan Perks est une carte à tampons QR pour cafés, bars et restaurants indépendants. Les clients scannent le QR du comptoir dans l’app gratuite Scan Perks (iOS/Android) ; le gérant pilote tout sur app.scan-perks.com dès ${phrases.fr.starterPerMonth} — sans caisse, 1 établissement par compte.`,
+      bullets: ['Tampons dans l’app gratuite', '1 établissement par compte', 'Sans caisse obligatoire', `Dès ${phrases.fr.starterPerMonth}`],
       sections: [
         {
-          heading: 'Fidélité café pensée pour le comptoir',
-          body: 'Un programme de fidélité pour cafés doit être rapide. Avec Scan Perks, le client scanne, cumule des tampons (ex. 9 cafés = 1 offert) et le gérant voit ses habitués.',
+          heading: 'Comment ça marche au comptoir',
+          body: 'Imprimez un QR pour le comptoir et choisissez votre récompense (ex. 8 tampons = 1 café offert). Le client scanne dans l’app gratuite Scan Perks (1 scan par jour et par lieu) ; l’appareil photo classique ouvre la page du café avec le lien de l’app sans ajouter de tampon.',
+        },
+        {
+          heading: 'Tarifs simples, sans contrat caisse',
+          body: `Starter coûte ${phrases.fr.starterPerMonth} (${phrases.fr.scans}) et Growth ${phrases.fr.growthPerMonth} (${phrases.fr.unlimitedScans}, hors notifications push illimitées). Essai ${phrases.fr.trialDays}, ${phrases.fr.noCard}, résiliable à tout moment.`,
         },
       ],
       faqs: [
         {
           question: 'Qu’est-ce qu’un programme de fidélité pour cafés ?',
           answer:
-            `Un système de récompenses (tampons, points, boissons offertes). Scan Perks le digitalise via QR — dès ${phrases.fr.starterPerMonth}, apps iOS/Android.`,
+            `Un système de carte à tampons récompensant les visites régulières. Scan Perks le gère avec un QR au comptoir — dès ${phrases.fr.starterPerMonth}, sans intégration caisse.`,
+        },
+        {
+          question: 'Les clients doivent-ils télécharger une application ?',
+          answer:
+            'Oui, l’app gratuite Scan Perks sur iOS ou Android. Les tampons sont collectés uniquement dans l’app installée, ce qui vous permet aussi d’envoyer des offres push.',
         },
       ],
-      keywords: ['programme de fidélité numérique pour cafés', 'fidélité café QR', 'carte de fidélité café'],
+      keywords: ['programme de fidélité pour cafés', 'fidélité café QR', 'carte de fidélité café'],
     },
     it: {
       slug: '',
@@ -166,18 +180,20 @@ export const localizedPages: LocalizedPageDef[] = [
   page('pricing', '/pricing/', {
     en: {
       slug: 'pricing',
-      metaTitle: `Cafe Loyalty App — ${phrases.en.starterPerMo}, ${phrases.en.trialCap} | Scan Perks`,
-      description: `Coffee shop & pub loyalty from ${phrases.en.starterPerMo}. QR rewards, push offers. No $200/mo contracts.`,
-      h1: `Cafe & Pub Loyalty — From ${phrases.en.starterPrice}/Month`,
-      heroLine: `Starter is ${phrases.en.starterPerMonth} for ${phrases.en.scans}. Growth is ${phrases.en.growthPerMonth} for ${phrases.en.unlimitedScans}.`,
+      metaTitle: `Owner Loyalty Pricing — Starter ${phrases.en.starterPerMo}, Growth ${phrases.en.growthPerMo}`,
+      description:
+        `Cafe and pub owner pricing: Starter ${phrases.en.starterPerMo} (${phrases.en.scans}), Growth ${phrases.en.growthPerMo} (${phrases.en.unlimitedScans}). ${phrases.en.trial} with ${phrases.en.noCard}. No POS.`,
+      h1: 'Owner loyalty pricing for cafes, pubs & bars',
+      heroLine:
+        `Starter ${phrases.en.starterPerMo} (${phrases.en.scans}) or Growth ${phrases.en.growthPerMo} (${phrases.en.unlimitedScans}) after a ${phrases.en.trialShort} with ${phrases.en.noCard}.`,
       directAnswer:
-        `Scan Perks costs ${phrases.en.starterPerMonth} (Starter, ${phrases.en.scans}) or ${phrases.en.growthPerMonth} (Growth, ${phrases.en.unlimitedScans}). ${phrases.en.trial} with ${phrases.en.noCard}, no annual contract.`,
+        `Scan Perks is self-serve owner pricing: Starter ${phrases.en.starterPerMonth} for ${phrases.en.scans}, Growth ${phrases.en.growthPerMonth} for ${phrases.en.unlimitedScans} (not unlimited push). ${phrases.en.trial} with ${phrases.en.noCard}, no annual contract.`,
       bullets: [`Starter ${phrases.en.starterPerMo}`, `Growth ${phrases.en.growthPerMo}`, phrases.en.trial, 'Cancel anytime'],
       sections: [],
       faqs: [
         {
           question: 'How much does cafe loyalty software cost?',
-          answer: `Scan Perks: ${phrases.en.starterPerMonth} Starter or ${phrases.en.growthPerMonth} Growth. Enterprise tools often cost $200+/month.`,
+          answer: `Scan Perks: ${phrases.en.starterPerMonth} Starter (${phrases.en.scans}) or ${phrases.en.growthPerMonth} Growth (${phrases.en.unlimitedScans}) after a ${phrases.en.trial} with ${phrases.en.noCard}.`,
         },
       ],
       keywords: ['cafe loyalty pricing', 'loyalty app cost'],
@@ -195,46 +211,72 @@ export const localizedPages: LocalizedPageDef[] = [
       faqs: [
         {
           question: '¿Cuánto cuesta un programa de fidelización para cafeterías?',
-          answer: `Scan Perks: ${phrases.es.starterPerMonth} o ${phrases.es.growthPerMonth}. El software enterprise suele superar los 200 $/mes.`,
+          answer: `Scan Perks: ${phrases.es.starterPerMonth} (${phrases.es.scans}) o ${phrases.es.growthPerMonth} (${phrases.es.unlimitedScans}), con prueba de ${phrases.es.trialDays} y ${phrases.es.noCard}.`,
         },
       ],
       keywords: ['precio programa fidelización cafetería', 'app fidelización coste'],
     },
     de: {
       slug: 'preise',
-      metaTitle: `Scan Perks Preise — ab ${phrases.de.starterPerMonth}, ${phrases.de.trialDays} testen`,
-      description: `Café-Treueprogramm ab ${phrases.de.starterPerMonth}. ${phrases.de.trialDays} testen. Kein Jahresvertrag.`,
+      metaTitle: `Preise Treueprogramm Cafés — ab ${phrases.de.starterPerMonth} | Scan Perks`,
+      description: `Scan Perks Preise für Cafés & Bars: Starter ${phrases.de.starterPerMonth} (${phrases.de.scans}), Growth ${phrases.de.growthPerMonth} (${phrases.de.unlimitedScans}). ${phrases.de.trialDays} testen, ${phrases.de.noCard}.`,
       h1: 'Preise für Cafés & Bars',
-      heroLine: `Starter: ${phrases.de.starterPerMonth}, ${phrases.de.scans}. Growth: ${phrases.de.growthPerMonth}, ${phrases.de.unlimitedScans}.`,
+      heroLine: `Starter: ${phrases.de.starterPerMonth} (${phrases.de.scans}). Growth: ${phrases.de.growthPerMonth} (${phrases.de.unlimitedScans}).`,
       directAnswer:
-        `Scan Perks kostet ${phrases.de.starterPerMonth} (Starter, ${phrases.de.scans}) oder ${phrases.de.growthPerMonth} (Growth, ${phrases.de.unlimitedScans}). ${phrases.de.trialDays} Test, ${phrases.de.noCard}, monatlich kündbar.`,
-      bullets: [`Starter ${phrases.de.starterPerMonth}`, `Growth ${phrases.de.growthPerMonth}`, `${phrases.de.trialDays} gratis`, 'Jederzeit kündbar'],
-      sections: [],
+        `Scan Perks kostet ${phrases.de.starterPerMonth} (Starter, ${phrases.de.scans}) oder ${phrases.de.growthPerMonth} (Growth, ${phrases.de.unlimitedScans}). ${phrases.de.trialDays} Test, ${phrases.de.noCard}, 1 Standort pro Login, monatlich kündbar.`,
+      bullets: [`Starter ${phrases.de.starterPerMonth}`, `Growth ${phrases.de.growthPerMonth}`, `${phrases.de.trialDays} testen`, 'Jederzeit kündbar'],
+      sections: [
+        {
+          heading: 'Starter vs. Growth',
+          body: `Starter (${phrases.de.starterPerMonth}) deckt ${phrases.de.scans} ab — genug für die meisten kleinen Cafés. Growth (${phrases.de.growthPerMonth}) bietet ${phrases.de.unlimitedScans} für stark besuchte Theken und Bars (Push-Nachrichten bleiben sinnvoll begrenzt).`,
+        },
+        {
+          heading: `Was nach den ${phrases.de.trialDays} passiert`,
+          body: `Die Testphase startet beim Erstellen des QR-Codes auf app.scan-perks.com (${phrases.de.noCard}). Ohne Zahlungsmittel pausiert nach 14 Tagen die Vergabe neuer Stempel; bereits gesammelte Stempel der Gäste bleiben erhalten.`,
+        },
+      ],
       faqs: [
         {
           question: 'Was kostet ein Treueprogramm für Cafés?',
-          answer: `Scan Perks: ${phrases.de.orPerMonth}. Enterprise-Lösungen oft 200 $+ /Monat.`,
+          answer: `Scan Perks kostet ${phrases.de.orPerMonth}, inklusive ${phrases.de.trialDays} Test (${phrases.de.noCard}). Für Gäste ist die Scan-Perks-App kostenlos.`,
+        },
+        {
+          question: 'Brauche ich pro Filiale einen eigenen Tarif?',
+          answer: 'Ja. Ein Login gilt für einen Standort (1 Standort pro Login). Ein zweites Café erhält ein eigenes Konto.',
         },
       ],
-      keywords: ['Treueprogramm Kosten Café', 'Loyalty Software Preis'],
+      keywords: ['Treueprogramm Cafés Preise', 'Treueprogramm Kosten Café', 'Loyalty Software Preis'],
     },
     fr: {
       slug: 'tarifs',
-      metaTitle: `Tarifs Scan Perks — dès ${phrases.fr.starterPerMonth}, essai ${phrases.fr.trialDays}`,
-      description: `Programme de fidélité dès ${phrases.fr.starterPerMonth}. Essai ${phrases.fr.trialDays}. Sans engagement annuel.`,
+      metaTitle: `Tarifs fidélité café — dès ${phrases.fr.starterPerMonth} | Scan Perks`,
+      description: `Tarifs Scan Perks pour cafés & bars : Starter ${phrases.fr.starterPerMonth} (${phrases.fr.scans}), Growth ${phrases.fr.growthPerMonth} (${phrases.fr.unlimitedScans}). Essai ${phrases.fr.trialDays}, ${phrases.fr.noCard}.`,
       h1: 'Tarifs pour cafés et bars',
-      heroLine: `Starter : ${phrases.fr.starterPerMonth}, ${phrases.fr.scans}. Growth : ${phrases.fr.growthPerMonth}, ${phrases.fr.unlimitedScans}.`,
+      heroLine: `Starter : ${phrases.fr.starterPerMonth} (${phrases.fr.scans}). Growth : ${phrases.fr.growthPerMonth} (${phrases.fr.unlimitedScans}).`,
       directAnswer:
-        `Scan Perks coûte ${phrases.fr.starterPerMonth} (Starter, ${phrases.fr.scans}) ou ${phrases.fr.growthPerMonth} (Growth, ${phrases.fr.unlimitedScans}). Essai ${phrases.fr.trialDays}, ${phrases.fr.noCard}, sans contrat annuel.`,
+        `Scan Perks coûte ${phrases.fr.starterPerMonth} (Starter, ${phrases.fr.scans}) ou ${phrases.fr.growthPerMonth} (Growth, ${phrases.fr.unlimitedScans}). Essai ${phrases.fr.trialDays}, ${phrases.fr.noCard}, 1 établissement par compte, sans contrat annuel.`,
       bullets: [`Starter ${phrases.fr.starterPerMonth}`, `Growth ${phrases.fr.growthPerMonth}`, `${phrases.fr.trialDays} gratuits`, 'Résiliable'],
-      sections: [],
+      sections: [
+        {
+          heading: 'Starter vs Growth',
+          body: `Starter (${phrases.fr.starterPerMonth}) inclut ${phrases.fr.scans}, adapté à la majorité des cafés indépendants. Growth (${phrases.fr.growthPerMonth}) offre des ${phrases.fr.unlimitedScans} pour les comptoirs à fort passage (sans notifications push illimitées).`,
+        },
+        {
+          heading: `Après l’essai de ${phrases.fr.trialDays}`,
+          body: `L’essai démarre à la création du QR sur app.scan-perks.com (${phrases.fr.noCard}). Sans carte enregistrée après 14 jours, le QR n’ajoute plus de nouveaux tampons, mais les tampons déjà acquis par vos clients sont conservés.`,
+        },
+      ],
       faqs: [
         {
           question: 'Combien coûte un programme de fidélité pour cafés ?',
-          answer: `Scan Perks : ${phrases.fr.orPerMonth}. Les suites enterprise dépassent souvent 200 $/mois.`,
+          answer: `Scan Perks coûte ${phrases.fr.orPerMonth}, avec essai ${phrases.fr.trialDays} (${phrases.fr.noCard}). L’app client est gratuite.`,
+        },
+        {
+          question: 'Puis-je gérer plusieurs cafés avec un seul compte ?',
+          answer: 'Non, chaque compte correspond à 1 établissement. Un second café nécessite son propre abonnement.',
         },
       ],
-      keywords: ['prix programme fidélité café', 'coût logiciel fidélité'],
+      keywords: ['prix programme fidélité café', 'tarifs fidélité café QR', 'coût logiciel fidélité'],
     },
     it: {
       slug: 'prezzi',
@@ -249,7 +291,7 @@ export const localizedPages: LocalizedPageDef[] = [
       faqs: [
         {
           question: 'Quanto costa un programma fedeltà per bar?',
-          answer: `Scan Perks: ${phrases.it.orPerMonth}. I software enterprise spesso superano i 200 $/mese.`,
+          answer: `Scan Perks: ${phrases.it.orPerMonth} dopo una prova di ${phrases.it.trialDays} (${phrases.it.noCard}).`,
         },
       ],
       keywords: ['prezzo programma fedeltà bar', 'costo app loyalty'],

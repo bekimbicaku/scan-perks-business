@@ -120,7 +120,7 @@ export const loyaltyGuide: LoyaltyGuide = {
     {
       question: 'How much does a business loyalty program cost?',
       answer:
-        `Costs range from free punch cards (no data) to $200+/month for enterprise software. Scan Perks offers full digital loyalty for ${phrases.en.rangeBareMonth} with a ${phrases.en.trial}.`,
+        `Paper punch cards are free but give no data. Scan Perks offers full digital loyalty for ${phrases.en.rangeBareMonth} with a ${phrases.en.trial}.`,
     },
     {
       question: 'What is the best loyalty program for small business?',

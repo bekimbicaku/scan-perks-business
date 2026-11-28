@@ -39,22 +39,22 @@ const KEYWORD_LANDING_PRIORITY: Record<string, string> = {
 };
 
 const staticPages = [
-  { path: '/', priority: '1.0', changefreq: 'weekly', lastmod: '2026-10-07' },
-  { path: '/pub-loyalty-card/', priority: '1.0', changefreq: 'weekly', lastmod: '2026-10-07' },
-  { path: '/pub-loyalty-scheme/', priority: '1.0', changefreq: 'weekly', lastmod: '2026-10-07' },
-  { path: '/cafe-loyalty-app/', priority: '1.0', changefreq: 'weekly', lastmod: '2026-10-07' },
+  { path: '/', priority: '1.0', changefreq: 'weekly', lastmod: '2026-11-28' },
+  { path: '/pub-loyalty-card/', priority: '1.0', changefreq: 'weekly', lastmod: '2026-11-28' },
+  { path: '/pub-loyalty-scheme/', priority: '1.0', changefreq: 'weekly', lastmod: '2026-11-28' },
+  { path: '/cafe-loyalty-app/', priority: '1.0', changefreq: 'weekly', lastmod: '2026-11-28' },
   { path: '/coffee-loyalty-app/', priority: '0.5', changefreq: 'monthly', lastmod: '2026-11-06' },
   { path: '/coffee-shop-loyalty-app/', priority: '0.5', changefreq: 'monthly', lastmod: '2026-11-06' },
-  { path: '/coffee-shop-loyalty-programs/', priority: '0.99', changefreq: 'weekly', lastmod: '2026-10-07' },
-  { path: '/qr-code-loyalty-program/', priority: '1.0', changefreq: 'weekly', lastmod: '2026-10-07' },
-  { path: '/bar-loyalty-program/', priority: '0.95', changefreq: 'weekly' },
+  { path: '/coffee-shop-loyalty-programs/', priority: '0.99', changefreq: 'weekly', lastmod: '2026-11-28' },
+  { path: '/qr-code-loyalty-program/', priority: '1.0', changefreq: 'weekly', lastmod: '2026-11-28' },
+  { path: '/bar-loyalty-program/', priority: '0.95', changefreq: 'weekly', lastmod: '2026-11-28' },
   { path: '/g2/', priority: '0.9', changefreq: 'monthly' },
-  { path: '/faq/', priority: '0.98', changefreq: 'weekly', lastmod: '2026-10-07' },
+  { path: '/faq/', priority: '0.98', changefreq: 'weekly', lastmod: '2026-11-28' },
   { path: '/scanbucks/', priority: '0.95', changefreq: 'monthly' },
-  { path: '/how-it-works/', priority: '0.98', changefreq: 'weekly', lastmod: '2026-10-07' },
+  { path: '/how-it-works/', priority: '0.98', changefreq: 'weekly', lastmod: '2026-11-28' },
   { path: '/business-loyalty-program/', priority: '0.97', changefreq: 'weekly' },
   { path: '/features/', priority: '0.95', changefreq: 'weekly' },
-  { path: '/pricing/', priority: '0.98', changefreq: 'weekly', lastmod: '2026-10-07' },
+  { path: '/pricing/', priority: '0.98', changefreq: 'weekly', lastmod: '2026-11-28' },
   { path: '/about/', priority: '0.85', changefreq: 'monthly' },
   { path: '/contact/', priority: '0.7', changefreq: 'monthly' },
   { path: '/privacy/', priority: '0.3', changefreq: 'yearly', lastmod: '2026-11-10' },
@@ -62,6 +62,7 @@ const staticPages = [
   { path: '/blog/', priority: '0.85', changefreq: 'weekly' },
   { path: '/tools/scan-for-stamps/', priority: '0.6', changefreq: 'monthly', lastmod: '2026-11-10' },
   { path: '/tools/stamp-card-cost/', priority: '0.6', changefreq: 'monthly', lastmod: '2026-11-10' },
+  { path: '/tools/printable-stamp-card/', priority: '0.6', changefreq: 'monthly', lastmod: '2026-11-28' },
 ];
 
 type SitemapUrl = {

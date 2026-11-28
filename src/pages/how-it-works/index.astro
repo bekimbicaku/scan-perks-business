@@ -10,6 +10,7 @@ import AppCta from '../../components/AppCta.astro';
 import FAQSection from '../../components/FAQSection.astro';
 import PromoVideos from '../../components/PromoVideos.astro';
 import GuideScreens from '../../components/GuideScreens.astro';
+import InternalLinks from '../../components/InternalLinks.astro';
 import { promoVideos } from '../../data/videos';
 import { howItWorksGuideScreenIds } from '../../data/guideScreens';
 import {
@@ -50,8 +51,8 @@ const howToSchema = buildHowToSchema({
 ---
 
 <BaseLayout
-  title="How a QR Loyalty Program Works | Scan Perks"
-  description={`Print one counter QR. Customers scan it in the free Scan Perks app and collect stamps toward a free drink. Set up in 5 minutes, ${phrases.en.trial}, then ${phrases.en.starterPerMo}.`}
+  title="How QR Code Loyalty Works for Cafes & Bars | Scan Perks"
+  description={`How QR code loyalty works: one counter QR, customers stamp in the Scan Perks app, run it at app.scan-perks.com. ${phrases.en.trial}, ${phrases.en.noCard}.`}
   path="/how-it-works/"
   lang="en"
   hreflangLinks={getHreflangLinks(getPageDef('how-it-works')!)}
@@ -64,27 +65,23 @@ const howToSchema = buildHowToSchema({
   <section class="page-hero">
     <div class="container reveal">
       <span class="section__label">How It Works</span>
-      <h1 class="page-hero__title">How a QR loyalty program works</h1>
-      <p class="page-hero__desc">
-        Print a counter QR. Customers scan it in the free Scan Perks app and collect stamps toward your reward. You track visits from app.scan-perks.com. About 5 minutes, {phrases.en.trial}, then from {phrases.en.starterPerMonth}.
+      <h1 class="page-hero__title">How a QR code loyalty program works at your counter</h1>
+      <p class="page-hero__seo-line">
+        Print one counter QR — customers stamp in the free Scan Perks app; you run the venue at app.scan-perks.com.
       </p>
       <div class="hero__actions" style="justify-content:center; margin-top:1.5rem;">
         <AppCta class="btn btn--primary btn--lg">Start free trial</AppCta>
         <a href="/pricing/" class="btn btn--glass btn--lg">See Pricing</a>
       </div>
+      <p class="page-hero__note">
+        Customers: free · Owners: web dashboard · No POS
+      </p>
     </div>
   </section>
 
   <section class="section section--sm">
     <div class="container">
       <AnswerFirst answer={directAnswers.qr} />
-
-      <div class="stats-row reveal">
-        <div class="stats-row__item"><strong>{platformStats.freeTrialDays} days</strong><span>free trial, {phrases.en.noCard}</span></div>
-        <div class="stats-row__item"><strong>{platformStats.starterScans}</strong><span>scans/month on Starter</span></div>
-        <div class="stats-row__item"><strong>{platformStats.avgSetupMinutes} min</strong><span>typical setup</span></div>
-        <div class="stats-row__item"><strong>${platformStats.starterPrice}/mo</strong><span>starting price</span></div>
-      </div>
     </div>
   </section>
 
@@ -95,6 +92,32 @@ const howToSchema = buildHowToSchema({
         ordered
         items={howItWorksSteps.map((s, i) => `${s.name}: ${s.text}`)}
       />
+      <div class="stats-row reveal" style="margin-top:2rem;">
+        <div class="stats-row__item"><strong>{platformStats.freeTrialDays} days</strong><span>free trial, {phrases.en.noCard}</span></div>
+        <div class="stats-row__item"><strong>{platformStats.starterScans}</strong><span>scans/month on Starter</span></div>
+        <div class="stats-row__item"><strong>{platformStats.avgSetupMinutes} min</strong><span>typical setup</span></div>
+        <div class="stats-row__item"><strong>${platformStats.starterPrice}/mo</strong><span>starting price</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--sm">
+    <div class="container">
+      <h2 class="section__title" style="font-size:1.5rem; margin-bottom:1.25rem;">Who does what</h2>
+      <div class="tech-grid">
+        <div class="glass-card tech-card">
+          <h3>Staff at the till</h3>
+          <p>Say one sentence: “Open Scan Perks, tap Scan, point it at this.” Scan the customer’s reward QR when a card is full, from the Scan Perks app signed in as the venue.</p>
+        </div>
+        <div class="glass-card tech-card">
+          <h3>Customer in the app</h3>
+          <p>Installs the free Scan Perks app once, taps Scan and points the camera at your poster. One stamp per visit; a second scan the same day adds nothing. A phone camera alone opens your venue page and adds no stamp.</p>
+        </div>
+        <div class="glass-card tech-card">
+          <h3>You in the browser</h3>
+          <p>At app.scan-perks.com you set the stamp rule, print the QR, and see members and visits. {phrases.en.oneVenuePerLoginCap}. After the {phrases.en.trial} ({phrases.en.noCard}), Starter is {phrases.en.starterPerMonth} for {phrases.en.scans}.</p>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -153,9 +176,20 @@ const howToSchema = buildHowToSchema({
 
   <FAQSection faqs={howFaqs} title="QR loyalty questions" />
 
+  <InternalLinks />
+
   <section class="section section--sm">
     <div class="container reveal" style="text-align:center;">
-      <AppCta class="btn btn--primary btn--lg">Start free trial</AppCta>
+      <AppCta class="btn btn--primary btn--lg" position="bottom">Start free trial</AppCta>
+      <p style="margin-top:1rem; font-size:0.9rem; color:var(--text-muted);">
+        <a href="/pricing/" style="color:var(--cyan-400);">Pricing</a>
+        {' · '}
+        <a href="/faq/" style="color:var(--cyan-400);">Owner FAQ</a>
+        {' · '}
+        <a href="/cafe-loyalty-app/" style="color:var(--cyan-400);">Cafe loyalty app</a>
+        {' · '}
+        <a href="/brewstamp-alternative/" style="color:var(--cyan-400);">Brewstamp alternative</a>
+      </p>
     </div>
   </section>
 
