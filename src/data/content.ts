@@ -10,7 +10,6 @@ export const SITE = {
   appStore: 'https://apps.apple.com/app/id6744923279',
   playStore: 'https://play.google.com/store/apps/details?id=com.scanperks.app',
   social: {
-    twitter: 'https://twitter.com/scanperks',
     instagram: 'https://instagram.com/scanperks',
     linkedin: 'https://www.linkedin.com/company/scan-perks/',
     g2: 'https://www.g2.com/products/scan-perks/reviews',
