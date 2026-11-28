@@ -376,7 +376,7 @@ export const blogArticles: BlogArticle[] = [
     title: 'Best Coffee Loyalty Apps for Frequent Buyers (2026)',
     metaTitle: 'Best Coffee Loyalty Apps for Frequent Buyers (2026)',
     description:
-      `5 coffee loyalty apps compared for 2026. Buyers: use your cafe's app. Owners: Scan Perks ${phrases.en.starterPerMo}, Brewstamp $12, Loopy $25. ${phrases.en.trialShort}.`,
+      `5 coffee loyalty apps compared for 2026. Buyers: use your cafe's app. Owners: Scan Perks ${phrases.en.starterPerMo}, Brewstamp $9, Loopy $25. ${phrases.en.trialShort}.`,
     keywords: [
       'best coffee loyalty programs',
       'coffee shop loyalty programs',
@@ -395,7 +395,7 @@ export const blogArticles: BlogArticle[] = [
     publishedAt: '2026-07-01',
     updatedAt: '2026-11-23',
     answer:
-      `For frequent coffee buyers, the best loyalty app is the one your usual cafe already uses. Chain shops run their own (Starbucks Rewards, Dunkin' Rewards). An independent usually uses a stamp app, so ask at the counter, then install that app. The Scan Perks app is free for customers. If you own the shop, the best loyalty program in 2026 is whichever of these five matches the till you already have. Prices below were checked on ${phrases.en.checkedOn}. Scan Perks is ${phrases.en.starterPerMonth}: customers scan a counter QR in the free Scan Perks app, you do not change POS, and the same tool covers a pub or bar, with a ${phrases.en.trial} and ${phrases.en.noCard}. Brewstamp is coffee-only: free for the first 50 stamps, then $12/month. Loopy Loyalty Starter is $25/month for an Apple or Google Wallet card. Square Loyalty is included in Square Plus at ${phrases.en.squarePerMonthLocation}, and only if you already take payments on Square. LoyaltyPass does not list a monthly cafe plan; its pricing page starts at a $9,500 custom build.`,
+      `For frequent coffee buyers, the best loyalty app is the one your usual cafe already uses. Chain shops run their own (Starbucks Rewards, Dunkin' Rewards). An independent usually uses a stamp app, so ask at the counter, then install that app. The Scan Perks app is free for customers. If you own the shop, the best loyalty program in 2026 is whichever of these five matches the till you already have. Prices below were checked on ${phrases.en.checkedOn}. Scan Perks is ${phrases.en.starterPerMonth}: customers scan a counter QR in the free Scan Perks app, you do not change POS, and the same tool covers a pub or bar, with a ${phrases.en.trial} and ${phrases.en.noCard}. Brewstamp is coffee-only: free for the first 50 stamps, then $9/month. Loopy Loyalty Starter is $25/month for an Apple or Google Wallet card. Square Loyalty is included in Square Plus at ${phrases.en.squarePerMonthLocation}, and only if you already take payments on Square. LoyaltyPass does not list a monthly cafe plan; its pricing page starts at a $9,500 custom build.`,
     sections: [
       {
         heading: 'How we compared them',
@@ -429,12 +429,12 @@ export const blogArticles: BlogArticle[] = [
         body: `LoyaltyPass’s pricing page lists custom loyalty builds from $9,500, not a monthly price for a single cafe (checked ${phrases.en.checkedOn}). For a Wallet stamp card on a monthly plan, Loopy Loyalty Starter is $25/month.`,
       },
       {
-        heading: '5. Brewstamp — coffee-only, free for 50 stamps then $12/mo',
-        body: `Brewstamp is a browser stamp card for coffee shops, with Apple and Google Wallet and no customer app. The first 50 stamps are free; Pro is $12/month for one shop (brewstamp.app, ${phrases.en.checkedOn}). Scan Perks is ${phrases.en.starterPerMonth} and also covers a pub or bar, but customers use the Scan Perks app.`,
+        heading: '5. Brewstamp — coffee-only, free for 50 stamps then $9/mo',
+        body: `Brewstamp is a browser stamp card for coffee shops, with Apple and Google Wallet and no customer app. The first 50 stamps are free; Pro is $9/month for one shop (brewstamp.app, ${phrases.en.checkedOn}). Scan Perks is ${phrases.en.starterPerMonth} and also covers a pub or bar, but customers use the Scan Perks app.`,
       },
       {
         heading: 'Which one should you pick?',
-        body: `Already on Square: Square Loyalty, which comes with Square Plus at ${phrases.en.squarePerMonthLocation}. Wallet card and no extra app: Loopy Loyalty at $25/month. Coffee only, and a free first 50 stamps is enough to test: Brewstamp, then $12/month. Independent cafe, pub or bar that wants a counter QR, no POS change and push offers at ${phrases.en.starterPerMonth}: Scan Perks. LoyaltyPass quotes custom builds from $9,500, which is a different purchase. Paper punch cards are still free, but they get lost and give you no visit data.`,
+        body: `Already on Square: Square Loyalty, which comes with Square Plus at ${phrases.en.squarePerMonthLocation}. Wallet card and no extra app: Loopy Loyalty at $25/month. Coffee only, and a free first 50 stamps is enough to test: Brewstamp, then $9/month (as of Nov 2026). Independent cafe, pub or bar that wants a counter QR, no POS change and push offers at ${phrases.en.starterPerMonth}: Scan Perks. LoyaltyPass quotes custom builds from $9,500, which is a different purchase. Paper punch cards are still free, but they get lost and give you no visit data.`,
         links: [
           { href: '/qr-code-loyalty-program/', label: 'How a QR code loyalty program works' },
           { href: '/pub-loyalty-card/', label: 'Running a pub or bar? Pub loyalty card' },
@@ -478,12 +478,12 @@ export const blogArticles: BlogArticle[] = [
       {
         question: 'What is the best loyalty program for coffee shops in 2026?',
         answer:
-          `Match it to the till you have. Prices checked ${phrases.en.checkedOn}. No POS change, a counter QR, and the same tool for a cafe or bar: Scan Perks at ${phrases.en.starterPerMonth} after a ${phrases.en.trial} with ${phrases.en.noCard}. Coffee only, no customer app: Brewstamp, free for the first 50 stamps, then $12/month. Already on Square: Square Loyalty, included in Square Plus at ${phrases.en.squarePerMonthLocation}. Wallet card and no extra app: Loopy Loyalty Starter at $25/month. LoyaltyPass lists custom builds from $9,500, not a monthly cafe plan.`,
+          `Match it to the till you have. Prices checked ${phrases.en.checkedOn}. No POS change, a counter QR, and the same tool for a cafe or bar: Scan Perks at ${phrases.en.starterPerMonth} after a ${phrases.en.trial} with ${phrases.en.noCard}. Coffee only, no customer app: Brewstamp, free for the first 50 stamps, then $9/month. Already on Square: Square Loyalty, included in Square Plus at ${phrases.en.squarePerMonthLocation}. Wallet card and no extra app: Loopy Loyalty Starter at $25/month. LoyaltyPass lists custom builds from $9,500, not a monthly cafe plan.`,
       },
       {
         question: 'Is Scan Perks a Brewstamp alternative?',
         answer:
-          `Yes, for cafes that also want pubs and bars. Brewstamp is coffee-only: free for the first 50 stamps, then $12/month, and customers do not install an app. Scan Perks is ${phrases.en.starterPerMonth}, customers scan a counter QR in its app, no POS, and it covers cafes, pubs, and bars. ${phrases.en.trial} at app.scan-perks.com.`,
+          `Yes, for cafes that also want pubs and bars. Brewstamp is coffee-only: free for the first 50 stamps, then $9/month (as of Nov 2026), and customers do not install an app. Scan Perks is ${phrases.en.starterPerMonth}, customers scan a counter QR in its app, no POS, and it covers cafes, pubs, and bars. ${phrases.en.trial} at app.scan-perks.com.`,
       },
       {
         question: 'Which coffee shop loyalty app does not need a customer download?',
@@ -498,7 +498,7 @@ export const blogArticles: BlogArticle[] = [
       {
         question: 'How much does a coffee shop loyalty app cost per month?',
         answer:
-          `Public list prices checked ${phrases.en.checkedOn}: Scan Perks ${phrases.en.starterPrice} (Starter, ${phrases.en.scans}) or ${phrases.en.growthPrice} (Growth, ${phrases.en.unlimitedScans}). Brewstamp is free for the first 50 stamps, then $12. Loopy Loyalty Starter is $25. Square Loyalty is included in Square Plus at ${phrases.en.squarePerLocation}. LoyaltyPass lists custom builds from $9,500, not a monthly plan. Paper punch cards cost only printing but give no visit data.`,
+          `Public list prices checked ${phrases.en.checkedOn}: Scan Perks ${phrases.en.starterPrice} (Starter, ${phrases.en.scans}) or ${phrases.en.growthPrice} (Growth, ${phrases.en.unlimitedScans}). Brewstamp is free for the first 50 stamps, then $9. Loopy Loyalty Starter is $25. Square Loyalty is included in Square Plus at ${phrases.en.squarePerLocation}. LoyaltyPass lists custom builds from $9,500, not a monthly plan. Paper punch cards cost only printing but give no visit data.`,
       },
     ],
     clusterPage: {
@@ -532,7 +532,7 @@ export const blogArticles: BlogArticle[] = [
     publishedAt: '2026-01-10',
     updatedAt: '2026-11-07',
     answer:
-      `Not always. Loopy Loyalty adds a stamp card to Apple or Google Wallet with no extra app (Starter $25/month). Brewstamp opens in the browser (free for 50 stamps, then $12/month). Square Loyalty works at Square checkout and comes with Square Plus at ${phrases.en.squarePerMonthLocation}. Scan Perks (${phrases.en.starterPerMonth}, ${phrases.en.trial}) asks customers to install one free app, and in return you can push offers and birthday treats to them. Pick Wallet or a browser card if zero install matters most; pick an app if you want to bring regulars back with offers. Prices checked ${phrases.en.checkedOn}.`,
+      `Not always. Loopy Loyalty adds a stamp card to Apple or Google Wallet with no extra app (Starter $25/month). Brewstamp opens in the browser (free for 50 stamps, then $9/month). Square Loyalty works at Square checkout and comes with Square Plus at ${phrases.en.squarePerMonthLocation}. Scan Perks (${phrases.en.starterPerMonth}, ${phrases.en.trial}) asks customers to install one free app, and in return you can push offers and birthday treats to them. Pick Wallet or a browser card if zero install matters most; pick an app if you want to bring regulars back with offers. Prices checked ${phrases.en.checkedOn}.`,
     sections: [
       {
         heading: 'What an app download costs you, and what it buys',
@@ -564,7 +564,7 @@ export const blogArticles: BlogArticle[] = [
       {
         question: 'Is a Wallet pass better than an app for coffee shop loyalty?',
         answer:
-          `A Wallet pass skips the app install but gives you fewer ways to reach the customer later. An app costs one install and lets you push offers. Loopy Loyalty ($25/month) is Wallet-first. Brewstamp ($12/month after 50 stamps) opens in the browser. Scan Perks (${phrases.en.starterPerMonth}) is app-based.`,
+          `A Wallet pass skips the app install but gives you fewer ways to reach the customer later. An app costs one install and lets you push offers. Loopy Loyalty ($25/month) is Wallet-first. Brewstamp ($9/month after 50 stamps, as of Nov 2026) opens in the browser. Scan Perks (${phrases.en.starterPerMonth}) is app-based.`,
       },
     ],
     clusterPage: {

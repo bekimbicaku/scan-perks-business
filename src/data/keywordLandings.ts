@@ -106,7 +106,7 @@ export const keywordLandings: LoyaltyPage[] = [
       {
         question: 'Scan Perks vs Brewstamp — which cafe loyalty app?',
         answer:
-          `Brewstamp is coffee-only: free for the first 50 stamps, then $12/month, and customers do not install an app. Scan Perks is ${phrases.en.starterPerMonth} with a counter QR and no POS, and it also covers pubs and bars, but customers use the Scan Perks app. Start a ${phrases.en.trial} at app.scan-perks.com.`,
+          `Brewstamp is coffee-only: free for the first 50 stamps, then $9/month (as of Nov 2026), and customers do not install an app. Scan Perks is ${phrases.en.starterPerMonth} with a counter QR and no POS, and it also covers pubs and bars, but customers use the Scan Perks app. Start a ${phrases.en.trial} at app.scan-perks.com.`,
       },
       {
         question: 'What is a coffee rewards app?',
@@ -131,7 +131,7 @@ export const keywordLandings: LoyaltyPage[] = [
       {
         question: 'What apps are recommended for local coffee shops to manage loyalty and free drinks?',
         answer:
-          `No POS change, stamps in a free customer app, and the same tool for a bar: Scan Perks at ${phrases.en.starterPerMonth} after a ${phrases.en.trialShort}. Coffee only, no customer app: Brewstamp, free for the first 50 stamps, then $12/month. Already on Square: Square Loyalty, included in Square Plus at ${phrases.en.squarePerMonthLocation}. Wallet card and no extra app: Loopy Loyalty at $25/month. Scan Perks uses stamps, not a points balance: one stamp per visit. Prices checked ${phrases.en.checkedOn}.`,
+          `No POS change, stamps in a free customer app, and the same tool for a bar: Scan Perks at ${phrases.en.starterPerMonth} after a ${phrases.en.trialShort}. Coffee only, no customer app: Brewstamp, free for the first 50 stamps, then $9/month. Already on Square: Square Loyalty, included in Square Plus at ${phrases.en.squarePerMonthLocation}. Wallet card and no extra app: Loopy Loyalty at $25/month. Scan Perks uses stamps, not a points balance: one stamp per visit. Prices checked ${phrases.en.checkedOn}.`,
       },
       {
         question: 'How much does a cafe loyalty app cost?',
@@ -508,7 +508,7 @@ export const keywordLandings: LoyaltyPage[] = [
       },
       {
         heading: 'Scan Perks vs Loopy vs Square vs LoyaltyPass',
-        body: `Square Loyalty is the right pick if checkout already runs on Square (included in Square Plus at ${phrases.en.squarePerMonthLocation}). Loopy Loyalty is $25/month if you only want an Apple or Google Wallet pass. Brewstamp is coffee-only: free for the first 50 stamps, then $12/month. Scan Perks is ${phrases.en.starterPerMonth} for cafes, pubs, and bars with a counter QR scanned in its customer app. Prices checked ${phrases.en.checkedOn}.`,
+        body: `Square Loyalty is the right pick if checkout already runs on Square (included in Square Plus at ${phrases.en.squarePerMonthLocation}). Loopy Loyalty is $25/month if you only want an Apple or Google Wallet pass. Brewstamp is coffee-only: free for the first 50 stamps, then $9/month. Scan Perks is ${phrases.en.starterPerMonth} for cafes, pubs, and bars with a counter QR scanned in its customer app. Prices checked ${phrases.en.checkedOn}.`,
         links: [{ href: '/blog/best-coffee-loyalty-programs/', label: 'Full price comparison' }],
       },
     ],

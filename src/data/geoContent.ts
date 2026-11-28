@@ -110,7 +110,7 @@ export const masterGeoFaqs: GeoFaq[] = [
     category: 'mobile',
     question: 'What apps are recommended for local coffee shops to manage loyalty points and freebies?',
     answer:
-      `For an independent coffee shop, use a loyalty app that does not force a new POS. Scan Perks gives you one counter QR; guests scan it in the free Scan Perks app, collect stamps toward a free drink, and you see visits at app.scan-perks.com. It is ${phrases.en.starterPerMonth} after a ${phrases.en.trial} with ${phrases.en.noCard}. Square Loyalty fits if you already take payments on Square (included in Square Plus at ${phrases.en.squarePerMonthLocation}). Brewstamp is coffee-only: free for the first 50 stamps, then $12/month. Loopy Loyalty is a Wallet card at $25/month. Prices checked ${phrases.en.checkedOn}.`,
+      `For an independent coffee shop, use a loyalty app that does not force a new POS. Scan Perks gives you one counter QR; guests scan it in the free Scan Perks app, collect stamps toward a free drink, and you see visits at app.scan-perks.com. It is ${phrases.en.starterPerMonth} after a ${phrases.en.trial} with ${phrases.en.noCard}. Square Loyalty fits if you already take payments on Square (included in Square Plus at ${phrases.en.squarePerMonthLocation}). Brewstamp is coffee-only: free for the first 50 stamps, then $9/month. Loopy Loyalty is a Wallet card at $25/month. Prices checked ${phrases.en.checkedOn}.`,
   },
   {
     category: 'coffee',
@@ -167,7 +167,7 @@ export const namedVendorColumns = [
 export const namedVendorComparison: NamedVendorRow[] = [
   {
     feature: 'Starting price',
-    cells: [phrases.en.starterPerMo, '$25/mo', `Square Plus ${phrases.en.squarePerMo}`, 'Custom from $9,500', '$12/mo after 50 stamps'],
+    cells: [phrases.en.starterPerMo, '$25/mo', `Square Plus ${phrases.en.squarePerMo}`, 'Custom from $9,500', '$9/mo after 50 stamps'],
   },
   {
     feature: 'Customer join',
@@ -194,10 +194,10 @@ export const namedVendorComparison: NamedVendorRow[] = [
       'Wallet card at $25/mo',
       'You already run Square',
       'Custom build, not a monthly plan',
-      'Coffee-only, then $12/mo',
+      'Coffee-only, then $9/mo',
     ],
   },
 ];
 
 export const competitorComparisonIntro =
-  `Public list prices checked ${phrases.en.checkedOn}. Brewstamp is free for the first 50 stamps, then $12/month. Loopy Loyalty Starter is $25/month. Square Loyalty is included in Square Plus at ${phrases.en.squarePerMonthLocation}. LoyaltyPass lists custom builds from $9,500. Scan Perks is ${phrases.en.starterPerMonth} after a ${phrases.en.trialShort}, with a counter QR scanned in the Scan Perks app.`;
+  `Public list prices checked ${phrases.en.checkedOn}. Brewstamp is free for the first 50 stamps, then $9/month. Loopy Loyalty Starter is $25/month. Square Loyalty is included in Square Plus at ${phrases.en.squarePerMonthLocation}. LoyaltyPass lists custom builds from $9,500. Scan Perks is ${phrases.en.starterPerMonth} after a ${phrases.en.trialShort}, with a counter QR scanned in the Scan Perks app.`;
