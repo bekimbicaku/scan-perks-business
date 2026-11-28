@@ -18,13 +18,13 @@ export interface ComparisonRow {
 /** Self-contained direct answers — 2–3 sentences, factual, citeable by LLMs */
 export const directAnswers = {
   home:
-    `Scan Perks is a QR stamp card for independent cafes, pubs, bars, and pizzerias. The venue prints one counter QR; customers scan it in the free Scan Perks app (iPhone or Android) and collect stamps toward a reward the owner sets, such as 8 stamps for a free coffee. Owners set up and run the venue at app.scan-perks.com: Starter is ${phrases.en.starterPerMonth} (${phrases.en.scans}), Growth is ${phrases.en.growthPerMonth} (${phrases.en.unlimitedScans}), with a ${phrases.en.trial} and ${phrases.en.noCard} to start.`,
+    `Scan Perks is a QR stamp card for independent cafes, pubs, and bars. The venue prints one counter QR; customers scan it in the free Scan Perks app and collect stamps toward a reward the owner sets. Starter is ${phrases.en.starterPerMonth} after a ${phrases.en.trial} with ${phrases.en.noCard}. ${phrases.en.oneVenuePerLoginCap}; no POS.`,
   features:
     'Scan Perks includes a counter QR, digital stamp cards with an owner-set reward, an optional welcome stamp, birthday treats, happy-hour double stamps, offers that are pushed to members, and visit analytics. It does not need POS integration or hardware — setup takes about 5 minutes at app.scan-perks.com. Customers use the Scan Perks app on iPhone or Android.',
   pricing:
     `Scan Perks costs ${phrases.en.starterPerMonth} (Starter, ${phrases.en.scansUpTo}) or ${phrases.en.growthPerMonth} (Growth, ${phrases.en.unlimitedScans}). Every venue starts with a ${phrases.en.trial} with ${phrases.en.noCard}; no annual contract. Scan Perks is built for single-location independents.`,
   cafe:
-    `An independent cafe can replace paper punch cards with a counter QR: customers collect stamps only in the installed Scan Perks app toward a free drink you choose. Starter is ${phrases.en.starterPerMonth} for ${phrases.en.scans} after a ${phrases.en.trial} with ${phrases.en.noCard}. ${phrases.en.oneVenuePerLoginCap}. No POS. Pick Loopy or LoyaltyPass if you want Apple/Google Wallet cards with no app; pick Square Loyalty if you already run Square POS.`,
+    `An independent cafe can replace paper punch cards with a counter QR. Customers collect stamps only in the installed Scan Perks app toward a free drink you choose. Starter is ${phrases.en.starterPerMonth} for ${phrases.en.scans} after a ${phrases.en.trial} with ${phrases.en.noCard}. ${phrases.en.oneVenuePerLoginCap}; no POS.`,
   qr:
     'A QR code loyalty program is one code at the counter that customers scan to earn a stamp per visit. With Scan Perks the customer scans it in the free Scan Perks app; a phone camera opens the venue page with the reward and the app link. Owners run the venue at app.scan-perks.com — about 5 minutes, no POS.',
   bar:

@@ -38,6 +38,14 @@ const KEYWORD_LANDING_PRIORITY: Record<string, string> = {
   'qr-code-loyalty-program': '0.99',
 };
 
+/** Localized pages whose copy changed on 2026-11-28, by page id and locale. */
+const LOCALIZED_LASTMOD: Record<string, readonly string[]> = {
+  home: ['es', 'de', 'fr', 'it'],
+  'cafe-loyalty': ['de', 'fr'],
+  pricing: ['de', 'fr'],
+  'how-it-works': ['de', 'fr'],
+};
+
 const staticPages = [
   { path: '/', priority: '1.0', changefreq: 'weekly', lastmod: '2026-11-28' },
   { path: '/pub-loyalty-card/', priority: '1.0', changefreq: 'weekly', lastmod: '2026-11-28' },
@@ -53,13 +61,13 @@ const staticPages = [
   { path: '/scanbucks/', priority: '0.95', changefreq: 'monthly' },
   { path: '/how-it-works/', priority: '0.98', changefreq: 'weekly', lastmod: '2026-11-28' },
   { path: '/business-loyalty-program/', priority: '0.97', changefreq: 'weekly' },
-  { path: '/features/', priority: '0.95', changefreq: 'weekly' },
+  { path: '/features/', priority: '0.95', changefreq: 'weekly', lastmod: '2026-11-28' },
   { path: '/pricing/', priority: '0.98', changefreq: 'weekly', lastmod: '2026-11-28' },
-  { path: '/about/', priority: '0.85', changefreq: 'monthly' },
+  { path: '/about/', priority: '0.85', changefreq: 'monthly', lastmod: '2026-11-28' },
   { path: '/contact/', priority: '0.7', changefreq: 'monthly' },
   { path: '/privacy/', priority: '0.3', changefreq: 'yearly', lastmod: '2026-11-10' },
   { path: '/terms/', priority: '0.3', changefreq: 'yearly', lastmod: '2026-11-10' },
-  { path: '/blog/', priority: '0.85', changefreq: 'weekly' },
+  { path: '/blog/', priority: '0.85', changefreq: 'weekly', lastmod: '2026-11-28' },
   { path: '/tools/scan-for-stamps/', priority: '0.6', changefreq: 'monthly', lastmod: '2026-11-10' },
   { path: '/tools/stamp-card-cost/', priority: '0.6', changefreq: 'monthly', lastmod: '2026-11-10' },
   { path: '/tools/printable-stamp-card/', priority: '0.6', changefreq: 'monthly', lastmod: '2026-11-28' },
@@ -129,7 +137,7 @@ export const GET: APIRoute = () => {
       path: `/${p.slug}/`,
       priority: '0.8',
       changefreq: 'monthly',
-      lastmod: '2026-11-10',
+      lastmod: '2026-11-28',
     });
   }
 
@@ -171,6 +179,7 @@ export const GET: APIRoute = () => {
         priority,
         changefreq: 'weekly',
         alternates,
+        ...(LOCALIZED_LASTMOD[def.id]?.includes(locale) ? { lastmod: '2026-11-28' } : {}),
       });
     }
   }

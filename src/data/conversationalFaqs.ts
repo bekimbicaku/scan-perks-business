@@ -26,6 +26,21 @@ export const pricingFaqs: FaqItem[] = [
     answer:
       'Yes. Cancel anytime with no penalties. Plans are month-to-month — no annual lock-in required.',
   },
+  {
+    question: 'Does the Growth plan include unlimited push notifications?',
+    answer:
+      `No. Growth is ${phrases.en.unlimitedScans}, which means no monthly cap on stamps scanned at your counter. It does not remove limits on push offers to members.`,
+  },
+  {
+    question: `What happens when the ${phrases.en.trialShort} ends?`,
+    answer:
+      `Add a card to continue on Starter at ${phrases.en.starterPerMonth}. If you add no card, the QR stops adding new stamps. Stamps customers already earned are kept.`,
+  },
+  {
+    question: 'Can I run two cafes or bars on one Scan Perks login?',
+    answer:
+      `No. ${phrases.en.oneVenuePerLoginCap}. A second venue needs its own login and its own plan.`,
+  },
 ];
 
 export const featuresFaqs: FaqItem[] = [

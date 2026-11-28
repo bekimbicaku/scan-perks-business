@@ -223,7 +223,7 @@ export const localizedPages: LocalizedPageDef[] = [
       h1: 'Preise für Cafés & Bars',
       heroLine: `Starter: ${phrases.de.starterPerMonth} (${phrases.de.scans}). Growth: ${phrases.de.growthPerMonth} (${phrases.de.unlimitedScans}).`,
       directAnswer:
-        `Scan Perks kostet ${phrases.de.starterPerMonth} (Starter, ${phrases.de.scans}) oder ${phrases.de.growthPerMonth} (Growth, ${phrases.de.unlimitedScans}). ${phrases.de.trialDays} Test, ${phrases.de.noCard}, 1 Standort pro Login, monatlich kündbar.`,
+        `Scan Perks kostet ${phrases.de.starterPerMonth} (Starter, ${phrases.de.scans}) oder ${phrases.de.growthPerMonth} (Growth, ${phrases.de.unlimitedScans}, nicht unbegrenzte Push-Nachrichten). Jedes Café startet mit ${phrases.de.trialDays} Test (${phrases.de.noCard}). Ein Login gilt für einen Standort, der Tarif ist monatlich kündbar, ein Kassensystem ist nicht nötig.`,
       bullets: [`Starter ${phrases.de.starterPerMonth}`, `Growth ${phrases.de.growthPerMonth}`, `${phrases.de.trialDays} testen`, 'Jederzeit kündbar'],
       sections: [
         {
@@ -244,6 +244,14 @@ export const localizedPages: LocalizedPageDef[] = [
           question: 'Brauche ich pro Filiale einen eigenen Tarif?',
           answer: 'Ja. Ein Login gilt für einen Standort (1 Standort pro Login). Ein zweites Café erhält ein eigenes Konto.',
         },
+        {
+          question: 'Sind im Growth-Tarif unbegrenzte Push-Nachrichten enthalten?',
+          answer: `Nein. Growth bedeutet ${phrases.de.unlimitedScans}: keine monatliche Grenze für gescannte Stempel an deiner Theke. Die Push-Angebote an Mitglieder bleiben begrenzt.`,
+        },
+        {
+          question: `Was passiert nach den ${phrases.de.trialDays} Test?`,
+          answer: `Mit hinterlegter Karte läuft Starter für ${phrases.de.starterPerMonth} weiter. Ohne Karte vergibt der QR keine neuen Stempel mehr; bereits gesammelte Stempel bleiben erhalten.`,
+        },
       ],
       keywords: ['Treueprogramm Cafés Preise', 'Treueprogramm Kosten Café', 'Loyalty Software Preis'],
     },
@@ -254,7 +262,7 @@ export const localizedPages: LocalizedPageDef[] = [
       h1: 'Tarifs pour cafés et bars',
       heroLine: `Starter : ${phrases.fr.starterPerMonth} (${phrases.fr.scans}). Growth : ${phrases.fr.growthPerMonth} (${phrases.fr.unlimitedScans}).`,
       directAnswer:
-        `Scan Perks coûte ${phrases.fr.starterPerMonth} (Starter, ${phrases.fr.scans}) ou ${phrases.fr.growthPerMonth} (Growth, ${phrases.fr.unlimitedScans}). Essai ${phrases.fr.trialDays}, ${phrases.fr.noCard}, 1 établissement par compte, sans contrat annuel.`,
+        `Scan Perks coûte ${phrases.fr.starterPerMonth} (Starter, ${phrases.fr.scans}) ou ${phrases.fr.growthPerMonth} (Growth, ${phrases.fr.unlimitedScans}, hors push illimité). Chaque café commence par un essai de ${phrases.fr.trialDays} (${phrases.fr.noCard}). Un compte correspond à un établissement, sans contrat annuel ni caisse à connecter.`,
       bullets: [`Starter ${phrases.fr.starterPerMonth}`, `Growth ${phrases.fr.growthPerMonth}`, `${phrases.fr.trialDays} gratuits`, 'Résiliable'],
       sections: [
         {
@@ -274,6 +282,14 @@ export const localizedPages: LocalizedPageDef[] = [
         {
           question: 'Puis-je gérer plusieurs cafés avec un seul compte ?',
           answer: 'Non, chaque compte correspond à 1 établissement. Un second café nécessite son propre abonnement.',
+        },
+        {
+          question: 'Le forfait Growth inclut-il des notifications push illimitées ?',
+          answer: `Non. Growth signifie des ${phrases.fr.unlimitedScans} : aucune limite mensuelle de tampons scannés à votre comptoir. Les offres push envoyées aux membres restent limitées.`,
+        },
+        {
+          question: `Que se passe-t-il après l’essai de ${phrases.fr.trialDays} ?`,
+          answer: `Avec une carte enregistrée, Starter continue à ${phrases.fr.starterPerMonth}. Sans carte, le QR n’ajoute plus de tampons ; les tampons déjà acquis sont conservés.`,
         },
       ],
       keywords: ['prix programme fidélité café', 'tarifs fidélité café QR', 'coût logiciel fidélité'],

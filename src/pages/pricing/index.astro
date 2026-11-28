@@ -5,6 +5,7 @@ import Footer from '../../components/Footer.astro';
 import FAQSection from '../../components/FAQSection.astro';
 import AppCta from '../../components/AppCta.astro';
 import InternalLinks from '../../components/InternalLinks.astro';
+import ClaimBlock from '../../components/ClaimBlock.astro';
 import AnswerFirst from '../../components/AnswerFirst.astro';
 import ComparisonTableGeo from '../../components/ComparisonTableGeo.astro';
 import Hero from '../../components/Hero.astro';
@@ -82,6 +83,8 @@ import { phrases, siteFacts } from '../../data/site-facts';
       <ComparisonTableGeo rows={loyaltyComparisonTable} intro={competitorComparisonIntro} />
     </div>
   </section>
+
+  <ClaimBlock keys={['pricing', 'trial', 'oneVenue']} title="Scan Perks pricing in three facts" />
 
   <FAQSection faqs={pricingFaqs} title="Pricing FAQ" />
   <Footer />

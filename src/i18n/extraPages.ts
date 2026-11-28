@@ -257,17 +257,17 @@ export const extraLocalizedPages: LocalizedPageDef[] = [
     },
     de: {
       slug: 'so-funktionierts',
-      metaTitle: 'So funktioniert Scan Perks — Setup in 5 Min',
-      description: `QR-Treueprogramm starten: Konto, Stempelregel, QR drucken. Ab ${phrases.de.starterPerMonth}.`,
+      metaTitle: 'So funktioniert ein QR-Treueprogramm im Café | Scan Perks',
+      description: `So funktioniert das QR-Treueprogramm: Konto anlegen, Theken-QR drucken, Gäste scannen in der App. ${phrases.de.trialDays} Test (${phrases.de.noCard}), dann ${phrases.de.starterPerMonth}.`,
       h1: 'So funktioniert Scan Perks',
       heroLine: 'QR-Loyalty in ca. 5 Minuten live.',
       directAnswer:
-        'Konto auf app.scan-perks.com anlegen, Belohnungen setzen, Theken-QR drucken — Gäste scannen und sammeln. Kein POS nötig.',
+        'Konto auf app.scan-perks.com anlegen, Stempelregel und Belohnung setzen, Theken-QR drucken. Gäste scannen den QR in der kostenlosen Scan-Perks-App (iPhone oder Android) und sammeln Stempel, höchstens einen pro Café und Tag. Betreiber verwalten alles im Browser, ohne Kassensystem. Die Einrichtung dauert etwa 5 Minuten.',
       bullets: ['1. Konto', '2. Belohnung', '3. QR drucken', '4. Scannen'],
       sections: [
         {
           heading: 'Für Gäste',
-          body: 'Nach dem Kauf scannen sie den QR und sammeln Stempel für Gratisgetränke.',
+          body: 'Gäste installieren die kostenlose Scan-Perks-App einmal, starten dort den Scan und halten die Kamera auf den QR. Die Handykamera allein öffnet nur die Café-Seite mit App-Link und fügt keinen Stempel hinzu. Eine volle Karte ergibt einen einmaligen Prämien-QR.',
         },
         {
           heading: 'Für Betreiber',
@@ -279,22 +279,30 @@ export const extraLocalizedPages: LocalizedPageDef[] = [
           question: 'Wie lange dauert das Setup?',
           answer: 'Etwa 5 Minuten: Konto, Stempelregel, QR drucken.',
         },
+        {
+          question: 'Wie viele Stempel bekommt ein Gast pro Tag?',
+          answer: 'Einen pro Café und Tag. Ein zweiter Scan desselben QR am selben Tag bringt nichts. So werden wiederholte Scans an der Theke verhindert.',
+        },
+        {
+          question: 'Brauche ich ein Kassensystem oder zusätzliche Geräte?',
+          answer: 'Nein. Scan Perks ist nicht mit der Kasse verbunden und braucht weder Scanner noch Tablet. Du druckst den QR, Gäste scannen ihn mit dem eigenen Handy, und du verwaltest das Programm im Browser.',
+        },
       ],
       keywords: ['wie funktioniert QR Loyalty', 'Café Treueprogramm Setup'],
     },
     fr: {
       slug: 'comment-ca-marche',
-      metaTitle: 'Comment marche Scan Perks — setup en 5 min',
-      description: `Lancer la fidélité QR : compte, règles, QR comptoir. Dès ${phrases.fr.starterPerMonth}.`,
+      metaTitle: 'Comment fonctionne un programme de fidélité QR | Scan Perks',
+      description: `Fidélité QR : créez un compte, imprimez le QR du comptoir, les clients scannent dans l’app. Essai ${phrases.fr.trialDays} (${phrases.fr.noCard}), puis ${phrases.fr.starterPerMonth}.`,
       h1: 'Comment fonctionne Scan Perks',
       heroLine: 'Fidélité QR en ligne en environ 5 minutes.',
       directAnswer:
-        'Créez un compte sur app.scan-perks.com, définissez les récompenses, imprimez le QR au comptoir — les clients scannent pour gagner. Sans caisse.',
+        'Créez un compte sur app.scan-perks.com, fixez la règle de tampons et la récompense, imprimez le QR du comptoir. Les clients le scannent dans l’app gratuite Scan Perks (iPhone ou Android) et cumulent des tampons, au maximum un par établissement et par jour. Le gérant gère tout dans le navigateur, sans caisse. La mise en route prend environ 5 minutes.',
       bullets: ['1. Compte', '2. Récompenses', '3. QR', '4. Scan'],
       sections: [
         {
           heading: 'Pour le client',
-          body: 'Il scanne le QR après l’achat et cumule des tampons vers une boisson offerte.',
+          body: 'Le client installe une fois l’app gratuite Scan Perks, lance le scan dans l’app et vise le QR. L’appareil photo seul ouvre uniquement la page du café avec le lien vers l’app et n’ajoute aucun tampon. Une carte pleine donne un QR de récompense à usage unique.',
         },
         {
           heading: 'Pour le gérant',
@@ -305,6 +313,14 @@ export const extraLocalizedPages: LocalizedPageDef[] = [
         {
           question: 'Combien de temps pour démarrer ?',
           answer: 'Environ 5 minutes : compte, règle de tampons, impression du QR.',
+        },
+        {
+          question: 'Combien de tampons un client peut-il gagner par jour ?',
+          answer: 'Un par établissement et par jour. Un deuxième scan du même QR le même jour n’ajoute rien, ce qui évite les scans répétés au comptoir.',
+        },
+        {
+          question: 'Faut-il une caisse connectée ou du matériel en plus ?',
+          answer: 'Non. Scan Perks ne se connecte pas à la caisse et n’exige ni lecteur ni tablette. Vous imprimez le QR, les clients le scannent avec leur téléphone, et vous gérez le programme dans le navigateur.',
         },
       ],
       keywords: ['comment marche fidélité QR', 'setup programme fidélité café'],

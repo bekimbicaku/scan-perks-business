@@ -6,6 +6,7 @@ import FAQSection from './FAQSection.astro';
 import SectionList from './SectionList.astro';
 import AppCta from './AppCta.astro';
 import AnswerFirst from './AnswerFirst.astro';
+import ClaimBlock from './ClaimBlock.astro';
 import FeatureBulletList from './FeatureBulletList.astro';
 import InternalLinks from './InternalLinks.astro';
 import NamedVendorTable from './NamedVendorTable.astro';
@@ -164,6 +165,10 @@ const directAnswer = page.quickAnswer ?? slugToAnswer[page.slug];
         </div>
       </div>
     </section>
+  )}
+
+  {page.slug === 'cafe-loyalty-app' && (
+    <ClaimBlock keys={['pricing', 'trial', 'stamps', 'oneVenue', 'noPos']} title="Cafe loyalty app facts" />
   )}
 
   <InternalLinks />

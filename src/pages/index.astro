@@ -12,12 +12,15 @@ import Step from '../components/Step.astro';
 import CTASection from '../components/CTASection.astro';
 import FAQSection from '../components/FAQSection.astro';
 import InternalLinks from '../components/InternalLinks.astro';
+import AnswerFirst from '../components/AnswerFirst.astro';
+import ClaimBlock from '../components/ClaimBlock.astro';
 import { landingContent } from '../data/content';
 import { promoVideos } from '../data/videos';
 import { homeGuideScreenIds } from '../data/guideScreens';
 import { buildVideoSchema } from '../seo/schema';
 import { getHreflangLinks, getPageDef } from '../i18n/pages';
 import { phrases, siteFacts } from '../data/site-facts';
+import { directAnswers } from '../data/geoContent';
 
 const c = landingContent;
 const homeDef = getPageDef('home')!;
@@ -94,6 +97,12 @@ const homeFaqs = [
 
   <section class="section section--sm">
     <div class="container">
+      <AnswerFirst answer={directAnswers.home} label="What is Scan Perks?" />
+    </div>
+  </section>
+
+  <section class="section section--sm">
+    <div class="container">
       <StepList>
         <Step n={1} title="Print your QR" description="Set stamp rewards and put the code on the counter.">
           <a href="/how-it-works/" class="btn btn--glass">Setup steps</a>
@@ -163,6 +172,8 @@ const homeFaqs = [
       </div>
     </div>
   </section>
+
+  <ClaimBlock keys={['pricing', 'trial', 'stamps', 'oneVenue']} title="Scan Perks in four facts" />
 
   <FAQSection faqs={homeFaqs} title="Owner FAQ" />
   <p class="home-faq-more">
