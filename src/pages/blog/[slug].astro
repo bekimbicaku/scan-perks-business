@@ -4,6 +4,7 @@ import Nav from '../../components/Nav.astro';
 import Footer from '../../components/Footer.astro';
 import FAQSection from '../../components/FAQSection.astro';
 import AppCta from '../../components/AppCta.astro';
+import SectionList from '../../components/SectionList.astro';
 import NamedVendorTable from '../../components/NamedVendorTable.astro';
 import { blogArticles, getBlogArticle } from '../../data/blogArticles';
 import { SITE, appSignupUrl } from '../../data/content';
@@ -90,7 +91,7 @@ if (article.namedVendors) {
         {article.namedVendors && (
           <div class="reveal" style="margin:1.5rem 0;">
             <h2 class="feature-card__title" style="font-size:1.25rem; margin-bottom:1rem;">
-              5 coffee loyalty apps compared
+              Coffee shop loyalty software compared
             </h2>
             <NamedVendorTable />
           </div>
@@ -111,7 +112,8 @@ if (article.namedVendors) {
         {article.sections.map((s) => (
           <div class="glass-card reveal" style="margin-bottom:1.5rem;">
             <h2 class="feature-card__title" style="font-size:1.25rem;">{s.heading}</h2>
-            <p class="feature-card__desc" style="margin-top:0.5rem; font-size:1rem;">{s.body}</p>
+            {s.body && <p class="feature-card__desc" style="margin-top:0.5rem; font-size:1rem;">{s.body}</p>}
+            <SectionList bullets={s.bullets} steps={s.steps} />
             {s.links && (
               <p style="margin-top:0.75rem;">
                 {s.links.map((l, i) => (

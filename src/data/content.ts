@@ -56,9 +56,9 @@ export interface LandingContent {
 }
 
 export const landingContent: LandingContent = {
-  metaTitle: 'Scan Perks — Official Cafe & Pub Loyalty App',
+  metaTitle: 'Scan Perks — QR Stamp Card for Cafes, Pubs & Bars (Official Site)',
   metaDescription:
-    `Official Scan Perks website. QR stamp card for cafes, pubs and bars. Customers scan in the free app. ${phrases.en.trial}, then ${phrases.en.starterPerMo}. No POS.`,
+    `Scan Perks is the loyalty app for cafe, pub and bar owners: one counter QR, stamps in the free Scan Perks app for iPhone and Android. ${phrases.en.trial}, ${phrases.en.noCard}, then ${phrases.en.starterPerMo}. No POS.`,
   metaKeywords: [
     'qr code loyalty program',
     'qr code loyalty card',
@@ -246,7 +246,7 @@ export const landingContent: LandingContent = {
     {
       query: 'How much does a restaurant loyalty app cost?',
       answer:
-        `Scan Perks starts at ${phrases.en.starterPerMonth} for small venues and ${phrases.en.growthPerMonth} for high-traffic businesses. No setup fees, no contracts, and a ${phrases.en.trial} — compared to $200+/month for enterprise loyalty software.`,
+        `Scan Perks starts at ${phrases.en.starterPerMonth} for small venues and ${phrases.en.growthPerMonth} for high-traffic businesses. No setup fees, no contracts, and a ${phrases.en.trial}.`,
       href: '/pricing/',
       label: 'View pricing →',
     },
@@ -330,7 +330,7 @@ export const landingContent: LandingContent = {
     {
       query: 'What makes Scan Perks different from enterprise loyalty platforms?',
       answer:
-        `Scan Perks costs ${phrases.en.rangeBareMonth} vs $200+ for enterprise tools. Built for independent bars and restaurants — QR rewards, push offers, analytics, and local discovery without months of implementation.`,
+        `Scan Perks costs ${phrases.en.rangeBareMonth}. Built for independent bars and restaurants — QR rewards, push offers, analytics, and local discovery without months of implementation.`,
       href: '/business-loyalty-program/',
       label: 'Compare loyalty options →',
     },

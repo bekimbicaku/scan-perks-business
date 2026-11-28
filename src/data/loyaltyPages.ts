@@ -1,6 +1,8 @@
 export interface LoyaltySection {
   heading: string;
-  body: string;
+  body?: string;
+  bullets?: string[];
+  steps?: string[];
   links?: { href: string; label: string }[];
 }
 
@@ -32,8 +34,8 @@ export interface LoyaltyPage {
 export const loyaltyPages: LoyaltyPage[] = [
   {
     slug: 'bar-loyalty-program',
-    title: 'Bar Loyalty Programs for US Bars & Pubs',
-    metaTitle: `Bar Loyalty Programs for Owners — Starter ${phrases.en.starterPerMo}`,
+    title: 'Bar Loyalty Program: QR Stamp Card for Bar Owners',
+    metaTitle: `Bar Loyalty Program for Bar Owners — QR Stamp Card, ${phrases.en.starterPerMo} | Scan Perks`,
     description:
       `Bar loyalty programs for US bar owners: QR stamp card, happy-hour double stamps, ${phrases.en.trial} with ${phrases.en.noCard}, then Starter ${phrases.en.starterPerMo} for ${phrases.en.scans}.`,
     primaryKeyword: 'bar loyalty programs',
@@ -71,42 +73,62 @@ export const loyaltyPages: LoyaltyPage[] = [
     ],
     sections: [
       {
-        heading: 'Turn First-Time Drinkers Into Bar Loyal Customers',
-        body: 'Independent bars compete on atmosphere and regulars — not ad budgets. A bar loyalty program gives guests a reason to choose you again. Scan Perks replaces lost punch cards with QR scanning: customers earn perks every visit, and you see who your regulars really are.',
+        heading: 'How a bar loyalty program runs on a busy night',
+        steps: [
+          'The bar QR is on the counter or the bar top, where people wait to be served.',
+          'A regular orders. Staff say: “Open Scan Perks, tap Scan, point it at this.”',
+          'The guest gets one stamp per visit. Scanning again the same day adds nothing.',
+          'A full card shows a reward QR in the app. You scan it from the Scan Perks app signed in as the venue, and it works once.',
+          'On a slow night, double stamps apply in the hours you set, and you can push an offer to members.',
+        ],
       },
       {
-        heading: 'Push Offers That Fill Slow Nights',
-        body: `Send a happy-hour or trivia-night offer to members. Unlike a social post, it reaches people who already come in. One offer a week is enough. Growth means ${phrases.en.unlimitedScans}, not unlimited messages.`,
-      },
-      {
-        heading: 'Pub Loyalty Card — Digital, Not Plastic',
-        body: 'Paper pub loyalty cards get lost in wallets and offer no data. Scan Perks gives every regular a digital pub loyalty card on their phone — they scan your bar QR each visit, stamps add automatically, and you see who your regulars are in the dashboard.',
-      },
-      {
-        heading: 'Pub Loyalty Scheme — Digital, Not Paper',
-        body: 'Traditional pub loyalty schemes rely on punch cards that get lost. Scan Perks digitizes your pub loyalty scheme with a single QR code at the bar — customers earn free-drink tiers automatically, and you see who your regulars are in real time.',
-      },
-      {
-        heading: 'How the bar QR stamp card works',
-        body: `Create the venue at app.scan-perks.com, set a free-drink rule (for example 10 stamps for a free pint), and print the bar QR. Guests collect stamps only in the installed Scan Perks app. ${phrases.en.oneVenuePerLoginCap}. After a ${phrases.en.trial} with ${phrases.en.noCard}, Starter is ${phrases.en.starterPerMonth} for ${phrases.en.scans}; Growth is ${phrases.en.growthPerMonth} for ${phrases.en.unlimitedScans} (not unlimited push).`,
+        heading: 'Set up your bar loyalty program',
+        steps: [
+          'Create the venue at app.scan-perks.com and open the Business tab.',
+          'Set a free-drink rule, for example 10 stamps for a free pint.',
+          `Tap Create my QR. The ${phrases.en.trial} starts, with ${phrases.en.noCard}.`,
+          'Print the poster and put it on the bar.',
+        ],
         links: [
-          { href: '/pricing/', label: 'Starter vs Growth' },
-          { href: '/faq/', label: 'Owner FAQ' },
-          { href: '/pub-loyalty-card/', label: 'Pub loyalty card' },
+          { href: '/how-it-works/', label: 'Every setup step' },
           { href: 'https://app.scan-perks.com/business/start', label: 'Start free trial' },
         ],
       },
       {
-        heading: 'Affordable Bar Loyalty Software',
-        body: `Enterprise loyalty tools cost $200+/month. Scan Perks is built for independent bars: self-serve setup in about 5 minutes, no hardware, cancel anytime. See pricing for Starter and Growth.`,
+        heading: 'Fill slow nights with double stamps and one offer a week',
+        body: `Pick the quiet evening and set happy hour for it. Every scan in that window counts double. Send members one offer a week, such as trivia night, rather than a message every day. Growth is ${phrases.en.unlimitedScans}, which is about scans, not unlimited messages.`,
+      },
+      {
+        heading: 'What guests have to do',
+        body: `${phrases.en.stampsInInstalledAppCap}. Guests install the free Scan Perks app on iPhone or Android. A phone camera pointed at the QR opens your bar’s page with the reward and an app link, but adds no stamp. The install is the trade-off for being able to push offers.`,
+      },
+      {
+        heading: 'Bar loyalty program pricing',
+        bullets: [
+          `${phrases.en.trialCap}, ${phrases.en.noCard}.`,
+          `Starter: ${phrases.en.starterPerMonth} for ${phrases.en.scans}.`,
+          `Growth: ${phrases.en.growthPerMonth} for ${phrases.en.unlimitedScans} (not unlimited push).`,
+          `${phrases.en.oneVenuePerLoginCap}: each bar needs its own login.`,
+          'Month-to-month. Cancel anytime.',
+        ],
         links: [
           { href: '/pricing/', label: 'Pricing' },
+          { href: '/faq/', label: 'Owner FAQ' },
+        ],
+      },
+      {
+        heading: 'Pub loyalty card and scheme: same product, UK wording',
+        body: 'UK owners search for a pub loyalty card or a pub loyalty scheme. It is the same QR stamp card, with the same setup and pricing.',
+        links: [
+          { href: '/pub-loyalty-card/', label: 'Pub loyalty card' },
+          { href: '/pub-loyalty-scheme/', label: 'Pub loyalty scheme' },
           { href: '/cafe-loyalty-app/', label: 'Cafe loyalty app' },
         ],
       },
     ],
     comparison: [
-      { feature: 'Monthly cost', scanPerks: phrases.en.rangeBare, traditional: 'Free (no data)', enterprise: '$200+' },
+      { feature: 'Monthly cost', scanPerks: phrases.en.rangeBare, traditional: 'Free (no data)', enterprise: 'Varies by vendor' },
       { feature: 'Customer data', scanPerks: 'Full analytics', traditional: 'None', enterprise: 'Complex' },
       { feature: 'Push offers', scanPerks: 'Included', traditional: 'No', enterprise: 'Extra cost' },
       { feature: 'Setup time', scanPerks: '5 minutes', traditional: 'Instant', enterprise: 'Weeks' },
@@ -189,7 +211,7 @@ export const loyaltyPages: LoyaltyPage[] = [
     comparison: [
       { feature: 'Repeat visit tracking', scanPerks: 'Real-time', traditional: 'No', enterprise: 'Yes' },
       { feature: 'Push re-engagement', scanPerks: 'Included', traditional: 'No', enterprise: 'Add-on' },
-      { feature: 'Price', scanPerks: `${phrases.en.rangeBare}/mo`, traditional: '$0', enterprise: '$200+/mo' },
+      { feature: 'Price', scanPerks: `${phrases.en.rangeBare}/mo`, traditional: '$0', enterprise: 'Varies by vendor' },
       { feature: 'Local discovery', scanPerks: 'Free', traditional: 'No', enterprise: 'Rare' },
     ],
     faqs: [
@@ -206,7 +228,7 @@ export const loyaltyPages: LoyaltyPage[] = [
       {
         question: 'How much does restaurant loyalty software cost?',
         answer:
-          `Scan Perks starts at ${phrases.en.starterPerMonth} with a ${phrases.en.trial}. Enterprise restaurant loyalty platforms often cost $200+ per month with annual contracts.`,
+          `Scan Perks starts at ${phrases.en.starterPerMonth} with a ${phrases.en.trial}.`,
       },
     ],
     supportingPosts: ['how-to-increase-repeat-customers-restaurant', 'qr-code-vs-punch-cards'],
@@ -253,7 +275,7 @@ export const loyaltyPages: LoyaltyPage[] = [
     sections: [
       {
         heading: 'Coffee Shop Loyalty Programs — Compared',
-        body: `Coffee shop loyalty programs range from paper punch cards (free, no data) to enterprise suites ($200+/month). Scan Perks sits in the middle: full coffee shop loyalty program features — digital stamps, member profiles, push offers — at ${phrases.en.starterPerMonth} for independents.`,
+        body: `Coffee shop loyalty programs start with paper punch cards (free, no data). Scan Perks adds the data: full coffee shop loyalty program features — digital stamps, member profiles, push offers — at ${phrases.en.starterPerMonth} for independents.`,
       },
       {
         heading: 'Coffee Shop Loyalty Reward App — Built for Independents',
@@ -271,7 +293,7 @@ export const loyaltyPages: LoyaltyPage[] = [
     comparison: [
       { feature: 'Stamp rewards', scanPerks: 'Digital', traditional: 'Paper', enterprise: 'Custom' },
       { feature: 'Customer profiles', scanPerks: 'Yes', traditional: 'No', enterprise: 'Yes' },
-      { feature: 'Monthly cost', scanPerks: phrases.en.starterPrice, traditional: 'Card printing', enterprise: '$200+' },
+      { feature: 'Monthly cost', scanPerks: phrases.en.starterPrice, traditional: 'Card printing', enterprise: 'Varies by vendor' },
       { feature: 'Push promos', scanPerks: 'Yes', traditional: 'No', enterprise: 'Extra' },
     ],
     faqs: [
@@ -367,7 +389,7 @@ export const loyaltyPages: LoyaltyPage[] = [
       { feature: 'Join method', scanPerks: 'QR scan', traditional: 'Paper card', enterprise: 'App + card' },
       { feature: 'Visit data', scanPerks: 'Automatic', traditional: 'None', enterprise: 'Yes' },
       { feature: 'Lost cards', scanPerks: 'Impossible', traditional: 'Common', enterprise: 'Rare' },
-      { feature: 'Cost', scanPerks: `${phrases.en.rangeBare}/mo`, traditional: 'Print cost', enterprise: '$200+/mo' },
+      { feature: 'Cost', scanPerks: `${phrases.en.rangeBare}/mo`, traditional: 'Print cost', enterprise: 'Varies by vendor' },
     ],
     faqs: [
       {

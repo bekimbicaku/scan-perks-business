@@ -7,7 +7,7 @@ export const featuresSeo = {
     `Scan Perks features for cafes and pubs: counter QR, free customer app, offers, analytics. ${phrases.en.trial}, then ${phrases.en.starterPerMo}. No POS.`,
   h1: 'Scan Perks Features for Cafes and Pubs',
   heroSeoLine:
-    'Everything owners need for a cafe loyalty app or pub loyalty card — without $200/mo enterprise tools.',
+    'Everything owners need for a cafe loyalty app or pub loyalty card: counter QR, stamps, offers and visit analytics.',
   heroDesc:
     'QR stamps, push offers, visit analytics, and print-ready posters. No POS. Setup in about 5 minutes — then open the app and go live.',
   directAnswer:
@@ -15,10 +15,10 @@ export const featuresSeo = {
 };
 
 export const pricingSeo = {
-  title: `Owner Loyalty Pricing — Starter ${phrases.en.starterPerMo}, Growth ${phrases.en.growthPerMo}`,
+  title: `Scan Perks Pricing — Starter ${phrases.en.starterPerMo}, Growth ${phrases.en.growthPerMo}, ${phrases.en.trialCap}`,
   description:
     `Cafe and pub owner pricing: Starter ${phrases.en.starterPerMo} (${phrases.en.scans}), Growth ${phrases.en.growthPerMo} (${phrases.en.unlimitedScans}). ${phrases.en.trial} with ${phrases.en.noCard}. No POS.`,
-  h1: 'Owner loyalty pricing for cafes, pubs & bars',
+  h1: 'Scan Perks pricing for cafes, pubs & bars',
   heroSeoLine:
     `Starter ${phrases.en.starterPerMo} (${phrases.en.scans}) or Growth ${phrases.en.growthPerMo} (${phrases.en.unlimitedScans}) after a ${phrases.en.trialShort} with ${phrases.en.noCard}.`,
   directAnswer:

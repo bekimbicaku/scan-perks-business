@@ -3,6 +3,7 @@ import type { LoyaltyPage } from '../data/loyaltyPages';
 import { blogArticles } from '../data/blogArticles';
 import { directAnswers } from '../data/geoContent';
 import FAQSection from './FAQSection.astro';
+import SectionList from './SectionList.astro';
 import AppCta from './AppCta.astro';
 import AnswerFirst from './AnswerFirst.astro';
 import FeatureBulletList from './FeatureBulletList.astro';
@@ -91,7 +92,8 @@ const directAnswer = page.quickAnswer ?? slugToAnswer[page.slug];
       {page.sections.map((section) => (
         <div class="glass-card reveal" style="margin-bottom:1.5rem;">
           <h2 class="feature-card__title" style="font-size:1.35rem; margin-bottom:0.75rem;">{section.heading}</h2>
-          <p class="feature-card__desc" style="font-size:1rem;">{section.body}</p>
+          {section.body && <p class="feature-card__desc" style="font-size:1rem;">{section.body}</p>}
+          <SectionList bullets={section.bullets} steps={section.steps} />
           {section.links && (
             <p style="margin-top:0.75rem;">
               {section.links.map((l, i) => (
