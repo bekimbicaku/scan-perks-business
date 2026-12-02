@@ -1,0 +1,77 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Nav from '../../components/Nav.astro';
+import Footer from '../../components/Footer.astro';
+import { SITE } from '../../data/content';
+---
+
+<BaseLayout
+  title="Impressum — Scan Perks"
+  description="Legal notice for Scan Perks: operator name, address and email."
+  path="/impressum/"
+  lang="en"
+  breadcrumbs={[{ name: 'Home', path: '/' }, { name: 'Impressum', path: '/impressum/' }]}
+>
+  <Nav />
+
+  <section class="page-hero">
+    <div class="container">
+      <h1 class="page-hero__title">Impressum</h1>
+      <p class="page-hero__desc">Legal notice for scan-perks.com.</p>
+    </div>
+  </section>
+
+  <section class="section section--sm">
+    <div class="container legal">
+      <h2>Operator</h2>
+      <p>
+        Scan Perks is operated by Bekim Biçaku (sole trader).<br />
+        Ackermannstraße 1<br />
+        01217 Dresden<br />
+        Germany
+      </p>
+      <p>Email: <a href={`mailto:${SITE.email}`}>{SITE.email}</a></p>
+
+      <div lang="de">
+        <h2>Anbieter</h2>
+        <p>
+          Scan Perks wird betrieben von Bekim Biçaku (Einzelunternehmer).<br />
+          Ackermannstraße 1<br />
+          01217 Dresden<br />
+          Deutschland
+        </p>
+        <p>E-Mail: <a href={`mailto:${SITE.email}`}>{SITE.email}</a></p>
+      </div>
+
+      <p><a href="/privacy/">Privacy</a></p>
+    </div>
+  </section>
+
+  <Footer />
+</BaseLayout>
+
+<style>
+  .legal {
+    max-width: 40rem;
+  }
+
+  .legal h2 {
+    margin: 2rem 0 0.6rem;
+    font-size: 1.25rem;
+  }
+
+  .legal h2:first-child {
+    margin-top: 0;
+  }
+
+  .legal p {
+    margin: 0 0 0.85rem;
+    color: var(--text-secondary);
+    line-height: 1.6;
+  }
+
+  .legal a {
+    color: var(--cyan-400);
+    font-weight: 600;
+  }
+</style>
