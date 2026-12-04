@@ -381,10 +381,10 @@ export const blogArticles: BlogArticle[] = [
   },
   {
     slug: 'best-coffee-loyalty-programs',
-    title: 'Best Loyalty Program for Coffee Shops (2026): 5 Owner Tools Compared',
-    metaTitle: 'Best Loyalty Program for Coffee Shops 2026: 5 Tools Compared',
+    title: 'Best Coffee Loyalty Apps for Frequent Buyers (2026)',
+    metaTitle: 'Best Coffee Loyalty Apps for Frequent Buyers (2026)',
     description:
-      `5 coffee shop loyalty tools compared (2026): Scan Perks (${phrases.en.starterPerMo}), Brewstamp ($9/mo), Loopy ($25/mo), Square Plus (${phrases.en.squarePerMo}) & LoyaltyPass. Checked ${phrases.en.checkedOn}.`,
+      `Frequent buyers use their cafe's app, not a chain list. Owners: QR stamp card, Starter ${phrases.en.starterPerMo} (${phrases.en.scansSlash}), Growth ${phrases.en.growthPerMo}. ${phrases.en.trial}, ${phrases.en.noCard}.`,
     keywords: [
       'best loyalty program for coffee shops 2026',
       'best coffee loyalty software',
@@ -401,9 +401,9 @@ export const blogArticles: BlogArticle[] = [
       'brewstamp alternative',
     ],
     publishedAt: '2026-07-01',
-    updatedAt: '2026-11-28',
+    updatedAt: '2026-12-04',
     answer:
-      `The best coffee shop loyalty program is the one that fits the till you already have. Square Loyalty suits Square shops, Brewstamp is coffee-only, Loopy is a Wallet card, and Scan Perks is a counter QR stamp card for cafes, pubs, and bars. Scan Perks is our product. Other prices are from each vendor’s public page, checked ${phrases.en.checkedOn}.`,
+      `Frequent buyers should use the app their cafe already runs. This page does not rank chain rewards. For owners, pick the tool that fits the till: Square Loyalty suits Square shops, Brewstamp is coffee-only, Loopy is a Wallet card, and Scan Perks is a counter QR stamp card for cafes, pubs, and bars. Scan Perks is our product. Starter is ${phrases.en.starterPerMonth} after a ${phrases.en.trial} with ${phrases.en.noCard}. Customers collect stamps in the installed Scan Perks app. Other prices are from each vendor’s public page, checked ${phrases.en.checkedOn}.`,
     sections: [
       {
         heading: 'Four questions that decide it',

@@ -257,8 +257,8 @@ export const localizedPages: LocalizedPageDef[] = [
     },
     fr: {
       slug: 'tarifs',
-      metaTitle: `Tarifs fidélité café — dès ${phrases.fr.starterPerMonth} | Scan Perks`,
-      description: `Tarifs Scan Perks pour cafés & bars : Starter ${phrases.fr.starterPerMonth} (${phrases.fr.scans}), Growth ${phrases.fr.growthPerMonth} (${phrases.fr.unlimitedScans}). Essai ${phrases.fr.trialDays}, ${phrases.fr.noCard}.`,
+      metaTitle: `Tarifs fidélité : ${phrases.fr.starterPerMonth} ou ${phrases.fr.growthPerMonth} | Scan Perks`,
+      description: `Tarifs pour cafés, pubs et bars : carte à tampons QR. Starter ${phrases.fr.starterPerMonth} (${phrases.fr.scans}), Growth ${phrases.fr.growthPerMonth} (${phrases.fr.unlimitedScans}). Essai ${phrases.fr.trialDays}, ${phrases.fr.noCard}.`,
       h1: 'Tarifs pour cafés et bars',
       heroLine: `Starter : ${phrases.fr.starterPerMonth} (${phrases.fr.scans}). Growth : ${phrases.fr.growthPerMonth} (${phrases.fr.unlimitedScans}).`,
       directAnswer:
