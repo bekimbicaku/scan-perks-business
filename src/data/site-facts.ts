@@ -11,7 +11,7 @@ export const siteFacts = {
   starter: { priceUsd: 10, scansPerMonth: 500, memberCap: null },
   growth: { priceUsd: 15, scansPerMonth: null },
   push: undefined,
-  trial: { days: 14, cardRequired: false },
+  trial: { days: 44, cardRequired: false },
   venuesPerLogin: 1,
   customerStampRequiresInstalledApp: true,
   browserCameraAddsStamp: false,

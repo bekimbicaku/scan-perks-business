@@ -1,5 +1,5 @@
 import type { LocalizedPageDef } from './localizedPages';
-import { phrases } from '../data/site-facts';
+import { phrases, siteFacts } from '../data/site-facts';
 
 /** Vertical / keyword landings — localized for EN + ES/DE/FR/IT */
 export const localizedVerticals: LocalizedPageDef[] = [
@@ -96,8 +96,8 @@ export const localizedVerticals: LocalizedPageDef[] = [
             answer: 'Ja, die kostenlose Scan-Perks-App für iOS oder Android. Die Handykamera allein öffnet die Café-Seite ohne Stempel. Betreiber nutzen einfach den Browser unter app.scan-perks.com.',
           },
           {
-            question: 'Was passiert nach der 14-Tage-Testphase?',
-            answer: `Ohne hinterlegte Karte pausiert ab Tag 15 die Vergabe neuer Stempel; bereits gesammelte Stempel bleiben gespeichert. Mit Starter (${phrases.de.starterPerMonth}) läuft alles nahtlos weiter.`,
+            question: `Was passiert nach der ${siteFacts.trial.days}-Tage-Testphase?`,
+            answer: `Ohne hinterlegte Karte pausiert ab Tag ${siteFacts.trial.days + 1} die Vergabe neuer Stempel; bereits gesammelte Stempel bleiben gespeichert. Mit Starter (${phrases.de.starterPerMonth}) läuft alles nahtlos weiter.`,
           },
           {
             question: 'Gibt es eine Loyalty-App für kleine Cafés mit kostenlosem Einstieg?',
