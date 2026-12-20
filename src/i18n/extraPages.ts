@@ -1,5 +1,5 @@
 import type { LocalizedPageDef } from './localizedPages';
-import { phrases } from '../data/site-facts';
+import { phrases, siteFacts } from '../data/site-facts';
 
 function page(
   id: string,
@@ -118,7 +118,7 @@ export const extraLocalizedPages: LocalizedPageDef[] = [
         },
         {
           question: 'Was kostet es nach dem Test?',
-          answer: `${phrases.de.starterPerMonth} (Starter, ${phrases.de.scans}) oder ${phrases.de.growthPerMonth} (Growth, ${phrases.de.unlimitedScans}). Ohne Zahlungsart pausieren neue Stempel nach Tag 14.`,
+          answer: `${phrases.de.starterPerMonth} (Starter, ${phrases.de.scans}) oder ${phrases.de.growthPerMonth} (Growth, ${phrases.de.unlimitedScans}). Ohne Zahlungsart pausieren neue Stempel nach Tag ${siteFacts.trial.days}.`,
         },
       ],
       keywords: ['Treueprogramm Cafés FAQ', 'FAQ Treueprogramm Café', 'QR Loyalty Fragen'],

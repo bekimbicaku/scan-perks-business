@@ -1,6 +1,6 @@
 import type { Locale } from './config';
 import { localePath } from './config';
-import { phrases } from '../data/site-facts';
+import { phrases, siteFacts } from '../data/site-facts';
 
 export interface LocalizedFaq {
   question: string;
@@ -232,7 +232,7 @@ export const localizedPages: LocalizedPageDef[] = [
         },
         {
           heading: `Was nach den ${phrases.de.trialDays} passiert`,
-          body: `Die Testphase startet beim Erstellen des QR-Codes auf app.scan-perks.com (${phrases.de.noCard}). Ohne Zahlungsmittel pausiert nach 14 Tagen die Vergabe neuer Stempel; bereits gesammelte Stempel der Gäste bleiben erhalten.`,
+          body: `Die Testphase startet beim Erstellen des QR-Codes auf app.scan-perks.com (${phrases.de.noCard}). Ohne Zahlungsmittel pausiert nach ${siteFacts.trial.days} Tagen die Vergabe neuer Stempel; bereits gesammelte Stempel der Gäste bleiben erhalten.`,
         },
       ],
       faqs: [
@@ -271,7 +271,7 @@ export const localizedPages: LocalizedPageDef[] = [
         },
         {
           heading: `Après l’essai de ${phrases.fr.trialDays}`,
-          body: `L’essai démarre à la création du QR sur app.scan-perks.com (${phrases.fr.noCard}). Sans carte enregistrée après 14 jours, le QR n’ajoute plus de nouveaux tampons, mais les tampons déjà acquis par vos clients sont conservés.`,
+          body: `L’essai démarre à la création du QR sur app.scan-perks.com (${phrases.fr.noCard}). Sans carte enregistrée après ${siteFacts.trial.days} jours, le QR n’ajoute plus de nouveaux tampons, mais les tampons déjà acquis par vos clients sont conservés.`,
         },
       ],
       faqs: [
