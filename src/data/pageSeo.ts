@@ -15,10 +15,10 @@ export const featuresSeo = {
 };
 
 export const pricingSeo = {
-  title: `Scan Perks Pricing: ${phrases.en.starterPerMo} or ${phrases.en.growthPerMo}, ${phrases.en.trialShort}`,
+  title: `Pricing: ${phrases.en.starterPerMo} QR Stamp Card, ${phrases.en.trialShort}`,
   description:
-    `Cafe, pub and bar owner pricing for a QR stamp card. Starter ${phrases.en.starterPerMo} (${phrases.en.scansSlash}), Growth ${phrases.en.growthPerMo} (${phrases.en.unlimitedScans}). ${phrases.en.trial}, ${phrases.en.noCard}.`,
-  h1: 'Scan Perks pricing for cafes, pubs & bars',
+    `Starter ${phrases.en.starterPerMo} (${phrases.en.scansSlash}), Growth ${phrases.en.growthPerMo} (${phrases.en.unlimitedScans}). ${phrases.en.trial}, ${phrases.en.noCard}. No POS. One venue per login. USD billing. Cancel anytime.`,
+  h1: 'Scan Perks pricing for cafes, pubs and bars',
   heroSeoLine:
     `Starter ${phrases.en.starterPerMo} (${phrases.en.scans}) or Growth ${phrases.en.growthPerMo} (${phrases.en.unlimitedScans}) after a ${phrases.en.trialShort} with ${phrases.en.noCard}.`,
   directAnswer:

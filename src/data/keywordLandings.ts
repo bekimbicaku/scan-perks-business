@@ -6,9 +6,9 @@ export const keywordLandings: LoyaltyPage[] = [
   {
     slug: 'cafe-loyalty-app',
     title: 'Cafe Loyalty App: QR Stamp Card for Coffee Shop Owners',
-    metaTitle: `Cafe Loyalty App for Coffee Shops — ${phrases.en.starterPerMo} | Scan Perks`,
+    metaTitle: `Cafe Loyalty App for Coffee Shops — ${phrases.en.starterPerMo}`,
     description:
-      `Cafe loyalty app for owners: one counter QR, stamps in the free Scan Perks app, ${phrases.en.trial} (${phrases.en.noCard}), then ${phrases.en.starterPerMo} for ${phrases.en.scans}. No POS.`,
+      `Cafe loyalty app for owners: counter QR, stamps in the installed Scan Perks app, ${phrases.en.trial} (${phrases.en.noCard}), then ${phrases.en.starterPerMo} for ${phrases.en.scans}. No POS.`,
     primaryKeyword: 'cafe loyalty app',
     heroSeoLine:
       `Print one QR for the counter. Regulars stamp in the Scan Perks app. You pick the reward and run it from a browser.`,
@@ -61,8 +61,8 @@ export const keywordLandings: LoyaltyPage[] = [
         ],
       },
       {
-        heading: 'What customers must do: install the free app',
-        body: `${phrases.en.stampsInInstalledAppCap}. A customer who points the phone camera at your QR sees your venue page with the reward and a link to the app, but no stamp is added. The install is the cost; the gain is that your cafe appears in Nearby discovery and you can push an offer to members later. Wallet-pass tools such as Loopy Loyalty skip the install, so pick one of those if no-download matters more to you than reaching members by push.`,
+        heading: 'Cafe loyalty app no download: what Scan Perks does',
+        body: `A cafe loyalty app with no download is a Wallet pass or a browser card. Scan Perks is not that. ${phrases.en.stampsInInstalledAppCap}. A phone camera pointed at your QR opens the venue page with an app link and does not add a stamp. The install is the trade-off for push offers. Wallet-pass tools such as Loopy Loyalty skip the install if no-download matters more.`,
         links: [{ href: '/blog/best-mobile-loyalty-apps-coffee-shops-2026/', label: 'Wallet pass vs customer app' }],
       },
       {
@@ -177,9 +177,9 @@ export const keywordLandings: LoyaltyPage[] = [
   {
     slug: 'pub-loyalty-scheme',
     title: 'Pub Loyalty Scheme: How to Run a Stamp Scheme for Your Pub',
-    metaTitle: `Pub Loyalty Scheme for Owners — ${phrases.en.starterPerMo} QR | Scan Perks`,
+    metaTitle: `Pub Loyalty Scheme for UK Pubs — ${phrases.en.starterPerMo}`,
     description:
-      `Run a pub loyalty scheme from one bar QR: 10-stamp free pint, quiet-night double stamps. ${phrases.en.trial} (${phrases.en.noCard}), then ${phrases.en.starterPerMo} for ${phrases.en.scans}.`,
+      `UK pub loyalty scheme from one bar QR: free pint after 10 stamps, one stamp per visit per day. ${phrases.en.trial}, ${phrases.en.noCard}, then ${phrases.en.starterPerMo}. Billed in USD.`,
     primaryKeyword: 'pub loyalty scheme',
     heroSeoLine:
       `One bar QR, one reward rule, double stamps on quiet nights. Set it up in a browser and print the poster.`,
@@ -188,11 +188,8 @@ export const keywordLandings: LoyaltyPage[] = [
     keywordCluster: [
       'pub loyalty scheme',
       'pub loyalty program',
-      'pub loyalty card',
-      'pub loyalty cards',
-      'bar loyalty scheme',
-      'bar loyalty program',
       'loyalty scheme for pubs',
+      'pub loyalty scheme ideas',
     ],
     highlights: ['Bar QR stamp card', 'Happy-hour double stamps', phrases.en.oneVenuePerLogin, 'No POS'],
     featureBullets: [
@@ -233,7 +230,10 @@ export const keywordLandings: LoyaltyPage[] = [
           'A digital scheme logs every visit, ends “I lost my card” arguments, and lets you push a midweek offer.',
           'The trade-off: regulars must install the free Scan Perks app. Stamps are collected only there. A phone camera just opens your pub’s page.',
         ],
-        links: [{ href: '/pub-loyalty-card/', label: 'The digital pub loyalty card' }],
+        links: [
+          { href: '/pub-loyalty-card/', label: 'Pub loyalty card' },
+          { href: '/blog/pub-loyalty-scheme-ideas/', label: 'Pub loyalty scheme ideas' },
+        ],
       },
       {
         heading: 'Pub loyalty schemes and UK licensing',
@@ -320,9 +320,9 @@ export const keywordLandings: LoyaltyPage[] = [
   {
     slug: 'pub-loyalty-card',
     title: 'Pub Loyalty Card: A Digital Stamp Card for Pub Owners',
-    metaTitle: `Pub Loyalty Card for Owners — ${phrases.en.starterPerMo} QR Card | Scan Perks`,
+    metaTitle: `Pub Loyalty Card for UK Locals — ${phrases.en.starterPerMo}`,
     description:
-      `Digital pub loyalty card for UK & US pubs: replace paper cards with one bar QR. Regulars stamp in the free app. ${phrases.en.trial}, ${phrases.en.noCard}, then ${phrases.en.starterPerMo}.`,
+      `Replace paper pub loyalty cards with one bar QR. Regulars stamp pints in the Scan Perks app. ${phrases.en.trial}, ${phrases.en.noCard}, then ${phrases.en.starterPerMo}. USD billing.`,
     primaryKeyword: 'pub loyalty card',
     heroSeoLine:
       `Replace paper punch cards with one QR on the bar. Regulars stamp in the Scan Perks app; you pick the free drink.`,
@@ -331,10 +331,8 @@ export const keywordLandings: LoyaltyPage[] = [
     keywordCluster: [
       'pub loyalty card',
       'pub loyalty cards',
-      'bar loyalty cards',
       'digital pub loyalty card',
       'pub loyalty punch card',
-      'bar loyalty card app',
     ],
     highlights: ['Bar QR stamp card', 'No plastic cards', phrases.en.oneVenuePerLogin, 'No POS'],
     featureBullets: [
@@ -347,7 +345,7 @@ export const keywordLandings: LoyaltyPage[] = [
     ],
     sections: [
       {
-        heading: 'How the card works behind the bar',
+        heading: 'How does a pub loyalty card work without a POS?',
         body: 'The routine for a regular on a normal night.',
         steps: [
           'The bar QR sits on the counter where people wait to be served.',
@@ -457,10 +455,10 @@ export const keywordLandings: LoyaltyPage[] = [
   },
   {
     slug: 'coffee-shop-loyalty-programs',
-    title: 'Coffee Shop Loyalty Programs: Stamp Cards for Independent Owners',
-    metaTitle: `Coffee Shop Loyalty Programs: Owners — ${phrases.en.starterPerMo} | Scan Perks`,
+    title: 'Types of Coffee Shop Loyalty Programs: Paper vs POS vs QR',
+    metaTitle: 'Types of Coffee Shop Loyalty Programs for Owners',
     description:
-      `Coffee shop loyalty programs for independent owners: counter QR stamp card, not chain rewards. ${phrases.en.trial} (${phrases.en.noCard}), then ${phrases.en.starterPerMo} for ${phrases.en.scans}.`,
+      `Paper cards, Square points, Wallet passes, or a QR stamp app: how coffee shops pick a loyalty program. Scan Perks is ${phrases.en.starterPerMo} after a ${phrases.en.trialShort}, ${phrases.en.noCard}.`,
     primaryKeyword: 'coffee shop loyalty programs',
     heroSeoLine:
       `Owner QR stamp card for coffee shops — Starter ${phrases.en.starterPerMo} (${phrases.en.scans}) after a ${phrases.en.trialShort} with ${phrases.en.noCard}.`,
@@ -574,9 +572,9 @@ export const keywordLandings: LoyaltyPage[] = [
   {
     slug: 'qr-code-loyalty-program',
     title: 'QR Code Loyalty Program: How It Works for Cafe & Bar Owners',
-    metaTitle: `QR Code Loyalty Program for Owners — ${phrases.en.starterPerMo} | Scan Perks`,
+    metaTitle: `QR Code Loyalty Program for Owners — ${phrases.en.starterPerMo}`,
     description:
-      `How a QR code loyalty program works at your counter: one printed QR, 1 stamp per visit per day, no POS. ${phrases.en.trial}, ${phrases.en.noCard}, then ${phrases.en.starterPerMo}.`,
+      `QR code loyalty program at the counter: one printed QR, one stamp per visit per day, no POS. ${phrases.en.trial}, ${phrases.en.noCard}, then ${phrases.en.starterPerMo} for ${phrases.en.scans}.`,
     primaryKeyword: 'qr code loyalty program',
     heroSeoLine:
       `Owner QR stamp program — Starter ${phrases.en.starterPerMo} (${phrases.en.scans}) after a ${phrases.en.trialShort} with ${phrases.en.noCard}.`,
@@ -619,6 +617,11 @@ export const keywordLandings: LoyaltyPage[] = [
       {
         heading: 'QR Code Loyalty Program vs Traditional Cards',
         body: `Traditional cards cannot track visits or send push offers. A QR code loyalty program logs every scan, builds member profiles, and lets owners re-engage customers on slow nights — from ${phrases.en.starterPerMonth} vs $0 upfront but zero data for paper.`,
+      },
+      {
+        heading: 'How much does a QR code loyalty program cost?',
+        body: `Scan Perks Starter is ${phrases.en.starterPerMonth} for ${phrases.en.scans}. Growth is ${phrases.en.growthPerMonth} for ${phrases.en.unlimitedScans}. Every venue starts with a ${phrases.en.trial} with ${phrases.en.noCard}. Paper cards cost only printing and give no visit data.`,
+        links: [{ href: '/pricing/', label: 'Starter vs Growth pricing' }],
       },
       {
         heading: 'How to Start a QR Code Loyalty Program',

@@ -110,9 +110,9 @@ export function getAlternative(slug: string): Alternative | undefined {
 export function alternativeMeta(page: Alternative): { title: string; description: string; heading: string } {
   if (page.slug === 'brewstamp-alternative') {
     return {
-      title: `Brewstamp Alternatives: Cafe & Pub QR Card, ${phrases.en.starterPerMo}`,
-      description: `Brewstamp alternatives for cafe and pub owners. Brewstamp is $9/mo after 50 free stamps (Nov 2026). Scan Perks from ${phrases.en.starterPerMo}. ${phrases.en.trial}, ${phrases.en.noCard}.`,
-      heading: 'Brewstamp alternatives',
+      title: `Brewstamp vs Scan Perks: $9 vs ${phrases.en.starterPerMo}`,
+      description: `Brewstamp is $9/mo after 50 stamps, no customer app. Scan Perks is ${phrases.en.starterPerMo} for cafes and pubs; stamps need the Scan Perks app. ${phrases.en.trial}, ${phrases.en.noCard}.`,
+      heading: 'Brewstamp vs Scan Perks',
     };
   }
   const competitorPrice = competitorPriceLabel(page.price).text;

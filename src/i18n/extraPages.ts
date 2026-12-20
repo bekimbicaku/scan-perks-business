@@ -357,8 +357,8 @@ export const extraLocalizedPages: LocalizedPageDef[] = [
   page('about', '/about/', {
     en: {
       slug: 'about',
-      metaTitle: 'About Scan Perks — QR Loyalty for Cafes & Bars',
-      description: `Scan Perks is a QR stamp card for independent cafes and bars. ${phrases.en.trial}, then ${phrases.en.starterPerMo}. Founded 2024.`,
+      metaTitle: 'About Scan Perks — Founder Bekim Biçaku',
+      description: `Scan Perks is a QR stamp card for independent cafes, pubs and bars, founded by Bekim Biçaku in Dresden. ${phrases.en.starterPerMo} after a ${phrases.en.trial}, no POS.`,
       h1: 'About Scan Perks',
       heroLine: 'QR loyalty built for independent hospitality.',
       directAnswer:

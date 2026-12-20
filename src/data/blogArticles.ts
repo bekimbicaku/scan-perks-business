@@ -32,9 +32,9 @@ export const blogArticles: BlogArticle[] = [
   {
     slug: 'how-to-increase-repeat-customers-restaurant',
     title: 'How to Increase Repeat Customers at Your Restaurant',
-    metaTitle: 'How to Increase Repeat Customers at Your Restaurant | Scan Perks',
+    metaTitle: 'How to Increase Repeat Restaurant Customers',
     description:
-      `Proven strategies to get restaurant loyal customers: digital rewards, push offers, and data. Learn how Scan Perks helps grow repeat visits from ${phrases.en.starterPerMonth}.`,
+      `Increase restaurant repeat customers with a QR stamp card, one stamp per visit, and a slow-night offer. Scan Perks is ${phrases.en.starterPerMo} after a ${phrases.en.trialShort}, no POS.`,
     keywords: [
       'how to increase repeat customers restaurant',
       'restaurant loyal customers',
@@ -42,6 +42,7 @@ export const blogArticles: BlogArticle[] = [
       'repeat diners',
     ],
     publishedAt: '2025-03-15',
+    updatedAt: '2026-12-20',
     answer:
       `Increase restaurant repeat customers with a digital loyalty program (QR rewards), personalized push offers on slow nights, and visit analytics. Scan Perks combines all three for ${phrases.en.rangeBareMonth}.`,
     sections: [
@@ -56,6 +57,14 @@ export const blogArticles: BlogArticle[] = [
       {
         heading: 'Use Data to Time Your Offers',
         body: 'Dashboard analytics show slow nights and redemption patterns. Send push notifications when you need covers, not random discounts that hurt margin.',
+      },
+      {
+        heading: 'A stamp rule a restaurant can run this week',
+        body: `Set one reward, for example a free starter after 8 visits. Print the counter QR. Diners stamp in the installed Scan Perks app. One stamp per diner per restaurant per day. ${phrases.en.stampsInInstalledAppCap}.`,
+        links: [
+          { href: '/restaurant-loyalty-program/', label: 'Restaurant loyalty program' },
+          { href: '/grow-restaurant-business/', label: 'Grow your restaurant business' },
+        ],
       },
     ],
     faqs: [
@@ -75,6 +84,11 @@ export const blogArticles: BlogArticle[] = [
       label: 'Restaurant Loyalty Program',
       anchor: 'restaurant loyalty program with Scan Perks',
     },
+    relatedLinks: [
+      { href: '/restaurant-loyalty-program/', label: 'Restaurant loyalty program' },
+      { href: '/grow-restaurant-business/', label: 'Grow your restaurant business' },
+      { href: '/pricing/', label: 'Pricing' },
+    ],
   },
   {
     slug: 'best-loyalty-app-small-business',
@@ -350,7 +364,7 @@ export const blogArticles: BlogArticle[] = [
     sections: [
       {
         heading: 'Profit Grows from Retention, Not Just Traffic',
-        body: 'Acquiring a new diner costs 5–7× more than retaining one. Scan Perks shifts focus to profitable repeat business — the foundation of sustainable restaurant revenue growth.',
+        body: 'Repeat diners are cheaper to serve than a stream of first visits. Scan Perks is a stamp card for that: one counter QR, stamps in the installed app, and a dashboard of members. Scan Perks does not publish acquisition-cost ratios.',
       },
       {
         heading: 'Increase Average Spend with Tiered Rewards',
@@ -381,10 +395,10 @@ export const blogArticles: BlogArticle[] = [
   },
   {
     slug: 'best-coffee-loyalty-programs',
-    title: 'Best Coffee Loyalty Apps for Frequent Buyers (2026)',
-    metaTitle: 'Best Coffee Loyalty Apps for Frequent Buyers (2026)',
+    title: 'Best Coffee Loyalty Programs for Cafe Owners (2026)',
+    metaTitle: 'Best Coffee Loyalty Programs for Cafe Owners 2026',
     description:
-      `Frequent buyers use their cafe's app, not a chain list. Owners: QR stamp card, Starter ${phrases.en.starterPerMo} (${phrases.en.scansSlash}), Growth ${phrases.en.growthPerMo}. ${phrases.en.trial}, ${phrases.en.noCard}.`,
+      `For cafe owners, not chain points. Compare Scan Perks, Brewstamp, Loopy, Square and paper. Starter ${phrases.en.starterPerMo}. ${phrases.en.trial}, ${phrases.en.noCard}. Customers use the app.`,
     keywords: [
       'best loyalty program for coffee shops 2026',
       'best coffee loyalty software',
@@ -401,9 +415,9 @@ export const blogArticles: BlogArticle[] = [
       'brewstamp alternative',
     ],
     publishedAt: '2026-07-01',
-    updatedAt: '2026-12-04',
+    updatedAt: '2026-12-20',
     answer:
-      `Frequent buyers should use the app their cafe already runs. This page does not rank chain rewards. For owners, pick the tool that fits the till: Square Loyalty suits Square shops, Brewstamp is coffee-only, Loopy is a Wallet card, and Scan Perks is a counter QR stamp card for cafes, pubs, and bars. Scan Perks is our product. Starter is ${phrases.en.starterPerMonth} after a ${phrases.en.trial} with ${phrases.en.noCard}. Customers collect stamps in the installed Scan Perks app. Other prices are from each vendor’s public page, checked ${phrases.en.checkedOn}.`,
+      `This guide is for independent cafe owners choosing software, not for customers collecting Starbucks points. Frequent buyers should use the app their cafe already runs. Owners match the tool to the till: Square Loyalty for Square shops, Brewstamp for coffee-only with no customer app, Loopy for a Wallet card, Scan Perks for a counter QR stamp card at cafes, pubs and bars. Scan Perks Starter is ${phrases.en.starterPerMonth} after a ${phrases.en.trial} with ${phrases.en.noCard}. Customers collect stamps in the installed Scan Perks app. Other prices checked ${phrases.en.checkedOn}.`,
     sections: [
       {
         heading: 'Four questions that decide it',

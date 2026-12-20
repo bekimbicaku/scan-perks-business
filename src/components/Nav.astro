@@ -11,12 +11,13 @@ interface Props {
 
 const { active = '', pageId = 'home' } = Astro.props;
 
-/** Top bar: 5 links only — rest live in footer */
+/** Top bar: product links plus About for the founder entity page */
 const links = [
   { href: '/features/', label: 'Features', id: 'features' },
   { href: '/pricing/', label: 'Pricing', id: 'pricing' },
   { href: '/how-it-works/', label: 'How It Works', id: 'how' },
   { href: '/faq/', label: 'FAQ', id: 'faq' },
+  { href: '/about/', label: 'About', id: 'about' },
   { href: '/contact/', label: 'Contact', id: 'contact' },
 ];
 

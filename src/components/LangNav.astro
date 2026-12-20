@@ -21,13 +21,15 @@ const pricing = getPageDef('pricing')!;
 const faq = getPageDef('faq')!;
 const how = getPageDef('how-it-works')!;
 const contact = getPageDef('contact')!;
+const about = getPageDef('about')!;
 
-/** Top bar: 5 links — extras stay in footer */
+/** Top bar: product links plus About for the founder entity page */
 const links = [
   { href: pageHref(features, locale), label: t.nav.features, id: 'features' },
   { href: pageHref(pricing, locale), label: t.nav.pricing, id: 'pricing' },
   { href: pageHref(how, locale), label: t.nav.how, id: 'how' },
   { href: pageHref(faq, locale), label: t.nav.faq, id: 'faq' },
+  { href: pageHref(about, locale), label: t.nav.about, id: 'about' },
   { href: pageHref(contact, locale), label: t.nav.contact, id: 'contact' },
 ];
 
