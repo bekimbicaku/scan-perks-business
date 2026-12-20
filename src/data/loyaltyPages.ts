@@ -35,7 +35,7 @@ export const loyaltyPages: LoyaltyPage[] = [
   {
     slug: 'bar-loyalty-program',
     title: 'Bar Loyalty Program: QR Stamp Card for Bar Owners',
-    metaTitle: `Bar Loyalty Program for Owners — ${phrases.en.starterPerMo} QR | Scan Perks`,
+    metaTitle: `Bar Loyalty Program for US Bars — ${phrases.en.starterPerMo}`,
     description:
       `Bar loyalty program for US bar owners: bar QR stamp card, happy-hour double stamps, no POS. ${phrases.en.trial} (${phrases.en.noCard}), then ${phrases.en.starterPerMo} for ${phrases.en.scans}.`,
     primaryKeyword: 'bar loyalty programs',
@@ -198,7 +198,12 @@ export const loyaltyPages: LoyaltyPage[] = [
     sections: [
       {
         heading: 'Restaurant Loyal Customers Drive Sustainable Revenue',
-        body: 'Acquiring a new diner costs 5–7× more than retaining one. A restaurant loyalty program increases visit frequency and average spend. Scan Perks helps you reward regulars, identify VIPs, and re-engage guests who have not visited lately.',
+        body: 'A restaurant loyalty program gives regulars a reason to come back. Scan Perks is a counter QR stamp card: diners collect stamps in the installed Scan Perks app, and you can push a slow-night offer to members. It does not publish repeat-visit percentages.',
+        links: [
+          { href: '/blog/how-to-increase-repeat-customers-restaurant/', label: 'How to increase repeat customers at a restaurant' },
+          { href: '/grow-restaurant-business/', label: 'Grow your restaurant business' },
+          { href: '/blog/build-customer-trust-hospitality-business/', label: 'Build customer trust in hospitality' },
+        ],
       },
       {
         heading: 'Data-Driven Restaurant Customer Retention',
@@ -418,10 +423,10 @@ export const loyaltyPages: LoyaltyPage[] = [
   },
   {
     slug: 'grow-restaurant-business',
-    title: 'Grow Your Restaurant Business',
-    metaTitle: 'Grow Your Restaurant Business — Increase Customers, Revenue & Profits | Scan Perks',
+    title: 'Grow Your Restaurant Business with Repeat Visits',
+    metaTitle: 'Grow Your Restaurant Business with Repeat Visits',
     description:
-      `Increase customers, revenue, and profits with Scan Perks loyalty. Grow your restaurant or bar business with repeat visits, trust, and analytics from ${phrases.en.starterPerMonth}.`,
+      `Grow a restaurant with repeat visits from a QR stamp card, not ads. Scan Perks is ${phrases.en.starterPerMo} after a ${phrases.en.trialShort}, ${phrases.en.noCard}. No POS. One venue per login.`,
     primaryKeyword: 'grow restaurant business',
     keywordCluster: [
       'grow your business',
@@ -443,7 +448,11 @@ export const loyaltyPages: LoyaltyPage[] = [
     sections: [
       {
         heading: 'Grow Your Business by Keeping Customers Coming Back',
-        body: 'New customer acquisition is expensive. Growing your restaurant business means increasing repeat visits and lifetime value. Scan Perks loyalty rewards give guests a reason to return — and give you data to optimize every promotion.',
+        body: 'Growing a restaurant means giving regulars a reason to return. Scan Perks prints one counter QR. Diners stamp in the installed Scan Perks app. You see members and visits at app.scan-perks.com. No POS change.',
+        links: [
+          { href: '/restaurant-loyalty-program/', label: 'Restaurant loyalty program' },
+          { href: '/blog/how-to-increase-repeat-customers-restaurant/', label: 'How to increase repeat restaurant customers' },
+        ],
       },
       {
         heading: 'Loyalty as a Growth Engine, Not a Discount Trap',
@@ -477,7 +486,7 @@ export const loyaltyPages: LoyaltyPage[] = [
       {
         question: 'What is the ROI of a business loyalty program?',
         answer:
-          `At ${phrases.en.rangeBareMonth}, one or two extra visits a week from regulars typically covers the cost of the program.`,
+          `Scan Perks Starter is ${phrases.en.starterPerMonth} for ${phrases.en.scans}. Growth is ${phrases.en.growthPerMonth} for ${phrases.en.unlimitedScans}. Scan Perks does not publish ROI or repeat-visit statistics.`,
       },
       {
         question: 'How do I grow my business without a big marketing budget?',

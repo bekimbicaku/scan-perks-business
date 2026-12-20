@@ -251,12 +251,12 @@ export const localizedVerticals: LocalizedPageDef[] = [
       },
       de: {
         slug: 'treueprogramm-bars',
-        metaTitle: 'Treueprogramm für Bars & Pubs | Scan Perks',
-        description: `Bar-Treueprogramm mit QR. Digitale Karte, Happy-Hour-Push — ab ${phrases.de.starterPerMonth}.`,
-        h1: 'Treueprogramm für Bars & Pubs',
-        heroLine: `QR-Belohnungen für unabhängige Bars — ab ${phrases.de.starterPerMonth}.`,
+        metaTitle: 'Bar-Treueprogramm und Pub-Treueprogramm | Scan Perks',
+        description: `Bar-Treueprogramm und Pub-Treueprogramm mit Theken-QR. Stempel nur in der Scan-Perks-App, ohne POS. ${phrases.de.trialDays} testen (${phrases.de.noCard}), ab ${phrases.de.starterPerMonth}.`,
+        h1: 'Bar-Treueprogramm und Pub-Treueprogramm',
+        heroLine: `QR-Stempelkarte für unabhängige Bars und Pubs — ab ${phrases.de.starterPerMonth}.`,
         directAnswer:
-          `Scan Perks digitalisiert Bar-Treueprogramme: Gäste scannen den QR, sammeln Freigetränke auf einer digitalen Karte und erhalten Happy-Hour-Push — ab ${phrases.de.starterPerMonth}.`,
+          `Ein Bar-Treueprogramm belohnt Stammgäste nach Besuchen. Scan Perks: ein QR an der Bar, Stempel nur in der installierten Scan-Perks-App, Happy-Hour-Doppelstempel. Ab ${phrases.de.starterPerMonth}, ohne POS. Die Handykamera allein gibt keinen Stempel.`,
         bullets: ['Digitale Karte', 'Happy-Hour-Push', 'Freigetränke', phrases.de.starterPerMonth],
         sections: [
           {
@@ -362,9 +362,9 @@ export const localizedVerticals: LocalizedPageDef[] = [
       },
       de: {
         slug: 'qr-treueprogramm',
-        metaTitle: 'QR-Treueprogramm für Cafés & Bars | Scan Perks',
-        description: `QR-Code Treueprogramm. Digitale Karte — in 5 Min. live, ab ${phrases.de.starterPerMonth}.`,
-        h1: 'QR-Treueprogramm',
+        metaTitle: 'QR-Treueprogramm: Stempel per QR-Code | Scan Perks',
+        description: `QR-Treueprogramm für Cafés und Bars: ein gedruckter Code, Stempel nur in der App, ohne POS. ${phrases.de.trialDays} testen (${phrases.de.noCard}), danach ab ${phrases.de.starterPerMonth}.`,
+        h1: 'QR-Treueprogramm für Cafés und Bars',
         heroLine: `Loyalty-QR für Cafés und Bars — ab ${phrases.de.starterPerMonth}.`,
         directAnswer:
           `Mit einem QR-Treueprogramm scannen Gäste den Venue-Code und sammeln Belohnungen. Scan Perks: einzigartiger QR, digitale Karte, Analytics — ${phrases.de.starterPerMonth}, ohne POS.`,

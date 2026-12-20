@@ -250,11 +250,12 @@ export const longtailArticles: BlogArticle[] = [
 
   {
     slug: 'pub-loyalty-scheme-ideas',
-    title: 'Pub Loyalty Ideas That Do Not Discount the Bar',
-    metaTitle: 'Pub Loyalty Scheme Ideas That Fill Quiet Nights',
-    description: `Six pub loyalty ideas for quiet midweek nights: food rewards, quiz stamps, soft-drink rewards. One stamp per visit, no POS. ${p.trial}, then ${p.starterPerMo}.`,
+    title: 'Pub Loyalty Scheme Ideas for Quiet Midweek Nights',
+    metaTitle: 'Pub Loyalty Scheme Ideas for Quiet Midweek Nights',
+    description: `UK pub loyalty ideas for quiet Tuesdays: pint stamp cards, quiz nights, food rewards. One stamp per visit, no POS. ${p.trial}, then ${p.starterPerMo}. Billed USD.`,
     keywords: ['pub loyalty scheme ideas', 'pub loyalty ideas', 'pub rewards ideas', 'loyalty scheme for pubs'],
     publishedAt: '2026-11-28',
+    updatedAt: '2026-12-20',
     answer: `The best pub loyalty ideas reward the trip to the pub, not the size of the round. Give food, a soft drink, or a quiz entry as the reward, set one stamp per visit, and aim it at quiet nights. A standing discount mostly pays your heaviest drinkers. Scan Perks runs it from one counter QR: ${p.starterPerMonth} after a ${p.trial}.`,
     sections: [
       {

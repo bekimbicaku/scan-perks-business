@@ -15,7 +15,7 @@ const t = ui[locale];
 const home = getPageDef('home')!;
 
 const moneyLinks = allLocalizedPageDefs
-  .filter((p) => ['cafe-loyalty', 'pub-loyalty', 'qr-loyalty', 'bakery', 'bubble-tea', 'ice-cream'].includes(p.id))
+  .filter((p) => ['cafe-loyalty', 'pub-loyalty', 'qr-loyalty', 'bakery', 'pizza', 'dessert', 'bubble-tea', 'ice-cream'].includes(p.id))
   .map((p) => ({
     href: pageHref(p, locale),
     label: p.content[locale].h1.length > 40 ? p.content[locale].h1.slice(0, 38) + '…' : p.content[locale].h1,

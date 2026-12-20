@@ -62,7 +62,7 @@ const directAnswer = page.quickAnswer ?? slugToAnswer[page.slug];
       <AppCta class="btn btn--glass btn--lg" position="hero-customer">Get the Rewards App</AppCta>
     </div>
     <p class="page-hero__note">
-      Customers: free · Owners: web dashboard at app.scan-perks.com · No POS
+      {phrases.en.trial}, {phrases.en.noCard}. Then {phrases.en.starterPerMo}. Owners: app.scan-perks.com · No POS
     </p>
   </Hero>
 
@@ -167,8 +167,8 @@ const directAnswer = page.quickAnswer ?? slugToAnswer[page.slug];
     </section>
   )}
 
-  {page.slug === 'cafe-loyalty-app' && (
-    <ClaimBlock keys={['pricing', 'trial', 'stamps', 'oneVenue', 'noPos']} title="Cafe loyalty app facts" />
+  {['cafe-loyalty-app', 'pub-loyalty-card', 'pub-loyalty-scheme', 'bar-loyalty-program', 'qr-code-loyalty-program', 'coffee-shop-loyalty-programs', 'restaurant-loyalty-program'].includes(page.slug) && (
+    <ClaimBlock keys={['pricing', 'trial', 'stamps', 'oneVenue', 'noPos']} title="Scan Perks key facts" />
   )}
 
   <InternalLinks />

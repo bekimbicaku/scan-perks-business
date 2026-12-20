@@ -44,7 +44,7 @@ export const localizedPages: LocalizedPageDef[] = [
       metaTitle: `QR Stamp Card for Cafes, Pubs & Bars — ${phrases.en.starterPerMo} | Scan Perks`,
       description:
         `Owner QR stamp card for cafes, pubs and bars. Starter ${phrases.en.starterPerMo} (${phrases.en.scans}), ${phrases.en.trial} with ${phrases.en.noCard}. ${phrases.en.oneVenuePerLoginCap}. ${phrases.en.stampsInInstalledAppCap}. No POS.`,
-      h1: 'Cafe Loyalty App & Pub Loyalty Scheme',
+      h1: 'QR stamp card for cafes, pubs and bars',
       heroLine: `QR stamp card for cafe & bar owners — Starter ${phrases.en.starterPerMo} (${phrases.en.scans}), ${phrases.en.trialShort}.`,
       directAnswer:
         `Scan Perks is a QR stamp card for independent cafe, pub, and bar owners — not a chain consumer rewards app. Starter is ${phrases.en.starterPerMonth} for ${phrases.en.scans} after a ${phrases.en.trial} with ${phrases.en.noCard}. ${phrases.en.oneVenuePerLoginCap}. ${phrases.en.stampsInInstalledAppCap}.`,
@@ -84,9 +84,9 @@ export const localizedPages: LocalizedPageDef[] = [
     },
     de: {
       slug: '',
-      metaTitle: `Scan Perks — Treueprogramm Cafés & QR-Stempelkarte`,
+      metaTitle: 'Scan Perks — QR-Stempelkarte für Cafés und Bars',
       description:
-        `Treueprogramm Cafés, Bars & Pubs: QR-Stempelkarte in der App. ${phrases.de.trialDays} testen (${phrases.de.noCard}), Starter ${phrases.de.starterPerMonth} (${phrases.de.scans}).`,
+        `Scan Perks ist die QR-Stempelkarte für unabhängige Cafés, Bars und Pubs. ${phrases.de.trialDays} testen (${phrases.de.noCard}), Starter ${phrases.de.starterPerMonth} (${phrases.de.scans}).`,
       h1: 'QR-Stempelkarte für Cafés, Pubs und Bars',
       heroLine: `Treueprogramm Cafés & Bars — Starter ${phrases.de.starterPerMonth} (${phrases.de.scans}), ${phrases.de.trialDays} testen (${phrases.de.noCard}).`,
       directAnswer:

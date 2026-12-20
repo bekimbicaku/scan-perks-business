@@ -12,13 +12,14 @@ import {
   scanPerksFeatureList,
 } from '../../data/geoContent';
 import { SITE } from '../../data/content';
+import { FOUNDER } from '../../data/founder';
 import { getHreflangLinks, getPageDef } from '../../i18n/pages';
 import { phrases } from '../../data/site-facts';
 ---
 
 <BaseLayout
-  title="About Scan Perks — QR Loyalty for Cafes & Bars"
-  description={`Scan Perks is a QR stamp card for independent cafes, pubs and bars. ${phrases.en.starterPerMo} after a ${phrases.en.trial}, no POS. Founded 2024 by Bekim Biçaku.`}
+  title="About Scan Perks — Founder Bekim Biçaku"
+  description={`Scan Perks is a QR stamp card for independent cafes, pubs and bars, founded by Bekim Biçaku in Dresden. ${phrases.en.starterPerMo} after a ${phrases.en.trial}, no POS.`}
   path="/about/"
   lang="en"
   hreflangLinks={getHreflangLinks(getPageDef('about')!)}
@@ -29,8 +30,8 @@ import { phrases } from '../../data/site-facts';
   <section class="page-hero">
     <div class="container reveal">
       <span class="section__label">About</span>
-      <h1 class="page-hero__title">QR Loyalty Platform for Independent Hospitality</h1>
-      <p class="page-hero__desc">Founded {platformStats.founded}. Built for cafes, bars, and restaurants that need affordable loyalty — not enterprise contracts.</p>
+      <h1 class="page-hero__title">About Scan Perks and founder Bekim Biçaku</h1>
+      <p class="page-hero__desc">Founded {platformStats.founded} by {FOUNDER.name}. A QR stamp card for independent cafes, pubs, bars and pizzerias — not a chain rewards app.</p>
     </div>
   </section>
 
@@ -51,7 +52,7 @@ import { phrases } from '../../data/site-facts';
     <div class="container">
       <h2 class="section__title" style="font-size:1.5rem; margin-bottom:1rem;">What We Build</h2>
       <p style="color:var(--text-secondary); line-height:1.8; margin-bottom:1.5rem;">
-        Scan Perks is a QR-based business loyalty program for single-location hospitality venues. Customers use iOS or Android apps to scan a venue QR and earn stamp-style rewards. Owners manage programs at {SITE.appWebUrl} — no POS integration, no dedicated hardware.
+        Scan Perks is a QR stamp card for single-location hospitality venues. Customers collect a stamp only in the installed Scan Perks app. A phone camera opens the venue page with an app link and does not add a stamp. Owners manage the venue at {SITE.appWebUrl} — no POS integration, no dedicated hardware. {phrases.en.oneVenuePerLoginCap}.
       </p>
       <FeatureBulletList items={scanPerksFeatureList} />
     </div>
@@ -85,8 +86,28 @@ import { phrases } from '../../data/site-facts';
   </section>
 
   <section class="section section--sm">
+    <div class="container">
+      <h2 class="section__title" style="font-size:1.5rem; margin-bottom:1rem;">Founder and contact</h2>
+      <p style="color:var(--text-secondary); line-height:1.8; margin-bottom:1rem;">
+        {FOUNDER.name} is the founder and developer of Scan Perks. Scan Perks is operated by {FOUNDER.name} (sole trader) at Ackermannstraße 1, 01217 Dresden, Germany. Email: <a href={`mailto:${SITE.email}`}>{SITE.email}</a>.
+      </p>
+      <p style="color:var(--text-secondary); line-height:1.8; margin-bottom:1.5rem;">
+        Product pages:
+        <a href="/cafe-loyalty-app/">Cafe loyalty app</a>,
+        <a href="/pub-loyalty-card/">Pub loyalty card</a>,
+        <a href="/pub-loyalty-scheme/">Pub loyalty scheme</a>,
+        <a href="/pricing/">Pricing</a>,
+        <a href="/faq/">FAQ</a>,
+        <a href="/impressum/">Impressum</a>,
+        <a href="/contact/">Contact</a>.
+      </p>
+    </div>
+  </section>
+
+  <section class="section section--sm">
     <div class="container reveal" style="text-align:center;">
       <AppCta class="btn btn--primary btn--lg">Start free trial</AppCta>
+      <p style="margin-top:0.75rem; color:var(--text-muted);">{phrases.en.trial}, {phrases.en.noCard}. Then {phrases.en.starterPerMo}.</p>
       <p style="margin-top:1rem; color:var(--text-muted);">Contact: {SITE.email}</p>
       <p style="margin-top:1.25rem;">
         <a href="/g2/" class="btn btn--glass">Scan Perks on G2 →</a>

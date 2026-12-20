@@ -8,6 +8,7 @@ import SectionList from '../../components/SectionList.astro';
 import NamedVendorTable from '../../components/NamedVendorTable.astro';
 import { blogArticles, getBlogArticle } from '../../data/blogArticles';
 import { SITE, appSignupUrl } from '../../data/content';
+import { FOUNDER } from '../../data/founder';
 import { buildBlogPostingSchema } from '../../seo/schema';
 import { phrases } from '../../data/site-facts';
 
@@ -189,7 +190,17 @@ if (article.namedVendors) {
             Ready to launch your <a href={article.clusterPage.href} style="color:var(--cyan-400);">{article.clusterPage.anchor}</a>?
           </p>
           <AppCta class="btn btn--primary" style="margin-top:1rem;" position="bottom">Start free trial</AppCta>
+          <p class="feature-card__desc" style="margin-top:0.75rem;">
+            {phrases.en.trial}, {phrases.en.noCard}. Then {phrases.en.starterPerMonth}. Create the counter QR at app.scan-perks.com.
+          </p>
         </div>
+
+        <aside class="glass-card reveal" style="margin-top:1.5rem;" aria-label="About the author">
+          <p class="feature-card__desc">
+            Written by <a href="/about/" style="color:var(--cyan-400); font-weight:600;">{FOUNDER.name}</a>, founder and developer of Scan Perks.
+            Scan Perks is a QR stamp card for independent cafes, pubs and bars.
+          </p>
+        </aside>
       </div>
     </section>
 
