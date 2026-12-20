@@ -179,7 +179,7 @@ export const keywordLandings: LoyaltyPage[] = [
     title: 'Pub Loyalty Scheme: How to Run a Stamp Scheme for Your Pub',
     metaTitle: `Pub Loyalty Scheme for UK Pubs — ${phrases.en.starterPerMo}`,
     description:
-      `UK pub loyalty scheme from one bar QR: free pint after 10 stamps, quiet Tuesday double stamps. ${phrases.en.trial}, ${phrases.en.noCard}, then ${phrases.en.starterPerMo}. Billed in USD.`,
+      `UK pub loyalty scheme from one bar QR: free pint after 10 stamps, one stamp per visit per day. ${phrases.en.trial}, ${phrases.en.noCard}, then ${phrases.en.starterPerMo}. Billed in USD.`,
     primaryKeyword: 'pub loyalty scheme',
     heroSeoLine:
       `One bar QR, one reward rule, double stamps on quiet nights. Set it up in a browser and print the poster.`,

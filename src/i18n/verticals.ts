@@ -256,7 +256,7 @@ export const localizedVerticals: LocalizedPageDef[] = [
         h1: 'Bar-Treueprogramm und Pub-Treueprogramm',
         heroLine: `QR-Stempelkarte für unabhängige Bars und Pubs — ab ${phrases.de.starterPerMonth}.`,
         directAnswer:
-          `Ein Bar-Treueprogramm belohnt Stammgäste nach Besuchen. Scan Perks: ein QR an der Bar, Stempel nur in der installierten Scan-Perks-App, Happy-Hour-Doppelstempel. Ab ${phrases.de.starterPerMonth}, ohne POS. Die Handykamera allein gibt keinen Stempel.`,
+          `Ein Bar-Treueprogramm belohnt Stammgäste nach Besuchen. Scan Perks: ein QR an der Bar, Stempel nur in der installierten Scan-Perks-App, ein Stempel pro Gast und Tag. Ab ${phrases.de.starterPerMonth}, ohne POS. Die Handykamera allein gibt keinen Stempel.`,
         bullets: ['Digitale Karte', 'Happy-Hour-Push', 'Freigetränke', phrases.de.starterPerMonth],
         sections: [
           {
