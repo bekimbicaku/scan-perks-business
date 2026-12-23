@@ -12,14 +12,13 @@ import {
   scanPerksFeatureList,
 } from '../../data/geoContent';
 import { SITE } from '../../data/content';
-import { FOUNDER } from '../../data/founder';
 import { getHreflangLinks, getPageDef } from '../../i18n/pages';
 import { phrases } from '../../data/site-facts';
 ---
 
 <BaseLayout
-  title="About Scan Perks — Founder Bekim Biçaku"
-  description={`Scan Perks is a QR stamp card for independent cafes, pubs and bars, founded by Bekim Biçaku in Dresden. ${phrases.en.starterPerMo} after a ${phrases.en.trial}, no POS.`}
+  title="About Scan Perks — QR Loyalty for Cafes & Bars"
+  description={`Scan Perks is a QR stamp card for independent cafes, pubs and bars. ${phrases.en.starterPerMo} after a ${phrases.en.trial}, no POS. Founded 2024.`}
   path="/about/"
   lang="en"
   hreflangLinks={getHreflangLinks(getPageDef('about')!)}
@@ -30,8 +29,8 @@ import { phrases } from '../../data/site-facts';
   <section class="page-hero">
     <div class="container reveal">
       <span class="section__label">About</span>
-      <h1 class="page-hero__title">About Scan Perks and founder Bekim Biçaku</h1>
-      <p class="page-hero__desc">Founded {platformStats.founded} by {FOUNDER.name}. A QR stamp card for independent cafes, pubs, bars and pizzerias — not a chain rewards app.</p>
+      <h1 class="page-hero__title">About Scan Perks</h1>
+      <p class="page-hero__desc">Founded {platformStats.founded}. A QR stamp card for independent cafes, pubs, bars and pizzerias — not a chain rewards app.</p>
     </div>
   </section>
 
@@ -87,9 +86,9 @@ import { phrases } from '../../data/site-facts';
 
   <section class="section section--sm">
     <div class="container">
-      <h2 class="section__title" style="font-size:1.5rem; margin-bottom:1rem;">Founder and contact</h2>
+      <h2 class="section__title" style="font-size:1.5rem; margin-bottom:1rem;">Contact</h2>
       <p style="color:var(--text-secondary); line-height:1.8; margin-bottom:1rem;">
-        {FOUNDER.name} is the founder and developer of Scan Perks. Scan Perks is operated by {FOUNDER.name} (sole trader) at Ackermannstraße 1, 01217 Dresden, Germany. Email: <a href={`mailto:${SITE.email}`}>{SITE.email}</a>.
+        Email: <a href={`mailto:${SITE.email}`}>{SITE.email}</a>.
       </p>
       <p style="color:var(--text-secondary); line-height:1.8; margin-bottom:1.5rem;">
         Product pages:

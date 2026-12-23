@@ -38,7 +38,7 @@ Scan Perks is owner software, not a chain consumer app like Starbucks Rewards. I
 - [How it works](https://scan-perks.com/how-it-works/): Print a QR, the customer scans it in the Scan Perks app, a stamp lands on their card.
 - [Pricing](https://scan-perks.com/pricing/): ${p.starterPerMonth} Starter (${p.scans}) or ${p.growthPerMonth} Growth (${p.unlimitedScans}). Square Loyalty is included in Square Plus at ${p.squarePerMonthLocation}. Loopy Loyalty Starter is $25/month (competitor prices checked ${p.checkedOn}).
 - [FAQ](https://scan-perks.com/faq/): Owner answers on price, whether customers need an app, and competitors.
-- [About](https://scan-perks.com/about/): Founder and developer Bekim Biçaku. Scan Perks, Ackermannstraße 1, 01217 Dresden.
+- [About](https://scan-perks.com/about/): QR stamp card for independent cafes, pubs, bars and pizzerias. Founded 2024.
 - [Start the free trial](https://app.scan-perks.com): Owner signup and dashboard. ${p.trial}, ${p.noCard}, cancel anytime.
 
 ## Pubs and bars
