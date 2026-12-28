@@ -115,7 +115,7 @@ export const loyaltyPages: LoyaltyPage[] = [
       },
       {
         heading: 'Should UK pubs use this bar loyalty program page?',
-        body: 'This page is for US bars, bar loyalty programs, and bar loyalty app searches. UK owners searching for pub loyalty cards or a pub loyalty scheme should use those UK pages. The product is the same QR stamp card.',
+        body: 'US bars run a bar loyalty program or a bar loyalty app for regulars. UK pubs use pub loyalty cards or a pub loyalty scheme. The product is the same QR stamp card. UK owners should use those UK pages.',
         links: [
           { href: '/pub-loyalty-card/', label: 'Pub loyalty cards for UK pubs' },
           { href: '/pub-loyalty-scheme/', label: 'Pub loyalty scheme for UK pubs' },
@@ -158,7 +158,7 @@ export const loyaltyPages: LoyaltyPage[] = [
       {
         question: 'Looking for a UK pub loyalty card or pub loyalty scheme instead?',
         answer:
-          'Use the UK pages: pub loyalty cards for card searches, pub loyalty scheme for scheme searches. This bar loyalty program page is written for US bars.',
+          'UK pubs should use the pub loyalty cards page for the card, or the pub loyalty scheme page to set up the offer. US bars can stay on this bar loyalty program page.',
       },
       {
         question: 'How do bar loyalty programs increase repeat visits?',

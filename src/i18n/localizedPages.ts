@@ -96,7 +96,7 @@ export const localizedPages: LocalizedPageDef[] = [
       sections: [
         {
           heading: 'Was ist Scan Perks?',
-          body: 'Diese Startseite ist die Markenübersicht. Café-Suchen gehören auf das Treueprogramm für Cafés. Pub- und Bar-Suchen gehören auf das Pub-Treueprogramm und Bar-Treueprogramm. Allgemeine QR- und Stempel-Suchen gehören auf das QR-Treueprogramm.',
+          body: 'Diese Startseite ist die Markenübersicht. Ein Café nutzt das Treueprogramm für Cafés. Ein Pub oder eine Bar nutzt das Pub-Treueprogramm und Bar-Treueprogramm. Für die allgemeine Stempelkarte gibt es das QR-Treueprogramm.',
         },
         {
           heading: 'Feste monatliche Preise ohne Enterprise-Vertrag',

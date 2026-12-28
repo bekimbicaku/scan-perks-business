@@ -433,7 +433,7 @@ export const blogArticles: BlogArticle[] = [
     publishedAt: '2026-07-01',
     updatedAt: '2026-12-28',
     answer:
-      `The best loyalty program software for a local coffee shop is the tool that matches your till. This page is for owners, not chain rewards. Frequent buyers should use the cafe’s own app. Owners can compare Scan Perks, Brewstamp, Loopy, Square, and paper. Scan Perks is ${phrases.en.starterPerMonth} after a ${phrases.en.trial} with ${phrases.en.noCard}.`,
+      `The best loyalty program software for a local coffee shop is the tool that matches your till. Owners compare Scan Perks, Brewstamp, Loopy, Square, and paper. Frequent buyers should use the cafe’s own app, not chain rewards. Scan Perks is ${phrases.en.starterPerMonth} after a ${phrases.en.trial} with ${phrases.en.noCard}.`,
     sections: [
       {
         heading: 'What is the best loyalty program software for a local coffee shop?',

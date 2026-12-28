@@ -20,7 +20,7 @@ export const localizedVerticals: LocalizedPageDef[] = [
         sections: [
           {
             heading: 'Built for cafe owners — not chain customers',
-            body: `US searches often mix Starbucks Rewards with tools for independents. Scan Perks is software you run at your coffee shop: QR stamps, push offers, and analytics from ${phrases.en.starterPerMonth}.`,
+            body: `Starbucks Rewards is a chain account. Scan Perks is software you run at your own coffee shop: QR stamps, push offers, and analytics from ${phrases.en.starterPerMonth}.`,
           },
         ],
         faqs: [
@@ -270,7 +270,7 @@ export const localizedVerticals: LocalizedPageDef[] = [
           },
           {
             heading: 'Was ist ein Bar-Treueprogramm?',
-            body: 'Bar-Treueprogramm und Bar Treue-App meinen hier dasselbe Produkt wie das Pub-Treueprogramm: QR an der Theke, Stempel in der Scan-Perks-App, Verwaltung im Browser. Diese Seite gilt für Pub- und Bar-Suchen. Café-Suchen gehören auf das Treueprogramm für Cafés.',
+            body: 'Bar-Treueprogramm und Bar Treue-App meinen hier dasselbe Produkt wie das Pub-Treueprogramm: QR an der Theke, Stempel in der Scan-Perks-App, Verwaltung im Browser. Für ein Café nutzen Sie das Treueprogramm für Cafés.',
           },
           {
             heading: 'Wie funktionieren Treuekarten für Pubs?',
@@ -402,7 +402,7 @@ export const localizedVerticals: LocalizedPageDef[] = [
         sections: [
           {
             heading: 'Was ist ein QR-Treueprogramm?',
-            body: 'Ein QR-Treueprogramm ersetzt die Papierstempelkarte durch einen gedruckten Code am Tresen oder an der Bar. Der Gast scannt den Code und erhält einen Stempel. Eine volle Karte bringt die Prämie, die der Betrieb festlegt. Diese Seite gilt für allgemeine QR- und Stempel-Suchen, nicht für Café- oder Pub-Suchen.',
+            body: 'Ein QR-Treueprogramm ersetzt die Papierstempelkarte durch einen gedruckten Code am Tresen oder an der Bar. Der Gast scannt den Code und erhält einen Stempel. Eine volle Karte bringt die Prämie, die der Betrieb festlegt. Für ein Café oder einen Pub gibt es eigene Seiten.',
           },
           {
             heading: 'Wie funktioniert eine digitale Stempelkarte per QR-Code?',
@@ -420,7 +420,7 @@ export const localizedVerticals: LocalizedPageDef[] = [
           },
           {
             question: 'Ist ein QR-Treueprogramm dasselbe wie ein Treueprogramm für Cafés?',
-            answer: 'Das Produkt ist dieselbe Stempelkarte. Diese Seite erklärt das allgemeine QR-Treueprogramm. Café-Suchen gehören auf das Treueprogramm für Cafés. Pub- und Bar-Suchen gehören auf das Pub-Treueprogramm.',
+            answer: 'Das Produkt ist dieselbe Stempelkarte. Ein QR-Treueprogramm ist die allgemeine Stempelkarte. Ein Café nutzt das Treueprogramm für Cafés. Ein Pub oder eine Bar nutzt das Pub-Treueprogramm.',
           },
         ],
         keywords: ['QR-Treueprogramm', 'QR Stempelkarte', 'digitale Stempelkarte'],

@@ -266,7 +266,7 @@ export const keywordLandings: LoyaltyPage[] = [
       },
       {
         heading: 'How is a pub loyalty scheme different from a pub loyalty card?',
-        body: 'The scheme is the whole UK offer: the rules, the reward, and how staff redeem it. The card is what the regular holds. This page owns scheme searches. Card searches belong on the pub loyalty cards page. US bars should use the bar loyalty program page.',
+        body: 'The scheme is the whole UK offer: the rules, the reward, and how staff redeem it. The card is what the regular holds. If you want the card itself, use the pub loyalty cards page. US bars should use the bar loyalty program page.',
         links: [
           { href: '/pub-loyalty-card/', label: 'Pub loyalty cards for UK pubs' },
           { href: '/bar-loyalty-program/', label: 'Bar loyalty program for US bars' },
@@ -311,7 +311,7 @@ export const keywordLandings: LoyaltyPage[] = [
       {
         question: 'Is a pub loyalty scheme the same as a bar loyalty program?',
         answer:
-          'The product is the same QR stamp card. This page is for UK scheme searches. US bar searches belong on the bar loyalty program page. Card searches belong on the pub loyalty cards page.',
+          'The product is the same QR stamp card. A UK pub scheme is the reward, the visit count, and how staff redeem it. US bars should use the bar loyalty program page. If you want the card the regular holds, use the pub loyalty cards page.',
       },
     ],
     supportingPosts: ['bar-customer-retention-tips', 'pub-loyalty-scheme-ideas'],
@@ -327,7 +327,7 @@ export const keywordLandings: LoyaltyPage[] = [
     heroSeoLine:
       `Replace paper punch cards with one QR on the bar. Regulars stamp in the Scan Perks app; you pick the free drink.`,
     quickAnswer:
-      `Pub loyalty cards are stamp cards that reward UK pub regulars after repeat visits. Scan Perks makes loyalty cards for pubs digital: print one bar QR, regulars scan it in the free Scan Perks app, and one stamp lands per visit. No POS. Starter is ${phrases.en.starterPerMonth} after a ${phrases.en.trial} with ${phrases.en.noCard}.`,
+      `Pub loyalty cards are stamp cards that reward UK pub regulars after repeat visits. Scan Perks makes loyalty cards for pubs digital: print one bar QR, regulars scan it in the free Scan Perks app, and each customer gets at most one stamp per day. No POS. Starter is ${phrases.en.starterPerMonth} after a ${phrases.en.trial} with ${phrases.en.noCard}.`,
     keywordCluster: [
       'pub loyalty card',
       'pub loyalty cards',
@@ -405,7 +405,7 @@ export const keywordLandings: LoyaltyPage[] = [
       },
       {
         heading: 'Are bar loyalty cards the same as pub loyalty cards?',
-        body: 'This page is for UK pub loyalty cards and loyalty cards for pubs. US owners searching for a bar loyalty card or a bar loyalty app should use the US bar page. The product is the same QR stamp card.',
+        body: 'UK pubs use loyalty cards for regulars. US bars use a bar loyalty card or a bar loyalty app. The product is the same QR stamp card. US owners should use the US bar page.',
         links: [
           { href: '/bar-loyalty-program/', label: 'Bar loyalty app for US bars' },
           { href: '/pub-loyalty-scheme/', label: 'Pub loyalty scheme for UK pubs' },
@@ -445,12 +445,12 @@ export const keywordLandings: LoyaltyPage[] = [
       {
         question: 'Where should US bars look for bar loyalty cards?',
         answer:
-          'Use the bar loyalty program page. This page is written for UK pub loyalty cards and loyalty cards for pubs. The Scan Perks product is the same QR stamp card.',
+          'US bars should use the bar loyalty program page. UK pubs use loyalty cards for regulars. The Scan Perks product is the same QR stamp card.',
       },
       {
         question: 'Pub loyalty card vs pub loyalty scheme: what is the difference?',
         answer:
-          'The card is what the regular holds. The scheme is the whole offer: the rules, the reward, and how staff redeem it. Card searches stay on this page. Scheme searches belong on the pub loyalty scheme page.',
+          'The card is what the regular holds. The scheme is the whole offer: the rules, the reward, and how staff redeem it. To set up the scheme, use the pub loyalty scheme page.',
       },
     ],
     supportingPosts: ['bar-customer-retention-tips', 'pub-loyalty-scheme-ideas'],
@@ -516,7 +516,7 @@ export const keywordLandings: LoyaltyPage[] = [
       },
       {
         heading: 'Coffee shop loyalty programs for owners, not chain apps',
-        body: `This page is for owners choosing software. It does not rank chain rewards such as Starbucks Rewards. Independent coffee shop loyalty programs work best as a stamp card that is quick at the counter: one QR, stamps only in the installed Scan Perks app, ${phrases.en.oneVenuePerLogin}, dashboard at app.scan-perks.com.`,
+        body: `Independent coffee shops need owner software, not chain rewards such as Starbucks Rewards. A coffee shop loyalty program works best as a stamp card that is quick at the counter: one QR, stamps only in the installed Scan Perks app, ${phrases.en.oneVenuePerLogin}, dashboard at app.scan-perks.com.`,
         links: [
           { href: '/brewstamp-alternative/', label: 'Brewstamp alternative' },
         ],

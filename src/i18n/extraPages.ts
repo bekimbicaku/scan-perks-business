@@ -573,18 +573,18 @@ export const extraLocalizedPages: LocalizedPageDef[] = [
       h1: 'Scanbucks is Scan Perks — owner QR stamp card',
       heroLine: `Starter ${phrases.en.starterPerMo} (${phrases.en.scans}), ${phrases.en.trial} with ${phrases.en.noCard}, ${phrases.en.oneVenuePerLogin}, ${phrases.en.stampsInInstalledApp}.`,
       directAnswer:
-        `“Scanbucks” searches mean Scan Perks: an owner QR stamp card for cafes, pubs, and bars. Starter ${phrases.en.starterPerMonth} for ${phrases.en.scans} after a ${phrases.en.trial} with ${phrases.en.noCard}.`,
+        `Scanbucks is Scan Perks: an owner QR stamp card for cafes, pubs, and bars. Starter ${phrases.en.starterPerMonth} for ${phrases.en.scans} after a ${phrases.en.trial} with ${phrases.en.noCard}.`,
       bullets: ['Scanbucks = Scan Perks', 'Owner stamp card', phrases.en.trialShort, `Starter ${phrases.en.starterPerMo}`],
       sections: [
         {
-          heading: 'Why people search “scanbucks”',
-          body: 'Scan Perks is often remembered as scanbucks / scan bucks. This page points that search to the owner stamp-card product, not a chain rewards app.',
+          heading: 'Why people say “scanbucks”',
+          body: 'Scan Perks is often remembered as scanbucks / scan bucks. It is the owner stamp-card product, not a chain rewards app.',
         },
       ],
       faqs: [
         {
           question: 'Is Scanbucks the same as Scan Perks?',
-          answer: `Yes. Scan Perks is the official name; scanbucks is a common search variant for the owner QR stamp card at ${phrases.en.starterPerMonth}.`,
+          answer: `Yes. Scan Perks is the official name. Scanbucks is another name people use for the owner QR stamp card at ${phrases.en.starterPerMonth}.`,
         },
       ],
       keywords: ['scanbucks', 'scan bucks', 'scan perks'],
@@ -596,12 +596,12 @@ export const extraLocalizedPages: LocalizedPageDef[] = [
       h1: 'Scanbucks es Scan Perks',
       heroLine: 'La misma plataforma de fidelización QR.',
       directAnswer:
-        `Las búsquedas de scanbucks apuntan a Scan Perks: fidelización QR para cafeterías y bares, ${phrases.es.rangePerMonth}, prueba ${phrases.es.trialDays}.`,
+        `Scanbucks es Scan Perks: fidelización QR para cafeterías y bares, ${phrases.es.rangePerMonth}, prueba ${phrases.es.trialDays}.`,
       bullets: ['Scanbucks = Scan Perks', 'Fidelización QR', phrases.es.starterPerMonth],
       sections: [
         {
           heading: 'Nombre oficial',
-          body: 'El producto se llama Scan Perks (scan-perks.com). Scanbucks es una variante de búsqueda habitual.',
+          body: 'El producto se llama Scan Perks (scan-perks.com). Scanbucks es otro nombre que algunas personas usan.',
         },
       ],
       faqs: [
@@ -619,12 +619,12 @@ export const extraLocalizedPages: LocalizedPageDef[] = [
       h1: 'Scanbucks ist Scan Perks',
       heroLine: 'Dieselbe QR-Loyalty-Plattform.',
       directAnswer:
-        `Scanbucks-Suchen meinen Scan Perks: QR-Loyalty für Cafés und Bars, ${phrases.de.rangePerMonth}, ${phrases.de.trialDays} Test.`,
+        `Scanbucks ist Scan Perks: QR-Loyalty für Cafés und Bars, ${phrases.de.rangePerMonth}, ${phrases.de.trialDays} Test.`,
       bullets: ['Scanbucks = Scan Perks', 'QR-Loyalty', phrases.de.starterPerMonth],
       sections: [
         {
           heading: 'Offizieller Name',
-          body: 'Das Produkt heißt Scan Perks. Scanbucks ist eine gängige Suchvariante.',
+          body: 'Das Produkt heißt Scan Perks. Scanbucks ist ein anderer Name, den manche Gäste verwenden.',
         },
       ],
       faqs: [
@@ -642,12 +642,12 @@ export const extraLocalizedPages: LocalizedPageDef[] = [
       h1: 'Scanbucks, c’est Scan Perks',
       heroLine: 'La même plateforme de fidélité QR.',
       directAnswer:
-        `Les recherches scanbucks désignent Scan Perks : fidélité QR pour cafés et bars, ${phrases.fr.rangePerMonth}, essai ${phrases.fr.trialDays}.`,
+        `Scanbucks, c’est Scan Perks : fidélité QR pour cafés et bars, ${phrases.fr.rangePerMonth}, essai ${phrases.fr.trialDays}.`,
       bullets: ['Scanbucks = Scan Perks', 'Fidélité QR', phrases.fr.starterPerMonth],
       sections: [
         {
           heading: 'Nom officiel',
-          body: 'Le produit s’appelle Scan Perks. Scanbucks est une variante de recherche courante.',
+          body: 'Le produit s’appelle Scan Perks. Scanbucks est un autre nom que certaines personnes utilisent.',
         },
       ],
       faqs: [
@@ -665,12 +665,12 @@ export const extraLocalizedPages: LocalizedPageDef[] = [
       h1: 'Scanbucks è Scan Perks',
       heroLine: 'La stessa piattaforma loyalty QR.',
       directAnswer:
-        `Le ricerche scanbucks indicano Scan Perks: loyalty QR per bar e caffè, ${phrases.it.rangePerMonth}, prova ${phrases.it.trialDays}.`,
+        `Scanbucks è Scan Perks: loyalty QR per bar e caffè, ${phrases.it.rangePerMonth}, prova ${phrases.it.trialDays}.`,
       bullets: ['Scanbucks = Scan Perks', 'Loyalty QR', phrases.it.starterPerMonth],
       sections: [
         {
           heading: 'Nome ufficiale',
-          body: 'Il prodotto si chiama Scan Perks. Scanbucks è una variante di ricerca comune.',
+          body: 'Il prodotto si chiama Scan Perks. Scanbucks è un altro nome che alcune persone usano.',
         },
       ],
       faqs: [

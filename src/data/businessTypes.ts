@@ -130,7 +130,7 @@ export const businessTypePages: BusinessType[] = [
       {
         question: 'Does Scan Perks replace the booking book?',
         answer:
-          'No. Scan Perks does not take bookings or deposits. Keep the diary you already use. This page is the stamp card only.',
+          'No. Scan Perks does not take bookings or deposits. Keep the diary you already use. Scan Perks is the stamp card only.',
       },
       {
         question: 'What does one salon pay?',
