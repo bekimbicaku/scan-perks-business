@@ -101,8 +101,8 @@ export const businessTypePages: BusinessType[] = [
     slug: 'loyalty-program-for-salons',
     name: 'Hair and nail salons',
     heading: 'Loyalty Program for Hair and Nail Salons',
-    metaTitle: 'Best Loyalty Program App for a Nail Salon | Scan Perks',
-    metaDescription: `Nail salon loyalty app: QR at reception, one stamp a visit, scanned in the free Scan Perks app. ${phrases.en.trial}, ${phrases.en.noCard}, then ${phrases.en.starterPerMo}. No POS.`,
+    metaTitle: 'Best Loyalty App for Hair and Nail Salons | Scan Perks',
+    metaDescription: `Hair and nail salon loyalty app, including nail salons: QR at reception, one stamp a visit, in the Scan Perks app. ${phrases.en.trial}, ${phrases.en.noCard}, then ${phrases.en.starterPerMo}.`,
     relatedLinks: [
       { href: '/loyalty-program-for-barbers/', label: 'Loyalty program for barbershops' },
     ],

@@ -47,37 +47,50 @@ const LOCALIZED_LASTMOD: Record<string, readonly string[]> = {
   'pub-loyalty': ['de'],
   'qr-loyalty': ['de'],
 };
+const PHASE2_LASTMOD = '2026-12-28';
 const LOCALIZED_LASTMOD_DATE: Record<string, string> = {
-  home: '2026-12-20',
-  'pub-loyalty': '2026-12-20',
-  'qr-loyalty': '2026-12-20',
+  home: PHASE2_LASTMOD,
+  'pub-loyalty': PHASE2_LASTMOD,
+  'qr-loyalty': PHASE2_LASTMOD,
 };
-
+const PHASE2_LOCALIZED = new Set([
+  '/es/',
+  '/de/',
+  '/fr/',
+  '/it/',
+  '/de/treueprogramm-cafes/',
+  '/de/treueprogramm-bars/',
+  '/de/qr-treueprogramm/',
+  '/es/como-funciona/',
+  '/de/so-funktionierts/',
+  '/fr/comment-ca-marche/',
+  '/it/come-funziona/',
+]);
 const staticPages = [
-  { path: '/', priority: '1.0', changefreq: 'weekly', lastmod: '2026-12-04' },
-  { path: '/pub-loyalty-card/', priority: '1.0', changefreq: 'weekly', lastmod: '2026-12-20' },
-  { path: '/pub-loyalty-scheme/', priority: '1.0', changefreq: 'weekly', lastmod: '2026-12-20' },
-  { path: '/cafe-loyalty-app/', priority: '1.0', changefreq: 'weekly', lastmod: '2026-12-20' },
-  { path: '/coffee-loyalty-app/', priority: '0.5', changefreq: 'monthly', lastmod: '2026-11-06' },
-  { path: '/coffee-shop-loyalty-app/', priority: '0.5', changefreq: 'monthly', lastmod: '2026-11-06' },
-  { path: '/coffee-shop-loyalty-programs/', priority: '0.99', changefreq: 'weekly', lastmod: '2026-12-20' },
-  { path: '/qr-code-loyalty-program/', priority: '1.0', changefreq: 'weekly', lastmod: '2026-12-20' },
-  { path: '/bar-loyalty-program/', priority: '0.95', changefreq: 'weekly', lastmod: '2026-12-20' },
+  { path: '/', priority: '1.0', changefreq: 'weekly', lastmod: PHASE2_LASTMOD },
+  { path: '/pub-loyalty-card/', priority: '1.0', changefreq: 'weekly', lastmod: PHASE2_LASTMOD },
+  { path: '/pub-loyalty-scheme/', priority: '1.0', changefreq: 'weekly', lastmod: PHASE2_LASTMOD },
+  { path: '/cafe-loyalty-app/', priority: '1.0', changefreq: 'weekly', lastmod: PHASE2_LASTMOD },
+  { path: '/coffee-loyalty-app/', priority: '0.5', changefreq: 'monthly', lastmod: PHASE2_LASTMOD },
+  { path: '/coffee-shop-loyalty-app/', priority: '0.5', changefreq: 'monthly', lastmod: PHASE2_LASTMOD },
+  { path: '/coffee-shop-loyalty-programs/', priority: '0.99', changefreq: 'weekly', lastmod: PHASE2_LASTMOD },
+  { path: '/qr-code-loyalty-program/', priority: '1.0', changefreq: 'weekly', lastmod: PHASE2_LASTMOD },
+  { path: '/bar-loyalty-program/', priority: '0.95', changefreq: 'weekly', lastmod: PHASE2_LASTMOD },
   { path: '/g2/', priority: '0.9', changefreq: 'monthly', lastmod: '2026-12-04' },
-  { path: '/faq/', priority: '0.98', changefreq: 'weekly', lastmod: '2026-11-28' },
+  { path: '/faq/', priority: '0.98', changefreq: 'weekly', lastmod: PHASE2_LASTMOD },
   { path: '/scanbucks/', priority: '0.95', changefreq: 'monthly', lastmod: '2026-12-04' },
-  { path: '/how-it-works/', priority: '0.98', changefreq: 'weekly', lastmod: '2026-11-28' },
+  { path: '/how-it-works/', priority: '0.98', changefreq: 'weekly', lastmod: PHASE2_LASTMOD },
   { path: '/business-loyalty-program/', priority: '0.97', changefreq: 'weekly' },
-  { path: '/features/', priority: '0.95', changefreq: 'weekly', lastmod: '2026-11-28' },
-  { path: '/pricing/', priority: '0.98', changefreq: 'weekly', lastmod: '2026-12-20' },
+  { path: '/features/', priority: '0.95', changefreq: 'weekly', lastmod: PHASE2_LASTMOD },
+  { path: '/pricing/', priority: '0.98', changefreq: 'weekly', lastmod: PHASE2_LASTMOD },
   { path: '/about/', priority: '0.85', changefreq: 'monthly', lastmod: '2026-12-20' },
   { path: '/contact/', priority: '0.7', changefreq: 'monthly' },
   { path: '/privacy/', priority: '0.3', changefreq: 'yearly', lastmod: '2026-12-02' },
   { path: '/terms/', priority: '0.3', changefreq: 'yearly', lastmod: '2026-11-10' },
   { path: '/impressum/', priority: '0.3', changefreq: 'yearly', lastmod: '2026-12-02' },
-  { path: '/blog/', priority: '0.85', changefreq: 'weekly', lastmod: '2026-11-28' },
+  { path: '/blog/', priority: '0.85', changefreq: 'weekly', lastmod: PHASE2_LASTMOD },
   { path: '/tools/scan-for-stamps/', priority: '0.6', changefreq: 'monthly', lastmod: '2026-11-10' },
-  { path: '/tools/stamp-card-cost/', priority: '0.6', changefreq: 'monthly', lastmod: '2026-11-10' },
+  { path: '/tools/stamp-card-cost/', priority: '0.6', changefreq: 'monthly', lastmod: PHASE2_LASTMOD },
   { path: '/tools/printable-stamp-card/', priority: '0.6', changefreq: 'monthly', lastmod: '2026-11-28' },
 ];
 
@@ -127,10 +140,8 @@ export const GET: APIRoute = () => {
         p.slug.includes('cafe-loyalty-program') || p.slug.includes('qr-loyalty-program')
           ? 'monthly'
           : 'weekly',
-      ...(p.slug === 'bar-loyalty-program' ||
-      p.slug === 'restaurant-loyalty-program' ||
-      p.slug === 'grow-restaurant-business'
-        ? { lastmod: '2026-12-20' }
+      ...(p.slug === 'restaurant-loyalty-program' || p.slug === 'grow-restaurant-business'
+        ? { lastmod: PHASE2_LASTMOD }
         : {}),
     });
   }
@@ -142,6 +153,7 @@ export const GET: APIRoute = () => {
       path,
       priority: KEYWORD_LANDING_PRIORITY[p.slug] ?? '0.98',
       changefreq: 'weekly',
+      lastmod: PHASE2_LASTMOD,
     });
   }
 
@@ -150,7 +162,7 @@ export const GET: APIRoute = () => {
       path: `/${p.slug}/`,
       priority: '0.8',
       changefreq: 'monthly',
-      lastmod: p.slug === 'brewstamp-alternative' ? '2026-12-20' : '2026-11-28',
+      lastmod: PHASE2_LASTMOD,
     });
   }
 
@@ -192,10 +204,10 @@ export const GET: APIRoute = () => {
         priority,
         changefreq: 'weekly',
         alternates,
-        ...(def.id === 'pricing' && locale === 'fr'
-          ? { lastmod: '2026-12-04' }
-          : def.id === 'home' && locale === 'de'
-            ? { lastmod: '2026-12-20' }
+        ...(PHASE2_LOCALIZED.has(path) || businessTypePages.some((page) => `/${page.slug}/` === path)
+          ? { lastmod: PHASE2_LASTMOD }
+          : def.id === 'pricing' && locale === 'fr'
+            ? { lastmod: '2026-12-04' }
             : LOCALIZED_LASTMOD[def.id]?.includes(locale)
               ? { lastmod: LOCALIZED_LASTMOD_DATE[def.id] ?? '2026-11-28' }
               : {}),
@@ -208,7 +220,7 @@ export const GET: APIRoute = () => {
       path: `/${p.slug}/`,
       priority: '0.8',
       changefreq: 'monthly',
-      lastmod: '2026-11-10',
+      lastmod: PHASE2_LASTMOD,
     });
   }
 

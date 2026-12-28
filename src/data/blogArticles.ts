@@ -103,7 +103,7 @@ export const blogArticles: BlogArticle[] = [
       'loyalty app for restaurants',
     ],
     publishedAt: '2025-04-02',
-    updatedAt: '2026-11-23',
+    updatedAt: '2026-12-28',
     answer:
       `A loyalty app for restaurants and small bars should work at one location, skip a POS install, and cost less than enterprise software. Scan Perks is a counter QR stamp card: customers scan in the free app, you set the reward, and you manage it at app.scan-perks.com. ${phrases.en.starterPerMonth} for ${phrases.en.scans} after a ${phrases.en.trial} with ${phrases.en.noCard}.`,
     sections: [
@@ -161,7 +161,7 @@ export const blogArticles: BlogArticle[] = [
       'QR loyalty program',
     ],
     publishedAt: '2025-05-10',
-    updatedAt: '2026-11-06',
+    updatedAt: '2026-12-28',
     answer:
       `A punch card counts visits toward one free item. A points program adds a balance, usually per dollar spent, that can be redeemed for several rewards. Scan Perks is a stamp card — one stamp per venue per day — not a points balance. It replaces the paper card for ${phrases.en.starterPerMonth}, and each visit is logged.`,
     sections: [
@@ -265,6 +265,7 @@ export const blogArticles: BlogArticle[] = [
       'increase restaurant customers',
     ],
     publishedAt: '2025-07-01',
+    updatedAt: '2026-12-28',
     answer:
       `Increase customers by combining loyalty rewards (repeat visits), local app discovery (new guests), and push offers (re-engagement). Scan Perks delivers all three for bars and restaurants from ${phrases.en.starterPerMonth} — without expensive ad campaigns.`,
     sections: [
@@ -316,6 +317,7 @@ export const blogArticles: BlogArticle[] = [
       'customer loyalty trust',
     ],
     publishedAt: '2025-07-15',
+    updatedAt: '2026-12-28',
     answer:
       'Build customer trust with consistent, transparent rewards guests can track on their phone. Scan Perks digital loyalty replaces informal punch cards with a professional system that signals reliability and fairness — key to credibility for independent venues.',
     sections: [
@@ -367,6 +369,7 @@ export const blogArticles: BlogArticle[] = [
       'restaurant profit growth',
     ],
     publishedAt: '2025-08-01',
+    updatedAt: '2026-12-28',
     answer:
       `Increase restaurant revenue by growing repeat visits and customer lifetime value — not just one-time covers. Scan Perks gives regulars a stamp card and pushed offers for ${phrases.en.rangeBareMonth} vs hundreds on enterprise tools.`,
     sections: [
@@ -427,7 +430,7 @@ export const blogArticles: BlogArticle[] = [
       'brewstamp alternative',
     ],
     publishedAt: '2026-07-01',
-    updatedAt: '2026-12-20',
+    updatedAt: '2026-12-28',
     answer:
       `The best loyalty program software for a local coffee shop is the tool that matches your till. This guide is for independent cafe owners, not for customers collecting Starbucks points. Frequent buyers should use the app their cafe already runs. Owners match the tool to the till: Square Loyalty for Square shops, Brewstamp for coffee-only with no customer app, Loopy for a Wallet card, Scan Perks for a counter QR stamp card at cafes, pubs and bars. Scan Perks Starter is ${phrases.en.starterPerMonth} after a ${phrases.en.trial} with ${phrases.en.noCard}. Customers collect stamps in the installed Scan Perks app. Other prices checked ${phrases.en.checkedOn}.`,
     sections: [
@@ -570,7 +573,7 @@ export const blogArticles: BlogArticle[] = [
       'wallet pass vs loyalty app',
     ],
     publishedAt: '2026-01-10',
-    updatedAt: '2026-11-28',
+    updatedAt: '2026-12-28',
     answer:
       `A mobile rewards program for coffee shops lets a regular join one of three ways: a Wallet pass (Loopy, LoyaltyPass) with no extra app, Square checkout by phone number, or an installed app (Scan Perks, ${phrases.en.starterPerMonth} after a ${phrases.en.trial}) that needs one install per customer. The five-tool price comparison is in the main guide. Owners who want the commercial cafe loyalty app should use /cafe-loyalty-app/.`,
     sections: [

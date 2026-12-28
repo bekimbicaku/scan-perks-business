@@ -177,6 +177,7 @@ export const longtailArticles: BlogArticle[] = [
     description: `How many stamps for a free coffee: 6, 8 or 10 from how often regulars visit. Weeks-to-reward table and cost. Scan Perks: one stamp a day, ${p.trial}.`,
     keywords: ['how many stamps for a free coffee', 'coffee loyalty card how many stamps', 'stamp card reward math'],
     publishedAt: '2026-11-28',
+    updatedAt: '2026-12-28',
     answer: `Use 6 stamps for weekly regulars, 8 for two or three visits a week, and 10 only for near-daily visitors. Divide stamps by visits per week to get the wait: 8 stamps at 2 visits a week is 4 weeks. Past about 8 weeks, many customers forget the card. Scan Perks gives at most one stamp per venue per day.`,
     sections: [
       {
@@ -255,7 +256,7 @@ export const longtailArticles: BlogArticle[] = [
     description: `Pub loyalty scheme ideas for UK pubs: stamp the visit, not the round. Quiz nights, food rewards, one stamp a day. ${p.trial}, then ${p.starterPerMo}.`,
     keywords: ['pub loyalty scheme ideas', 'pub loyalty ideas', 'pub rewards ideas', 'loyalty scheme for pubs'],
     publishedAt: '2026-11-28',
-    updatedAt: '2026-12-20',
+    updatedAt: '2026-12-28',
     answer: `The best pub loyalty ideas reward the trip to the pub, not the size of the round. Give food, a soft drink, or a quiz entry as the reward, set one stamp per visit, and aim it at quiet nights. A standing discount mostly pays your heaviest drinkers. Scan Perks runs it from one counter QR: ${p.starterPerMonth} after a ${p.trial}.`,
     sections: [
       {
