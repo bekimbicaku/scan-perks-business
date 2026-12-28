@@ -19,7 +19,7 @@ interface Props {
 const { page } = Astro.props;
 const meta = businessTypeMeta(page);
 const sections = [
-  { heading: 'How the stamp card works', body: businessTypeHow(page) },
+  { heading: page.questionHeading ?? 'How the stamp card works', body: businessTypeHow(page) },
   { heading: page.limitHeading, body: page.limitBody },
   { heading: 'Price', body: businessTypePrice() },
 ];

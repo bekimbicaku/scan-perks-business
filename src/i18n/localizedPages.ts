@@ -91,12 +91,12 @@ export const localizedPages: LocalizedPageDef[] = [
       h1: 'Scan Perks: QR-Stempelkarte für unabhängige Betriebe',
       heroLine: `Markenübersicht für Inhaber — Starter ${phrases.de.starterPerMonth} (${phrases.de.scans}), ${phrases.de.trialDays} testen (${phrases.de.noCard}). Café-, Bar- und QR-Seiten stehen darunter.`,
       directAnswer:
-        `Scan Perks ist eine QR-Stempelkarte für unabhängige Betriebe. Gäste sammeln Stempel in der kostenlosen Scan-Perks-App (iOS/Android); Betreiber verwalten alles unter app.scan-perks.com ab ${phrases.de.starterPerMonth} — ohne Kassensystem und 1 Standort pro Login. Café-Suchen gehören auf /de/treueprogramm-cafes/, Pub- und Bar-Suchen auf /de/treueprogramm-bars/, allgemeine QR- und Stempel-Suchen auf /de/qr-treueprogramm/.`,
+        `Scan Perks ist eine QR-Stempelkarte für unabhängige Betriebe. Gäste sammeln Stempel in der kostenlosen Scan-Perks-App. Betreiber verwalten den Standort unter app.scan-perks.com ab ${phrases.de.starterPerMonth}, ohne Kassensystem und mit einem Standort pro Login. ${phrases.de.trialDays} testen, ${phrases.de.noCard}. Café-, Pub- und QR-Seiten sind getrennt verlinkt.`,
       bullets: ['Markenübersicht', 'Stempel in der App', '1 Standort pro Login', `Ab ${phrases.de.starterPerMonth}`],
       sections: [
         {
-          heading: 'Welche Seite welche Suche bedient',
-          body: 'Diese Startseite ist die Übersicht zu Scan Perks. Treueprogramm für Cafés: /de/treueprogramm-cafes/. Pub-Treueprogramm und Bar-Treueprogramm: /de/treueprogramm-bars/. QR-Treueprogramm und Stempelkarte: /de/qr-treueprogramm/.',
+          heading: 'Was ist Scan Perks?',
+          body: 'Diese Startseite ist die Markenübersicht. Café-Suchen gehören auf das Treueprogramm für Cafés. Pub- und Bar-Suchen gehören auf das Pub-Treueprogramm und Bar-Treueprogramm. Allgemeine QR- und Stempel-Suchen gehören auf das QR-Treueprogramm.',
         },
         {
           heading: 'Feste monatliche Preise ohne Enterprise-Vertrag',

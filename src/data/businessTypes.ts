@@ -29,6 +29,7 @@ export interface BusinessType {
   metaTitle?: string;
   metaDescription?: string;
   relatedLinks?: { href: string; label: string }[];
+  questionHeading?: string;
 }
 
 const perDay =
@@ -58,6 +59,7 @@ export const businessTypePages: BusinessType[] = [
     slug: 'loyalty-program-for-barbers',
     name: 'Barbers',
     heading: 'Loyalty Program for Barbershops',
+    questionHeading: 'What is the best loyalty program app for a barbershop?',
     metaTitle: 'Best Loyalty Program App for a Barbershop | Scan Perks',
     metaDescription: `Barbershop loyalty program app: QR by the chair, stamps in the installed Scan Perks app. ${phrases.en.trial}, ${phrases.en.noCard}, then ${phrases.en.starterPerMo}. No POS. USD.`,
     relatedLinks: [
@@ -184,6 +186,7 @@ export const businessTypePages: BusinessType[] = [
     slug: 'loyalty-program-for-ice-cream-shops',
     name: 'Ice cream shops',
     heading: 'Loyalty Program for Ice Cream Shops',
+    questionHeading: 'What are examples for setting up a loyalty program at an ice cream shop?',
     metaTitle: 'Ice Cream Shop Loyalty Program Setup Guide | Scan Perks',
     metaDescription: `Ice cream shop loyalty setup: counter QR, one stamp a visit, reward you set. Customers use the installed Scan Perks app. ${phrases.en.trial}, then ${phrases.en.starterPerMo}.`,
     relatedLinks: [
@@ -291,7 +294,7 @@ export function businessTypeMeta(page: BusinessType): { title: string; descripti
 }
 
 export function businessTypeAnswer(page: BusinessType): string {
-  return `${page.heading}: print one QR and put it ${page.qrPlace}. Customers scan it in the free Scan Perks app and collect stamps toward a reward you set, for example ${page.rewardExample}. ${perDay} ${phrases.en.stampLine} ${phrases.en.starterPerMonth} for ${phrases.en.scans}, or ${phrases.en.growthPerMonth} for ${phrases.en.unlimitedScans}, after a ${phrases.en.trial} with ${phrases.en.noCard}. No POS. ${oneVenue}`;
+  return `${page.heading}: print one QR and put it ${page.qrPlace}. Customers scan it in the installed Scan Perks app toward a reward you set, for example ${page.rewardExample}. One stamp per customer per day. ${phrases.en.starterPerMonth} after a ${phrases.en.trial} with ${phrases.en.noCard}. No POS.`;
 }
 
 export function businessTypeHow(page: BusinessType): string {

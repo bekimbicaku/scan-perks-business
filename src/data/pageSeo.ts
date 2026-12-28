@@ -11,7 +11,7 @@ export const featuresSeo = {
   heroDesc:
     'QR stamps, push offers, visit analytics, and print-ready posters. No POS. Setup in about 5 minutes — then open the app and go live.',
   directAnswer:
-    'Scan Perks includes a counter QR, digital stamp cards, push offers, happy-hour offers, birthday treats, and visit analytics. It needs no POS or extra hardware, and setup takes about 5 minutes. Customers collect stamps in the installed Scan Perks app, at most one stamp per customer per venue per day. Owners use the web dashboard.',
+    'A loyalty rewards scanner app for a cafe or pub is the customer scan plus the owner dashboard. Scan Perks includes a counter QR, digital stamp cards, push offers, and visit analytics. Customers collect stamps in the installed Scan Perks app, at most one stamp per venue per day. No POS. Setup takes about 5 minutes.',
 };
 
 export const pricingSeo = {

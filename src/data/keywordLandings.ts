@@ -13,7 +13,7 @@ export const keywordLandings: LoyaltyPage[] = [
     heroSeoLine:
       `Print one QR for the counter. Regulars stamp in the Scan Perks app. You pick the reward and run it from a browser.`,
     quickAnswer:
-      `A cafe loyalty app replaces the paper punch card with stamps on the customer’s phone. Scan Perks is one you run at your own shop: print one counter QR, customers scan it in the free Scan Perks app, and you pay ${phrases.en.starterPerMonth} after a ${phrases.en.trial} with ${phrases.en.noCard}. There is no POS to connect.`,
+      `A cafe loyalty app replaces the paper punch card with stamps on the customer’s phone. Scan Perks is owner software for your own shop, not a chain rewards account: print one counter QR, customers scan it in the free Scan Perks app, and you pay ${phrases.en.starterPerMonth} after a ${phrases.en.trial} with ${phrases.en.noCard}. No POS.`,
     keywordCluster: [
       'cafe loyalty app',
       'coffee loyalty app',
@@ -35,7 +35,7 @@ export const keywordLandings: LoyaltyPage[] = [
     ],
     sections: [
       {
-        heading: 'How stamping works at your till',
+        heading: 'What is a cafe loyalty app, and how does it work at the till?',
         body: 'This is what staff and customers do on an ordinary morning.',
         steps: [
           'Before opening: the QR poster is on the counter at eye level, with app.scan-perks.com written underneath for anyone who has not installed the app yet.',
@@ -66,7 +66,7 @@ export const keywordLandings: LoyaltyPage[] = [
         links: [{ href: '/blog/best-mobile-loyalty-apps-coffee-shops-2026/', label: 'Wallet pass vs customer app' }],
       },
       {
-        heading: 'Cafe loyalty app pricing',
+        heading: 'How much does a cafe loyalty app cost?',
         bullets: [
           `${phrases.en.trialCap}: ${phrases.en.noCard}. It starts when you tap Create my QR.`,
           `Starter: ${phrases.en.starterPerMonth} for ${phrases.en.scans}.`,
@@ -104,7 +104,7 @@ export const keywordLandings: LoyaltyPage[] = [
         heading: 'Scan Perks vs Brewstamp, Loopy and Square Loyalty',
         body: `Choose Square Loyalty if you already run Square: it is included in Square Plus at ${phrases.en.squarePerMonthLocation}. Choose Loopy Loyalty if you only want an Apple or Google Wallet stamp card ($25/month). Choose Brewstamp for a coffee-only card with no customer app: free for the first 50 stamps, then $9/month (checked 28 Dec 2026). Choose Scan Perks if you also run a pub or bar, or want to push offers to members through an app they installed. Prices checked ${phrases.en.checkedOn}; check each vendor before you buy.`,
         links: [
-          { href: '/blog/best-coffee-loyalty-programs/', label: 'Best loyalty program for coffee shops (2026)' },
+          { href: '/blog/best-coffee-loyalty-programs/', label: 'Best loyalty program software for a local coffee shop' },
           { href: '/brewstamp-alternative/', label: 'Brewstamp alternative' },
           { href: '/loopy-loyalty-alternative/', label: 'Loopy Loyalty alternative' },
           { href: '/square-loyalty-alternative/', label: 'Square Loyalty alternative' },
@@ -184,7 +184,7 @@ export const keywordLandings: LoyaltyPage[] = [
     heroSeoLine:
       `UK pub loyalty scheme: one bar QR, one reward rule, one stamp per visit. Set it up in a browser and print the poster.`,
     quickAnswer:
-      `A pub loyalty scheme is the offer you give regulars: the reward, the number of visits, and how staff hand it over. With Scan Perks you print one bar QR and set a rule such as a free pint after 10 stamps; regulars scan it in the free app. Each regular gets at most one stamp per day. Starter is ${phrases.en.starterPerMonth} after a ${phrases.en.trial}, ${phrases.en.noCard}.`,
+      `A pub loyalty scheme is the UK offer you give regulars: the reward, the visit count, and how staff redeem it. Scan Perks runs that scheme from one bar QR. Regulars scan in the free Scan Perks app and get at most one stamp per day. Starter is ${phrases.en.starterPerMonth} after a ${phrases.en.trial} with ${phrases.en.noCard}.`,
     keywordCluster: [
       'pub loyalty scheme',
       'pub loyalty program',
@@ -202,7 +202,7 @@ export const keywordLandings: LoyaltyPage[] = [
     ],
     sections: [
       {
-        heading: 'What a pub loyalty scheme is made of',
+        heading: 'What is a pub loyalty scheme?',
         body: 'Three decisions, and the rest is printing a poster.',
         bullets: [
           'The reward: a free pint or soft drink is the usual UK pub offer.',
@@ -231,7 +231,7 @@ export const keywordLandings: LoyaltyPage[] = [
           'The trade-off: regulars must install the free Scan Perks app. Stamps are collected only there. A phone camera just opens your pub’s page.',
         ],
         links: [
-          { href: '/pub-loyalty-card/', label: 'Pub loyalty card' },
+          { href: '/pub-loyalty-card/', label: 'Pub loyalty cards for UK pubs' },
           { href: '/blog/pub-loyalty-scheme-ideas/', label: 'Pub loyalty scheme ideas' },
         ],
       },
@@ -240,7 +240,7 @@ export const keywordLandings: LoyaltyPage[] = [
         body: 'Under the Licensing Act 2003 mandatory conditions, premises must not run irresponsible drinks promotions. A visit-based scheme fits that better than a per-drink one: Scan Perks gives one stamp per visit per day, so it rewards coming back, not drinking more in one sitting. Check your own premises licence and local guidance before launch; this is not legal advice.',
       },
       {
-        heading: 'Launch the scheme in a day',
+        heading: 'How do I set up a pub loyalty scheme between shifts?',
         steps: [
           'Sign up at app.scan-perks.com and open the Business tab.',
           'Set the reward and the number of stamps.',
@@ -251,7 +251,7 @@ export const keywordLandings: LoyaltyPage[] = [
         links: [{ href: 'https://app.scan-perks.com/business/start', label: 'Start free trial' }],
       },
       {
-        heading: 'Pub loyalty scheme pricing',
+        heading: 'How much does a pub loyalty scheme cost?',
         bullets: [
           `${phrases.en.trialCap}, ${phrases.en.noCard}. Starts when you tap Create my QR.`,
           `Starter: ${phrases.en.starterPerMonth} for ${phrases.en.scans}.`,
@@ -265,11 +265,11 @@ export const keywordLandings: LoyaltyPage[] = [
         ],
       },
       {
-        heading: 'Pub scheme or bar program: same product',
-        body: 'UK owners say “pub loyalty scheme”. US owners often say “bar loyalty program”. It is one product with one setup, and the customer apps work on iPhone and Android.',
+        heading: 'How is a pub loyalty scheme different from a pub loyalty card?',
+        body: 'The scheme is the whole UK offer: the rules, the reward, and how staff redeem it. The card is what the regular holds. This page owns scheme searches. Card searches belong on the pub loyalty cards page. US bars should use the bar loyalty program page.',
         links: [
-          { href: '/pub-loyalty-card/', label: 'Pub loyalty card' },
-          { href: '/bar-loyalty-program/', label: 'Bar loyalty programs (US)' },
+          { href: '/pub-loyalty-card/', label: 'Pub loyalty cards for UK pubs' },
+          { href: '/bar-loyalty-program/', label: 'Bar loyalty program for US bars' },
         ],
       },
     ],
@@ -311,7 +311,7 @@ export const keywordLandings: LoyaltyPage[] = [
       {
         question: 'Is a pub loyalty scheme the same as a bar loyalty program?',
         answer:
-          'For an independent, yes: same QR stamp idea. UK says “pub loyalty scheme”; US often says “bar loyalty program”. See /bar-loyalty-program/ and /pub-loyalty-card/.',
+          'The product is the same QR stamp card. This page is for UK scheme searches. US bar searches belong on the bar loyalty program page. Card searches belong on the pub loyalty cards page.',
       },
     ],
     supportingPosts: ['bar-customer-retention-tips', 'pub-loyalty-scheme-ideas'],
@@ -327,7 +327,7 @@ export const keywordLandings: LoyaltyPage[] = [
     heroSeoLine:
       `Replace paper punch cards with one QR on the bar. Regulars stamp in the Scan Perks app; you pick the free drink.`,
     quickAnswer:
-      `A pub loyalty card is a stamp card that rewards regulars after repeat visits. Scan Perks makes it digital: print one bar QR, regulars scan it in the free Scan Perks app, and one stamp lands per visit. There is no POS to connect. Starter is ${phrases.en.starterPerMonth} after a ${phrases.en.trial} with ${phrases.en.noCard}.`,
+      `Pub loyalty cards are stamp cards that reward UK pub regulars after repeat visits. Scan Perks makes loyalty cards for pubs digital: print one bar QR, regulars scan it in the free Scan Perks app, and one stamp lands per visit. No POS. Starter is ${phrases.en.starterPerMonth} after a ${phrases.en.trial} with ${phrases.en.noCard}.`,
     keywordCluster: [
       'pub loyalty card',
       'pub loyalty cards',
@@ -356,7 +356,7 @@ export const keywordLandings: LoyaltyPage[] = [
         ],
       },
       {
-        heading: 'Paper pub loyalty cards vs a digital card',
+        heading: 'What are pub loyalty cards, compared with paper?',
         bullets: [
           'Paper cards cost pennies to print. They get lost, and you have no record of who your regulars are or how often they come.',
           'A digital card cannot be lost, and every scan is logged, so you can see regulars and lapsed regulars.',
@@ -376,7 +376,7 @@ export const keywordLandings: LoyaltyPage[] = [
           'Birthday drink: leave birthday treats on for members who add a birthday.',
           'Pick one reward and keep it for a few months. Changing it weekly confuses regulars.',
         ],
-        links: [{ href: '/pub-loyalty-scheme/', label: 'Designing a pub loyalty scheme' }],
+        links: [{ href: '/pub-loyalty-scheme/', label: 'Set up a pub loyalty scheme' }],
       },
       {
         heading: 'Set up the card in one sitting',
@@ -393,7 +393,7 @@ export const keywordLandings: LoyaltyPage[] = [
         ],
       },
       {
-        heading: 'Pub loyalty card pricing',
+        heading: 'How much do loyalty cards for pubs cost?',
         bullets: [
           `${phrases.en.trialCap}, ${phrases.en.noCard}.`,
           `Starter: ${phrases.en.starterPerMonth} for ${phrases.en.scans}.`,
@@ -404,9 +404,12 @@ export const keywordLandings: LoyaltyPage[] = [
         links: [{ href: '/pricing/', label: 'Starter vs Growth' }],
       },
       {
-        heading: 'US bars: use the bar loyalty program page',
-        body: 'This page is for UK pub loyalty cards. US owners searching for a bar loyalty card or bar loyalty program should use the US bar page. The product is the same QR stamp card.',
-        links: [{ href: '/bar-loyalty-program/', label: 'Bar loyalty programs for US bars' }],
+        heading: 'Are bar loyalty cards the same as pub loyalty cards?',
+        body: 'This page is for UK pub loyalty cards and loyalty cards for pubs. US owners searching for a bar loyalty card or a bar loyalty app should use the US bar page. The product is the same QR stamp card.',
+        links: [
+          { href: '/bar-loyalty-program/', label: 'Bar loyalty app for US bars' },
+          { href: '/pub-loyalty-scheme/', label: 'Pub loyalty scheme for UK pubs' },
+        ],
       },
     ],
     comparison: [
@@ -440,14 +443,14 @@ export const keywordLandings: LoyaltyPage[] = [
         answer: 'A full card gives the regular a reward QR in the app. You scan it from the Scan Perks app signed in as the venue, and each reward can be used once.',
       },
       {
-        question: 'What are bar loyalty cards?',
+        question: 'Where should US bars look for bar loyalty cards?',
         answer:
-          `The same idea as a pub loyalty card: a stamp card for regulars at the bar. With Scan Perks the card lives in the free app, guests scan your bar QR, and they get one stamp per day at that bar. ${phrases.en.starterPerMonth} after a ${phrases.en.trial}.`,
+          'Use the bar loyalty program page. This page is written for UK pub loyalty cards and loyalty cards for pubs. The Scan Perks product is the same QR stamp card.',
       },
       {
         question: 'Pub loyalty card vs pub loyalty scheme: what is the difference?',
         answer:
-          'The card is what the regular holds. The scheme is the whole offer: the rules, the reward, and how staff redeem it. Scan Perks covers both. See /pub-loyalty-scheme/.',
+          'The card is what the regular holds. The scheme is the whole offer: the rules, the reward, and how staff redeem it. Card searches stay on this page. Scheme searches belong on the pub loyalty scheme page.',
       },
     ],
     supportingPosts: ['bar-customer-retention-tips', 'pub-loyalty-scheme-ideas'],
@@ -463,7 +466,7 @@ export const keywordLandings: LoyaltyPage[] = [
     heroSeoLine:
       `Owner QR stamp card for coffee shops — Starter ${phrases.en.starterPerMo} (${phrases.en.scans}) after a ${phrases.en.trialShort} with ${phrases.en.noCard}.`,
     quickAnswer:
-      `A small cafe can start a loyalty program with a ${phrases.en.trial} and ${phrases.en.noCard}. Scan Perks is not a forever-free plan: after the trial, Starter is ${phrases.en.starterPerMonth}. Coffee shop loyalty programs for independent owners are stamp cards you run at your till — not Starbucks Rewards for customers. Customers collect stamps in the free Scan Perks app toward a free drink you set.`,
+      `A small cafe can start a loyalty program with a ${phrases.en.trial} and ${phrases.en.noCard}. Scan Perks is not a forever-free plan and has no monthly fee during the trial; after that, Starter is ${phrases.en.starterPerMonth}. Independent coffee shop loyalty programs are stamp cards at your till, not Starbucks Rewards. Customers stamp in the free Scan Perks app.`,
     keywordCluster: [
       'coffee shop loyalty programs',
       'coffee shop loyalty program',
@@ -482,8 +485,8 @@ export const keywordLandings: LoyaltyPage[] = [
     ],
     sections: [
       {
-        heading: 'Types of coffee shop loyalty programs',
-        body: 'Most programs are one of four types. For one independent shop, the first is the one to start with.',
+        heading: 'Is there a loyalty program for a small café with no monthly fee to start?',
+        body: `Scan Perks starts with a ${phrases.en.trial} and ${phrases.en.noCard}. It is not a forever-free plan: after the trial, Starter is ${phrases.en.starterPerMonth}. Most programs are one of four types. For one independent shop, the stamp card is the one to start with.`,
         bullets: [
           'Stamp card: a set number of visits earns a free drink (buy 9, get 1 free). Easy for staff to say and for regulars to remember.',
           'Points: customers earn points per dollar and redeem them later. It needs a POS or another way to know what each customer spent.',
@@ -499,7 +502,7 @@ export const keywordLandings: LoyaltyPage[] = [
           'The customer gets one stamp per day. A full card shows a reward QR in the app.',
           'You scan the reward QR from the Scan Perks app signed in as the venue. Each reward works once.',
         ],
-        links: [{ href: '/cafe-loyalty-app/', label: 'Cafe loyalty app: full till workflow' }],
+        links: [{ href: '/cafe-loyalty-app/', label: 'Cafe loyalty app for coffee shop owners' }],
       },
       {
         heading: 'How to choose a coffee shop loyalty program',
@@ -579,7 +582,7 @@ export const keywordLandings: LoyaltyPage[] = [
     heroSeoLine:
       `Owner QR stamp program — Starter ${phrases.en.starterPerMo} (${phrases.en.scans}) after a ${phrases.en.trialShort} with ${phrases.en.noCard}.`,
     quickAnswer:
-      `A QR code loyalty program lets customers scan a venue code to earn rewards on their phone. Scan Perks is a hospitality QR code loyalty program with a unique loyalty QR per location, digital loyalty cards, push offers, and analytics — no POS, setup in ~5 minutes at app.scan-perks.com.`,
+      `A QR code loyalty program is one printed code at the counter. With Scan Perks, customers scan it in the free Scan Perks app and collect one stamp per venue per day. A phone camera opens the venue page and does not add a stamp. Starter is ${phrases.en.starterPerMonth} after a ${phrases.en.trial} with ${phrases.en.noCard}. No POS.`,
     keywordCluster: [
       'qr code loyalty program',
       'qr code loyalty programs',
@@ -601,7 +604,7 @@ export const keywordLandings: LoyaltyPage[] = [
     ],
     sections: [
       {
-        heading: 'What a QR code loyalty program is, and how it runs at the counter',
+        heading: 'What is a QR code loyalty program?',
         body: 'A QR code loyalty program replaces the paper punch card with one printed code. The customer scans it to collect a stamp, and a full card earns a reward you set.',
         steps: [
           'You print one QR for the venue and put it by the till or on the bar.',
@@ -611,8 +614,8 @@ export const keywordLandings: LoyaltyPage[] = [
         ],
       },
       {
-        heading: 'Is a QR Code Rewards Program the Same Thing?',
-        body: `Yes. A QR code rewards program, a QR code loyalty card, and a QR code loyalty program are the same counter setup: one printed code, one stamp per visit, a free item when the card is full. The code is a link to your venue page. Customers collect the stamp in the free Scan Perks app. ${phrases.en.starterPerMonth} after a ${phrases.en.trial}, no POS.`,
+        heading: 'Why are QR codes a good option for earning loyalty rewards at checkout?',
+        body: `A QR at checkout is fast: one printed code, one stamp per visit, a free item when the card is full. A QR code rewards program, a QR code loyalty card, and a QR code loyalty program are that same counter setup. The code is a link to your venue page. Customers collect the stamp in the free Scan Perks app. ${phrases.en.starterPerMonth} after a ${phrases.en.trial}, no POS.`,
       },
       {
         heading: 'QR Code Loyalty Program vs Traditional Cards',
@@ -749,7 +752,7 @@ export const keywordLandings: LoyaltyPage[] = [
           'Owners: create a venue at app.scan-perks.com, set the stamp rule and tap Create my QR. The trial starts with no card.',
           'Customers: install the free Scan Perks app, tap Scan and point it at your poster.',
         ],
-        links: [{ href: '/cafe-loyalty-app/', label: 'Cafe loyalty app: full till workflow' }],
+        links: [{ href: '/cafe-loyalty-app/', label: 'Cafe loyalty app for coffee shop owners' }],
       },
     ],
     comparison: [

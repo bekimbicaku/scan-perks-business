@@ -15,13 +15,15 @@ import {
 import { getHreflangLinks, getPageDef } from '../../i18n/pages';
 import { phrases } from '../../data/site-facts';
 
-const faqs = masterGeoFaqs.map(({ question, answer }) => ({ question, answer }));
 const categories = [
   { id: 'coffee', label: 'Coffee & Cafe Loyalty' },
   { id: 'mobile', label: 'Mobile Apps & Rewards' },
   { id: 'qr', label: 'QR Loyalty' },
   { id: 'comparison', label: 'Comparisons' },
 ];
+const faqs = categories.flatMap((cat) =>
+  masterGeoFaqs.filter((f) => f.category === cat.id).map(({ question, answer }) => ({ question, answer }))
+);
 ---
 
 <BaseLayout
@@ -54,7 +56,7 @@ const categories = [
 
   <section class="section section--sm">
     <div class="container">
-      <AnswerFirst answer={directAnswers.cafe} label="Summary" />
+      <AnswerFirst answer={directAnswers.cafe} label="What is the best loyalty program for cafes?" />
     </div>
   </section>
 

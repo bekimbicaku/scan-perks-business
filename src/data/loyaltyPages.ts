@@ -42,7 +42,7 @@ export const loyaltyPages: LoyaltyPage[] = [
     heroSeoLine:
       `US bar loyalty app and stamp card — Starter ${phrases.en.starterPerMo} (${phrases.en.scans}) after a ${phrases.en.trialShort} with ${phrases.en.noCard}.`,
     quickAnswer:
-      `A bar loyalty program rewards regulars with a free drink after repeat visits. Scan Perks runs it from one bar QR scanned in the free app, with one stamp per customer per venue per day and no POS. Starter is ${phrases.en.starterPerMonth} after a ${phrases.en.trial} with ${phrases.en.noCard}. This page is for US bars. UK pubs should use the pub loyalty card or pub loyalty scheme pages.`,
+      `A bar loyalty program, or bar loyalty app, rewards US bar regulars after repeat visits. Scan Perks uses one bar QR scanned in the free Scan Perks app, one stamp per customer per venue per day, and no POS. Starter is ${phrases.en.starterPerMonth} after a ${phrases.en.trial} with ${phrases.en.noCard}. UK pubs should use the pub pages.`,
     keywordCluster: [
       'bar loyalty programs',
       'bar loyalty program',
@@ -69,7 +69,7 @@ export const loyaltyPages: LoyaltyPage[] = [
     ],
     sections: [
       {
-        heading: 'How a bar loyalty program runs on a busy night',
+        heading: 'What is a bar loyalty app, and how does it run on a busy night?',
         steps: [
           'The bar QR is on the counter or the bar top, where people wait to be served.',
           'A regular orders. Staff say: “Open Scan Perks, tap Scan, point it at this.”',
@@ -100,7 +100,7 @@ export const loyaltyPages: LoyaltyPage[] = [
         body: `${phrases.en.stampsInInstalledAppCap}. Guests install the free Scan Perks app on iPhone or Android. A phone camera pointed at the QR opens your bar’s page with the reward and an app link, but adds no stamp. The install is the trade-off for being able to push offers.`,
       },
       {
-        heading: 'Bar loyalty program pricing',
+        heading: 'How much does a bar loyalty program cost?',
         bullets: [
           `${phrases.en.trialCap}, ${phrases.en.noCard}.`,
           `Starter: ${phrases.en.starterPerMonth} for ${phrases.en.scans}.`,
@@ -114,12 +114,12 @@ export const loyaltyPages: LoyaltyPage[] = [
         ],
       },
       {
-        heading: 'UK pubs: use the pub loyalty card or scheme pages',
-        body: 'This page is for US bars. UK owners searching for a pub loyalty card or a pub loyalty scheme should use those UK pages. The product is the same QR stamp card.',
+        heading: 'Should UK pubs use this bar loyalty program page?',
+        body: 'This page is for US bars, bar loyalty programs, and bar loyalty app searches. UK owners searching for pub loyalty cards or a pub loyalty scheme should use those UK pages. The product is the same QR stamp card.',
         links: [
-          { href: '/pub-loyalty-card/', label: 'Pub loyalty card' },
-          { href: '/pub-loyalty-scheme/', label: 'Pub loyalty scheme' },
-          { href: '/cafe-loyalty-app/', label: 'Cafe loyalty app' },
+          { href: '/pub-loyalty-card/', label: 'Pub loyalty cards for UK pubs' },
+          { href: '/pub-loyalty-scheme/', label: 'Pub loyalty scheme for UK pubs' },
+          { href: '/cafe-loyalty-app/', label: 'Cafe loyalty app for coffee shops' },
         ],
       },
     ],
@@ -158,7 +158,7 @@ export const loyaltyPages: LoyaltyPage[] = [
       {
         question: 'Looking for a UK pub loyalty card or pub loyalty scheme instead?',
         answer:
-          'Use the UK pages: pub loyalty card for card searches, pub loyalty scheme for scheme searches. This bar loyalty program page is written for US bars.',
+          'Use the UK pages: pub loyalty cards for card searches, pub loyalty scheme for scheme searches. This bar loyalty program page is written for US bars.',
       },
       {
         question: 'How do bar loyalty programs increase repeat visits?',

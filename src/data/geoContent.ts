@@ -24,11 +24,11 @@ export const directAnswers = {
   pricing:
     `Scan Perks costs ${phrases.en.starterPerMonth} (Starter, ${phrases.en.scansUpTo}) or ${phrases.en.growthPerMonth} (Growth, ${phrases.en.unlimitedScans}). Every venue starts with a ${phrases.en.trial} with ${phrases.en.noCard}; no annual contract. Scan Perks is built for single-location independents.`,
   cafe:
-    `An independent cafe can replace paper punch cards with a counter QR. Customers collect stamps only in the installed Scan Perks app toward a free drink you choose. Starter is ${phrases.en.starterPerMonth} for ${phrases.en.scans} after a ${phrases.en.trial} with ${phrases.en.noCard}. ${phrases.en.oneVenuePerLoginCap}; no POS.`,
+    `The best loyalty program for independent cafes is a counter QR stamp card that needs no POS change. Customers collect stamps only in the installed Scan Perks app toward a free drink you choose. Starter is ${phrases.en.starterPerMonth} after a ${phrases.en.trial} with ${phrases.en.noCard}. ${phrases.en.oneVenuePerLoginCap}. Chain rewards apps are not owner software.`,
   qr:
     'A QR code loyalty program is one code at the counter that customers scan to earn a stamp per visit. With Scan Perks the customer scans it in the free Scan Perks app; a phone camera opens the venue page with the reward and the app link. Owners run the venue at app.scan-perks.com — about 5 minutes, no POS.',
   bar:
-    `Scan Perks runs pub loyalty schemes and bar loyalty cards with a QR at the bar: regulars scan it in the Scan Perks app and collect one stamp per venue per day toward a free drink. Owners can push a happy-hour offer to members. The dashboard is at app.scan-perks.com — no POS. It replaces paper and plastic pub loyalty cards.`,
+    `A US bar loyalty program rewards regulars after repeat visits. Scan Perks uses one bar QR scanned in the Scan Perks app, one stamp per venue per day, and no POS. Owners can push a happy-hour offer. UK pub loyalty cards and pub loyalty schemes have their own pages. Starter is ${phrases.en.starterPerMonth} after a ${phrases.en.trial} with ${phrases.en.noCard}.`,
 } as const;
 
 export const platformStats = {

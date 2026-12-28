@@ -181,7 +181,7 @@ export const longtailArticles: BlogArticle[] = [
     answer: `Use 6 stamps for weekly regulars, 8 for two or three visits a week, and 10 only for near-daily visitors. Divide stamps by visits per week to get the wait: 8 stamps at 2 visits a week is 4 weeks. Past about 8 weeks, many customers forget the card. Scan Perks gives at most one stamp per venue per day.`,
     sections: [
       {
-        heading: 'Weeks to a free coffee',
+        heading: 'How many stamps should a free coffee take?',
         body: 'Weeks to reward = stamps ÷ visits per week. This table uses that formula only; the visit rates are examples.',
         table: {
           headers: ['Visits per week', '6 stamps', '8 stamps', '10 stamps'],
@@ -257,14 +257,14 @@ export const longtailArticles: BlogArticle[] = [
     keywords: ['pub loyalty scheme ideas', 'pub loyalty ideas', 'pub rewards ideas', 'loyalty scheme for pubs'],
     publishedAt: '2026-11-28',
     updatedAt: '2026-12-28',
-    answer: `The best pub loyalty ideas reward the trip to the pub, not the size of the round. Give food, a soft drink, or a quiz entry as the reward, set one stamp per visit, and aim it at quiet nights. A standing discount mostly pays your heaviest drinkers. Scan Perks runs it from one counter QR: ${p.starterPerMonth} after a ${p.trial}.`,
+    answer: `The best pub loyalty scheme ideas reward the trip to the pub, not the size of the round. Give food, a soft drink, or a quiz entry as the reward, set one stamp per visit, and aim it at quiet nights. Scan Perks runs it from one bar QR: ${p.starterPerMonth} after a ${p.trial} with ${p.noCard}.`,
     sections: [
       {
         heading: 'Why not a standing discount',
         body: 'Ten percent off for card holders pays out in proportion to how much someone already drinks. Your regulars notice when the price goes back up. A reward at the end of a run of visits keeps the full price on the board.',
       },
       {
-        heading: 'Six ideas that fit a pub',
+        heading: 'What are good pub loyalty scheme ideas?',
         steps: [
           'Food as the reward. A starter or a side on the sixth visit. The kitchen cost is lower than the menu price, and it turns a drink visit into a meal visit.',
           'Quiz or event stamps. If you run a Tuesday quiz, make that night count. One stamp per visit means a card cannot be filled in one night.',
@@ -287,8 +287,8 @@ export const longtailArticles: BlogArticle[] = [
         heading: 'How it runs on Scan Perks',
         body: `Print one counter QR and put it at the bar where people pay. Regulars open the free Scan Perks app, tap Scan, and point at it. ${p.stampsInInstalledAppCap}. One stamp per customer per venue per day, so rounds do not earn extra stamps. A full card gives a single-use reward QR that you scan from the app signed in as your pub. No POS change.`,
         links: [
-          { href: '/pub-loyalty-scheme/', label: 'Pub loyalty scheme on Scan Perks' },
-          { href: '/pub-loyalty-card/', label: 'Replace the paper pub loyalty card' },
+          { href: '/pub-loyalty-scheme/', label: 'Pub loyalty scheme for UK pubs' },
+          { href: '/pub-loyalty-card/', label: 'Pub loyalty cards for UK pubs' },
         ],
       },
     ],
@@ -318,7 +318,7 @@ export const longtailArticles: BlogArticle[] = [
     relatedLinks: [
       { href: '/blog/bar-loyalty-program-ideas/', label: 'Bar loyalty program ideas' },
       { href: '/blog/bar-customer-retention-tips/', label: 'Bar customer retention tips' },
-      { href: '/pub-loyalty-card/', label: 'Pub loyalty card' },
+      { href: '/pub-loyalty-card/', label: 'Pub loyalty cards' },
     ],
   },
 
@@ -474,10 +474,11 @@ export const longtailArticles: BlogArticle[] = [
     description: `Sometimes. A loyalty card helps cafes with many repeat buyers and costs little to try. Break-even sum and an 8-week test with your own numbers.`,
     keywords: ['do loyalty programs work for small cafes', 'are loyalty programs worth it coffee shop', 'does a stamp card increase repeat customers'],
     publishedAt: '2026-11-28',
-    answer: `Sometimes. A stamp card helps a cafe with plenty of nearby repeat buyers and little reason to pick you over the next place. It does little for a cafe that mostly serves visitors, or one whose regulars would come anyway. We have no measured Scan Perks results to quote. What you can do is test it for eight weeks and count three numbers of your own.`,
+    updatedAt: '2026-12-28',
+    answer: `Sometimes. A stamp card helps a cafe with nearby repeat buyers and little reason to pick you over the next place. It does little for a cafe that mostly serves visitors, or one whose regulars would come anyway. Scan Perks publishes no measured lift. Test it for eight weeks and count members, stamped visits, and rewards given.`,
     sections: [
       {
-        heading: 'When it tends to help',
+        heading: 'Do loyalty programs work for small cafes?',
         bullets: [
           'A neighbourhood with people who could buy coffee from you several times a week.',
           'Regulars who split their visits between you and a competitor.',
@@ -632,10 +633,11 @@ export const longtailArticles: BlogArticle[] = [
     description: `A copy-and-edit terms template for a stamp card: earning, reward, expiry, changes, misuse. Notes for Scan Perks users. Not legal advice.`,
     keywords: ['loyalty card terms and conditions template', 'stamp card terms and conditions', 'cafe loyalty card terms', 'loyalty program rules template'],
     publishedAt: '2026-11-28',
-    answer: `A stamp card needs eight short rules in writing: who runs it, what earns a stamp, how many stamps per visit, what the reward is, when it expires, what happens if you change or end the scheme, what counts as misuse, and who to ask. Copy the template below and replace the brackets. This is a starting point, not legal advice; consumer and promotion rules differ by country.`,
+    updatedAt: '2026-12-28',
+    answer: `A stamp card needs eight short rules in writing: who runs it, what earns a stamp, how many stamps per visit, the reward, expiry, changes, misuse, and who to ask. Copy the template below and replace the brackets. This is a starting point, not legal advice. Consumer and promotion rules differ by country.`,
     sections: [
       {
-        heading: 'The template',
+        heading: 'What should stamp card terms and conditions include?',
         body: 'Replace everything in square brackets. Delete any line you do not use.',
         steps: [
           '[Shop name] Stamp Card is run by [business name], [address]. Questions: [email or phone].',

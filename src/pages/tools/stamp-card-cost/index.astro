@@ -3,7 +3,10 @@ import BaseLayout from '../../../layouts/BaseLayout.astro';
 import Nav from '../../../components/Nav.astro';
 import Footer from '../../../components/Footer.astro';
 import AppCta from '../../../components/AppCta.astro';
+import AnswerFirst from '../../../components/AnswerFirst.astro';
 import { phrases } from '../../../data/site-facts';
+
+const costAnswer = `A stamp card cost calculator multiplies the stamps a reward takes, the usual price, and how many rewards you expect to give. The figures on this page are yours, not a measured Scan Perks result. Scan Perks itself is ${phrases.en.starterPerMonth} after a ${phrases.en.trial} with ${phrases.en.noCard}. Customers stamp in the installed app.`;
 
 const path = '/tools/stamp-card-cost/';
 ---
@@ -31,6 +34,13 @@ const path = '/tools/stamp-card-cost/';
         <AppCta class="btn btn--primary btn--lg" position="hero">Start free trial</AppCta>
         <a href="/tools/scan-for-stamps/" class="btn btn--glass btn--lg">Scan for stamps poster</a>
       </div>
+    </div>
+  </section>
+
+  <section class="section section--sm">
+    <div class="container">
+      <AnswerFirst answer={costAnswer} />
+      <h2 class="feature-card__title" style="font-size:1.35rem; margin:1.5rem 0 0.75rem;">How do I work out stamp card cost?</h2>
     </div>
   </section>
 

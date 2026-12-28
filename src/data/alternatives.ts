@@ -132,5 +132,8 @@ export function alternativeSiblings(slug: string): Alternative[] {
 export function alternativeOpening(page: Alternative): string {
   const competitorPrice = competitorPriceLabel(page.price).text;
   const pos = page.posRequired.endsWith('.') ? page.posRequired : `${page.posRequired}.`;
+  if (page.slug === 'brewstamp-alternative') {
+    return `A Brewstamp alternative is owner software for a coffee shop that wants a stamp card. Brewstamp is coffee-only, ${competitorPrice}, and needs no customer app. Scan Perks is ${phrases.en.starterPerMonth} after a ${phrases.en.trial} with ${phrases.en.noCard}. Customers stamp in the installed Scan Perks app. No POS.`;
+  }
   return `Scan Perks is a counter QR stamp card for cafes, pubs, and bars; customers collect stamps only in the installed Scan Perks app. Starter is ${phrases.en.starterPerMonth} after a ${phrases.en.trial} with ${phrases.en.noCard}. ${page.name} price: ${competitorPrice}. Customers join via ${page.joinMethod}. POS required: ${pos}`;
 }

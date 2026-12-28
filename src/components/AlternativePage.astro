@@ -51,7 +51,7 @@ const answer = alternativeOpening(page);
     <div class="container">
       <AnswerFirst answer={answer} />
       <h2 class="section__title" style="font-size:1.5rem; margin:2rem 0 1.25rem;">
-        Scan Perks vs {page.name}
+        {page.slug === 'brewstamp-alternative' ? 'What is a Brewstamp alternative for coffee shops?' : `Scan Perks vs ${page.name}`}
       </h2>
       <div class="glass glass--strong" style="padding:1.5rem; overflow-x:auto;">
         <table class="comparison-table">

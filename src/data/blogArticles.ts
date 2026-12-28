@@ -105,10 +105,10 @@ export const blogArticles: BlogArticle[] = [
     publishedAt: '2025-04-02',
     updatedAt: '2026-12-28',
     answer:
-      `A loyalty app for restaurants and small bars should work at one location, skip a POS install, and cost less than enterprise software. Scan Perks is a counter QR stamp card: customers scan in the free app, you set the reward, and you manage it at app.scan-perks.com. ${phrases.en.starterPerMonth} for ${phrases.en.scans} after a ${phrases.en.trial} with ${phrases.en.noCard}.`,
+      `The best customer loyalty tool for a small restaurant is a stamp card that works at one location and skips a POS install. Scan Perks prints one counter QR. Customers scan in the free app, you set the reward, and you manage it at app.scan-perks.com. ${phrases.en.starterPerMonth} after a ${phrases.en.trial} with ${phrases.en.noCard}.`,
     sections: [
       {
-        heading: 'Loyalty app for restaurants',
+        heading: 'What is the best customer loyalty tool for a small restaurant?',
         body: `Restaurant loyalty apps are often built for chains or tied to one POS. For a single dining room, a stamp card is easier to explain: a set number of visits, then a reward you choose. Scan Perks prints one QR, customers collect stamps in the free app, and staff do not switch the till. ${phrases.en.starterPerMonth} after a ${phrases.en.trial}.`,
         links: [{ href: '/restaurant-loyalty-program/', label: 'Restaurant loyalty program' }],
       },
@@ -144,8 +144,8 @@ export const blogArticles: BlogArticle[] = [
     ],
     clusterPage: {
       href: '/cafe-loyalty-app/',
-      label: 'Cafe Loyalty Program',
-      anchor: 'cafe loyalty program on Scan Perks',
+      label: 'Cafe loyalty app',
+      anchor: 'cafe loyalty app on Scan Perks',
     },
   },
   {
@@ -166,7 +166,7 @@ export const blogArticles: BlogArticle[] = [
       `A punch card counts visits toward one free item. A points program adds a balance, usually per dollar spent, that can be redeemed for several rewards. Scan Perks is a stamp card — one stamp per venue per day — not a points balance. It replaces the paper card for ${phrases.en.starterPerMonth}, and each visit is logged.`,
     sections: [
       {
-        heading: 'Points Program vs a Punch Card',
+        heading: "What's the difference between a punch card and a digital rewards app?",
         body: 'A punch card, also called a stamp card, counts visits: one stamp per visit, a free item at a number you set. A points program assigns a balance, usually per dollar or per item, and the customer spends that balance on a menu of rewards. Scan Perks is the punch-card version: one stamp per venue per day, then a reward you choose, such as a free coffee after 8 stamps. Square Loyalty is the points-at-checkout option, and it only works if you take payments on Square. Paper and Scan Perks use the same visit rule; the phone card is not lost, and you can see who stopped coming.',
       },
       {
@@ -218,11 +218,12 @@ export const blogArticles: BlogArticle[] = [
       'bar marketing tips',
     ],
     publishedAt: '2025-06-01',
+    updatedAt: '2026-12-28',
     answer:
-      `Retain bar customers with a QR loyalty program, happy-hour push notifications, event-based rewards, and visit tracking. Scan Perks helps bars grow loyal regulars from ${phrases.en.starterPerMonth} without enterprise software.`,
+      `Bars keep regulars with a simple stamp card, a quiet-night offer, and a record of who stopped coming. Scan Perks runs that from one bar QR. Guests collect stamps in the free Scan Perks app, at most one stamp per venue per day. Starter is ${phrases.en.starterPerMonth} after a ${phrases.en.trial} with ${phrases.en.noCard}. No POS.`,
     sections: [
       {
-        heading: 'Know Your Regulars by Name and Data',
+        heading: 'How do bars keep regulars coming back?',
         body: 'Visit analytics show who comes weekly vs monthly. Reward top regulars with VIP tiers — Scan Perks customer profiles make this automatic.',
       },
       {
@@ -432,10 +433,10 @@ export const blogArticles: BlogArticle[] = [
     publishedAt: '2026-07-01',
     updatedAt: '2026-12-28',
     answer:
-      `The best loyalty program software for a local coffee shop is the tool that matches your till. This guide is for independent cafe owners, not for customers collecting Starbucks points. Frequent buyers should use the app their cafe already runs. Owners match the tool to the till: Square Loyalty for Square shops, Brewstamp for coffee-only with no customer app, Loopy for a Wallet card, Scan Perks for a counter QR stamp card at cafes, pubs and bars. Scan Perks Starter is ${phrases.en.starterPerMonth} after a ${phrases.en.trial} with ${phrases.en.noCard}. Customers collect stamps in the installed Scan Perks app. Other prices checked ${phrases.en.checkedOn}.`,
+      `The best loyalty program software for a local coffee shop is the tool that matches your till. This page is for owners, not chain rewards. Frequent buyers should use the cafe’s own app. Owners can compare Scan Perks, Brewstamp, Loopy, Square, and paper. Scan Perks is ${phrases.en.starterPerMonth} after a ${phrases.en.trial} with ${phrases.en.noCard}.`,
     sections: [
       {
-        heading: 'Four questions that decide it',
+        heading: 'What is the best loyalty program software for a local coffee shop?',
         body: 'Answer these before you compare feature lists. They rule out most options quickly.',
         bullets: [
           'Which POS do you use? If it is Square, Square Loyalty needs no extra setup. If it is anything else, the other four tools work without touching your till.',
@@ -507,8 +508,8 @@ export const blogArticles: BlogArticle[] = [
         body: `${phrases.en.stampsInInstalledAppCap}. Pointing a phone camera at the counter poster opens your venue page with the reward and an app download link without adding a stamp. Inside the app, each customer is capped at 1 stamp per venue per day, and a full card produces a single-use reward QR that only your venue login can redeem.`,
       },
       {
-        heading: 'Searching as a customer, not an owner?',
-        body: 'This page compares software that a shop owner runs. It does not rank chain rewards such as Starbucks Rewards or Dunkin’ Rewards, and it does not say which coffee chain has the best app. If you want a stamp card at your local cafe, ask at the counter which app they use.',
+        heading: 'Which coffee chain has the best mobile app rewards?',
+        body: 'This page compares software that a shop owner runs. It does not rank chain rewards such as Starbucks Rewards or Dunkin’ Rewards, and it does not say which coffee chain has the best app or the best value for frequent buyers. If you want a stamp card at your local cafe, ask at the counter which app they use.',
       },
     ],
     namedVendors: true,
@@ -575,17 +576,20 @@ export const blogArticles: BlogArticle[] = [
     publishedAt: '2026-01-10',
     updatedAt: '2026-12-28',
     answer:
-      `A mobile rewards program for coffee shops lets a regular join one of three ways: a Wallet pass (Loopy, LoyaltyPass) with no extra app, Square checkout by phone number, or an installed app (Scan Perks, ${phrases.en.starterPerMonth} after a ${phrases.en.trial}) that needs one install per customer. The five-tool price comparison is in the main guide. Owners who want the commercial cafe loyalty app should use /cafe-loyalty-app/.`,
+      `A mobile rewards program for coffee shops lets a regular join by Wallet pass, Square checkout, or an installed app. Scan Perks uses the installed app: customers scan the counter QR there, at most one stamp per day. Starter is ${phrases.en.starterPerMonth} after a ${phrases.en.trial} with ${phrases.en.noCard}. Chain apps are not owner software.`,
     sections: [
       {
-        heading: 'The three ways a customer can join',
+        heading: 'What is a mobile rewards program for coffee shops?',
         body: 'Each route trades sign-up friction against how well you can reach the customer later.',
         bullets: [
           'Wallet pass: the customer adds a card to Apple or Google Wallet. No app, but no app-style push offers from you. Examples: Loopy Loyalty ($25/month), LoyaltyPass (custom build).',
           'Checkout loyalty: the customer gives a phone number at the till and earns there. No install, but it only works on that POS. Example: Square Loyalty, included in Square Plus.',
           'Installed app: the customer installs once, then scans a QR per visit and receives your offers by push. Example: Scan Perks. Brewstamp sits between the two: a browser card with Wallet and no customer app.',
         ],
-        links: [{ href: '/blog/best-coffee-loyalty-programs/', label: 'Compare all 5 tools on price & POS' }],
+        links: [
+          { href: '/blog/best-coffee-loyalty-programs/', label: 'Best loyalty program software for a local coffee shop' },
+          { href: '/cafe-loyalty-app/', label: 'Cafe loyalty app for coffee shop owners' },
+        ],
       },
       {
         heading: 'What an app download costs you, and what it buys',
@@ -605,8 +609,8 @@ export const blogArticles: BlogArticle[] = [
         links: [{ href: '/square-loyalty-alternative/', label: 'Square Loyalty alternative' }],
       },
       {
-        heading: 'Chain apps vs independent cafe tools',
-        body: 'Starbucks Rewards and similar chain apps bundle mobile ordering, contactless pay and loyalty for the chain’s own customers. They are not software an independent can install. Scan Perks is loyalty only: customers earn stamps by scanning your QR. Keep your existing checkout; there is no mobile ordering built in.',
+        heading: 'Which coffee chain has the best mobile app rewards?',
+        body: 'This page does not rank chain apps. Starbucks Rewards and similar chain apps bundle mobile ordering, contactless pay and loyalty for the chain’s own customers. They are not software an independent can install. Scan Perks is loyalty only: customers earn stamps by scanning your QR. Keep your existing checkout; there is no mobile ordering built in.',
       },
       {
         heading: 'Scan Perks pricing',

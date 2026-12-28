@@ -66,19 +66,19 @@ export const localizedVerticals: LocalizedPageDef[] = [
         h1: 'Treueprogramm für Cafés',
         heroLine: `Café-Treueprogramm und Loyalty-App für unabhängige Cafés — Starter ${phrases.de.starterPerMonth} (${phrases.de.scans}), ${phrases.de.trialDays} testen (${phrases.de.noCard}).`,
         directAnswer:
-          `Ein Treueprogramm für Cafés belohnt Stammgäste mit Stempeln. Scan Perks: Du druckst einen Theken-QR, Gäste sammeln Stempel ausschließlich in der kostenlosen Scan-Perks-App (iOS/Android) — z. B. 8 Stempel für 1 Gratis-Kaffee. Verwaltung im Browser auf app.scan-perks.com, ohne Kassensystem, 1 Standort pro Login. ${phrases.de.trialDays} testen (${phrases.de.noCard}), danach ${phrases.de.starterPerMonth} für ${phrases.de.scans}. Pub- und Bar-Suchen gehören auf /de/treueprogramm-bars/. Allgemeine QR-Suchen auf /de/qr-treueprogramm/.`,
+          `Ein Treueprogramm für Cafés belohnt Stammgäste mit Stempeln. Scan Perks nutzt einen Theken-QR. Gäste sammeln Stempel nur in der kostenlosen Scan-Perks-App, zum Beispiel 8 Stempel für einen Gratis-Kaffee. ${phrases.de.trialDays} testen, ${phrases.de.noCard}, danach ${phrases.de.starterPerMonth}. Kein Kassensystem. Ein Standort pro Login.`,
         bullets: ['Treueprogramm Cafés', 'Stempel in der App', '1 Standort pro Login', phrases.de.starterPerMonth],
         sections: [
           {
-            heading: 'Ablauf an der Café-Theke (Setup in ca. 5 Minuten)',
-            body: 'Konto auf app.scan-perks.com anlegen, Stempelregel setzen (z. B. 8 Stempel = 1 Gratis-Kaffee) und den Theken-QR ausdrucken. Gäste öffnen die kostenlose Scan-Perks-App und scannen beim Bezahlen. Ein Scan pro Gast und Tag verhindert Missbrauch.',
+            heading: 'Was ist ein Treueprogramm für Cafés?',
+            body: 'Ein Treueprogramm für Cafés belohnt Stammgäste nach Besuchen. Mit Scan Perks legen Sie ein Konto auf app.scan-perks.com an, setzen die Stempelregel (z. B. 8 Stempel = 1 Gratis-Kaffee) und drucken den Theken-QR. Gäste öffnen die kostenlose Scan-Perks-App und scannen beim Bezahlen. Ein Scan pro Gast und Tag verhindert Missbrauch.',
           },
           {
             heading: 'Kunden-App vs. Handykamera & Einlösung',
             body: 'Scannen Gäste mit der normalen Handykamera, öffnet sich deine Café-Seite mit Prämie und App-Link — Stempel gibt es nur in der installierten Scan-Perks-App. Dafür kannst du Push-Angebote für ruhige Vormittage senden. Eine volle Karte zeigt einen einmaligen Prämien-QR, den du mit dem Café-Login entwertest.',
           },
           {
-            heading: 'Preise & fairer Vergleich zu Papierkarten',
+            heading: 'Was kostet ein Café-Treueprogramm?',
             body: `Starter kostet ${phrases.de.starterPerMonth} (${phrases.de.scans}), Growth ${phrases.de.growthPerMonth} (${phrases.de.unlimitedScans}). Papierkarten kosten nur den Druck, gehen aber verloren und bieten weder Besucherstatistik noch Push-Angebote.`,
           },
           {
@@ -120,6 +120,7 @@ export const localizedVerticals: LocalizedPageDef[] = [
         relatedLinks: [
           { href: '/de/treueprogramm-bars/', label: 'Pub-Treueprogramm und Bar-Treueprogramm' },
           { href: '/de/qr-treueprogramm/', label: 'QR-Treueprogramm' },
+          { href: '/de/', label: 'Scan Perks Übersicht' },
         ],
       },
       fr: {
@@ -260,24 +261,45 @@ export const localizedVerticals: LocalizedPageDef[] = [
         h1: 'Pub-Treueprogramm und Bar-Treueprogramm',
         heroLine: `Treuekarten für Pubs und Bars — QR an der Theke, ab ${phrases.de.starterPerMonth}.`,
         directAnswer:
-          `Ein Pub-Treueprogramm oder Bar-Treueprogramm belohnt Stammgäste nach Besuchen. Scan Perks: ein QR an der Bar, Stempel nur in der installierten Scan-Perks-App, ein Stempel pro Gast und Tag. Ab ${phrases.de.starterPerMonth}, ohne POS. Die Handykamera allein gibt keinen Stempel. Café-Suchen gehören auf /de/treueprogramm-cafes/. Allgemeine QR-Suchen auf /de/qr-treueprogramm/.`,
-        bullets: ['Digitale Karte', 'Happy-Hour-Push', 'Freigetränke', phrases.de.starterPerMonth],
+          `Ein Pub-Treueprogramm oder Bar-Treueprogramm belohnt Stammgäste nach Besuchen, nicht nach der Größe der Runde. Scan Perks nutzt einen QR an der Bar. Gäste stempeln nur in der installierten Scan-Perks-App, höchstens einmal pro Tag. ${phrases.de.trialDays} testen, ${phrases.de.noCard}, danach ab ${phrases.de.starterPerMonth}. Ohne Kassensystem.`,
+        bullets: ['Pub-Treueprogramm', 'Bar-Treueprogramm', 'Treuekarten für Pubs', phrases.de.starterPerMonth],
         sections: [
           {
-            heading: 'Statt Papierkarte',
-            body: 'Papier geht verloren. Mit QR sehen Sie Stammgäste und senden Aktionen an ruhigen Abenden.',
+            heading: 'Was ist ein Pub-Treueprogramm?',
+            body: 'Ein Pub-Treueprogramm ist das Angebot für Stammgäste: die Prämie, die Zahl der Besuche und wie das Personal einlöst. Scan Perks setzt das mit einem QR an der Bar um. Jeder Gast erhält höchstens einen Stempel pro Tag, damit die Karte den Besuch belohnt und nicht die Runde.',
+          },
+          {
+            heading: 'Was ist ein Bar-Treueprogramm?',
+            body: 'Bar-Treueprogramm und Bar Treue-App meinen hier dasselbe Produkt wie das Pub-Treueprogramm: QR an der Theke, Stempel in der Scan-Perks-App, Verwaltung im Browser. Diese Seite gilt für Pub- und Bar-Suchen. Café-Suchen gehören auf das Treueprogramm für Cafés.',
+          },
+          {
+            heading: 'Wie funktionieren Treuekarten für Pubs?',
+            body: 'Die Treuekarte liegt in der kostenlosen Scan-Perks-App. Gäste öffnen die App, tippen auf Scan und halten sie an den Bar-QR. Die Handykamera öffnet nur die Pub-Seite und schreibt keinen Stempel. Eine volle Karte zeigt einen einmaligen Prämien-QR.',
+          },
+          {
+            heading: 'Was kostet ein Pub-Treueprogramm?',
+            body: `Starter kostet ${phrases.de.starterPerMonth} (${phrases.de.scans}), Growth ${phrases.de.growthPerMonth} (${phrases.de.unlimitedScans}, nicht unbegrenzte Push-Nachrichten). Vorab ${phrases.de.trialDays} testen, ${phrases.de.noCard}. Ein Login gilt für einen Standort. Abrechnung in US-Dollar.`,
           },
         ],
         faqs: [
           {
-            question: 'Was ist ein Treueprogramm für Bars?',
-            answer: `Belohnungen für Stammgäste. Scan Perks per QR — ab ${phrases.de.starterPerMonth}, ohne POS.`,
+            question: 'Was ist ein Pub-Treueprogramm?',
+            answer: `Ein Pub-Treueprogramm belohnt Stammgäste nach Besuchen. Scan Perks nutzt einen Bar-QR und die installierte Scan-Perks-App. ${phrases.de.trialDays} testen (${phrases.de.noCard}), danach ab ${phrases.de.starterPerMonth}.`,
+          },
+          {
+            question: 'Was ist ein Bar-Treueprogramm?',
+            answer: `Dasselbe QR-Stempelprodukt für Bars. Gäste sammeln höchstens einen Stempel pro Tag. Ohne Kassensystem. Ab ${phrases.de.starterPerMonth}.`,
+          },
+          {
+            question: 'Müssen Gäste für Treuekarten in Pubs eine App laden?',
+            answer: 'Ja, die kostenlose Scan-Perks-App für iPhone oder Android. Nur dort werden Stempel gutgeschrieben. Die Handykamera öffnet die Seite ohne Stempel.',
           },
         ],
         keywords: ['Pub-Treueprogramm', 'Bar-Treueprogramm', 'Treuekarten für Pubs', 'Bar Treue-App'],
         relatedLinks: [
           { href: '/de/treueprogramm-cafes/', label: 'Treueprogramm für Cafés' },
           { href: '/de/qr-treueprogramm/', label: 'QR-Treueprogramm' },
+          { href: '/de/', label: 'Scan Perks Übersicht' },
         ],
       },
       fr: {
@@ -375,19 +397,37 @@ export const localizedVerticals: LocalizedPageDef[] = [
         h1: 'QR-Treueprogramm: Stempel per QR-Code',
         heroLine: `Allgemeines QR-Treueprogramm und Stempelkarte — ab ${phrases.de.starterPerMonth}.`,
         directAnswer:
-          `Ein QR-Treueprogramm ist eine digitale Stempelkarte: Gäste scannen den Venue-Code und sammeln Belohnungen. Scan Perks: einzigartiger QR, Stempel nur in der installierten App, Analytics — ${phrases.de.starterPerMonth}, ohne POS. Café-Suchen gehören auf /de/treueprogramm-cafes/. Pub- und Bar-Suchen auf /de/treueprogramm-bars/.`,
-        bullets: ['Einzigartiger QR', 'Digitale Karte', 'Kein POS', '5 Min.'],
-        sections: [],
+          `Ein QR-Treueprogramm ist eine digitale Stempelkarte mit einem gedruckten Code. Gäste scannen ihn in der installierten Scan-Perks-App und sammeln höchstens einen Stempel pro Tag. Die Handykamera öffnet die Seite, gibt aber keinen Stempel. ${phrases.de.trialDays} testen, ${phrases.de.noCard}, danach ${phrases.de.starterPerMonth}. Ohne Kassensystem.`,
+        bullets: ['QR-Treueprogramm', 'Digitale Stempelkarte', 'Kein POS', '5 Min.'],
+        sections: [
+          {
+            heading: 'Was ist ein QR-Treueprogramm?',
+            body: 'Ein QR-Treueprogramm ersetzt die Papierstempelkarte durch einen gedruckten Code am Tresen oder an der Bar. Der Gast scannt den Code und erhält einen Stempel. Eine volle Karte bringt die Prämie, die der Betrieb festlegt. Diese Seite gilt für allgemeine QR- und Stempel-Suchen, nicht für Café- oder Pub-Suchen.',
+          },
+          {
+            heading: 'Wie funktioniert eine digitale Stempelkarte per QR-Code?',
+            body: 'Der Betrieb druckt einen QR, legt die Stempelregel fest und stellt den Code sichtbar auf. Gäste öffnen die Scan-Perks-App, tippen auf Scan und halten das Handy an den Code. Ein Stempel pro Gast und Tag. Die Verwaltung läuft im Browser unter app.scan-perks.com.',
+          },
+          {
+            heading: 'Brauchen Gäste die App für das QR-Treueprogramm?',
+            body: 'Ja. Stempel gibt es nur in der installierten Scan-Perks-App. Die normale Handykamera öffnet die Betriebsseite mit App-Link und schreibt keinen Stempel. Dafür kann der Betrieb später Push-Angebote senden.',
+          },
+        ],
         faqs: [
           {
             question: 'Was ist ein QR-Treueprogramm?',
-            answer: `Gäste scannen den QR und sammeln Prämien. Scan Perks ab ${phrases.de.starterPerMonth} für Cafés und Bars.`,
+            answer: `Eine digitale Stempelkarte mit einem gedruckten Code. Scan Perks: Stempel nur in der App, ${phrases.de.starterPerMonth} nach ${phrases.de.trialDays} Test (${phrases.de.noCard}), ohne Kassensystem.`,
+          },
+          {
+            question: 'Ist ein QR-Treueprogramm dasselbe wie ein Treueprogramm für Cafés?',
+            answer: 'Das Produkt ist dieselbe Stempelkarte. Diese Seite erklärt das allgemeine QR-Treueprogramm. Café-Suchen gehören auf das Treueprogramm für Cafés. Pub- und Bar-Suchen gehören auf das Pub-Treueprogramm.',
           },
         ],
         keywords: ['QR-Treueprogramm', 'QR Stempelkarte', 'digitale Stempelkarte'],
         relatedLinks: [
           { href: '/de/treueprogramm-cafes/', label: 'Treueprogramm für Cafés' },
           { href: '/de/treueprogramm-bars/', label: 'Pub-Treueprogramm und Bar-Treueprogramm' },
+          { href: '/de/', label: 'Scan Perks Übersicht' },
         ],
       },
       fr: {
