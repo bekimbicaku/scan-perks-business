@@ -92,10 +92,10 @@ export const blogArticles: BlogArticle[] = [
   },
   {
     slug: 'best-loyalty-app-small-business',
-    title: 'Best Loyalty App for Restaurants and Small Bars',
-    metaTitle: 'Best Loyalty App for Restaurants | Scan Perks',
+    title: 'Best Loyalty App for a Small Restaurant',
+    metaTitle: 'Best Loyalty Tool for a Small Restaurant | Scan Perks',
     description:
-      `Loyalty app for restaurants and small bars: counter QR, stamps in the free customer app, no POS. ${phrases.en.trial}, then ${phrases.en.starterPerMo}.`,
+      `Best customer loyalty tool for a small restaurant: counter QR, stamps in the free customer app, no POS. ${phrases.en.trial}, ${phrases.en.noCard}, then ${phrases.en.starterPerMo}.`,
     keywords: [
       'best loyalty app for small business',
       'small business loyalty software',
@@ -150,10 +150,10 @@ export const blogArticles: BlogArticle[] = [
   },
   {
     slug: 'qr-code-vs-punch-cards',
-    title: 'Points vs Punch Card vs QR Loyalty',
-    metaTitle: 'Points vs Punch Card vs QR Loyalty | Scan Perks',
+    title: 'Punch Card vs Digital Rewards App',
+    metaTitle: 'Punch Card vs Digital Rewards App | Scan Perks Guide',
     description:
-      `A punch card counts visits. A points program counts spend. QR loyalty is the same stamp rule on a phone. Scan Perks is a stamp card from ${phrases.en.starterPerMonth}, not points.`,
+      `A punch card counts visits. A digital rewards app keeps that stamp rule on a phone. Scan Perks is a stamp card from ${phrases.en.starterPerMonth}, not points. ${phrases.en.trial}.`,
     keywords: [
       'QR code loyalty vs punch cards',
       'digital loyalty cards',
@@ -293,6 +293,10 @@ export const blogArticles: BlogArticle[] = [
           'Most venues see measurable repeat visit increases within the first 30 days once QR codes are displayed and staff mention rewards at checkout.',
       },
     ],
+    relatedLinks: [
+      { href: '/blog/how-to-increase-repeat-customers-restaurant/', label: 'How to increase repeat restaurant customers' },
+      { href: '/restaurant-loyalty-program/', label: 'Restaurant loyalty program' },
+    ],
     clusterPage: {
       href: '/grow-restaurant-business/',
       label: 'Grow Restaurant Business',
@@ -339,6 +343,10 @@ export const blogArticles: BlogArticle[] = [
         answer:
           'Digital records cannot be lost or disputed. Customers see reward progress on their phone — building confidence that every visit counts.',
       },
+    ],
+    relatedLinks: [
+      { href: '/restaurant-loyalty-program/', label: 'Restaurant loyalty program' },
+      { href: '/blog/how-to-increase-repeat-customers-restaurant/', label: 'How to increase repeat restaurant customers' },
     ],
     clusterPage: {
       href: '/business-loyalty-program/',
@@ -387,6 +395,10 @@ export const blogArticles: BlogArticle[] = [
           'Track repeat visit rate, redemption patterns, and visit frequency per customer in your Scan Perks dashboard — leading indicators of rising lifetime value and revenue.',
       },
     ],
+    relatedLinks: [
+      { href: '/blog/how-to-increase-repeat-customers-restaurant/', label: 'How to increase repeat restaurant customers' },
+      { href: '/restaurant-loyalty-program/', label: 'Restaurant loyalty program' },
+    ],
     clusterPage: {
       href: '/grow-restaurant-business/',
       label: 'Grow Restaurant Business',
@@ -395,10 +407,10 @@ export const blogArticles: BlogArticle[] = [
   },
   {
     slug: 'best-coffee-loyalty-programs',
-    title: 'Best Coffee Loyalty Programs for Cafe Owners (2026)',
-    metaTitle: 'Best Coffee Loyalty Programs for Cafe Owners 2026',
+    title: 'Best Loyalty Program Software for Coffee Shops',
+    metaTitle: 'Best Loyalty Software for Coffee Shops | Scan Perks',
     description:
-      `For cafe owners, not chain points. Compare Scan Perks, Brewstamp, Loopy, Square and paper. Starter ${phrases.en.starterPerMo}. ${phrases.en.trial}, ${phrases.en.noCard}. Customers use the app.`,
+      `Best loyalty program software for a local coffee shop: Scan Perks, Brewstamp, Loopy, Square and paper. Starter ${phrases.en.starterPerMo}. ${phrases.en.trial}, ${phrases.en.noCard}.`,
     keywords: [
       'best loyalty program for coffee shops 2026',
       'best coffee loyalty software',
@@ -417,7 +429,7 @@ export const blogArticles: BlogArticle[] = [
     publishedAt: '2026-07-01',
     updatedAt: '2026-12-20',
     answer:
-      `This guide is for independent cafe owners choosing software, not for customers collecting Starbucks points. Frequent buyers should use the app their cafe already runs. Owners match the tool to the till: Square Loyalty for Square shops, Brewstamp for coffee-only with no customer app, Loopy for a Wallet card, Scan Perks for a counter QR stamp card at cafes, pubs and bars. Scan Perks Starter is ${phrases.en.starterPerMonth} after a ${phrases.en.trial} with ${phrases.en.noCard}. Customers collect stamps in the installed Scan Perks app. Other prices checked ${phrases.en.checkedOn}.`,
+      `The best loyalty program software for a local coffee shop is the tool that matches your till. This guide is for independent cafe owners, not for customers collecting Starbucks points. Frequent buyers should use the app their cafe already runs. Owners match the tool to the till: Square Loyalty for Square shops, Brewstamp for coffee-only with no customer app, Loopy for a Wallet card, Scan Perks for a counter QR stamp card at cafes, pubs and bars. Scan Perks Starter is ${phrases.en.starterPerMonth} after a ${phrases.en.trial} with ${phrases.en.noCard}. Customers collect stamps in the installed Scan Perks app. Other prices checked ${phrases.en.checkedOn}.`,
     sections: [
       {
         heading: 'Four questions that decide it',
@@ -461,7 +473,7 @@ export const blogArticles: BlogArticle[] = [
         body: 'Match your situation to one line.',
         bullets: [
           `You run Square for payments: Square Loyalty, from Square Plus at ${phrases.en.squarePerMonthLocation}.`,
-          'You sell coffee only and want to test for free: Brewstamp, then $9/month after 50 stamps (as of Nov 2026).',
+          'You sell coffee only and want to test for free: Brewstamp, then $9/month after 50 stamps (checked 28 Dec 2026).',
           'You want the card in Apple or Google Wallet and no app at all: Loopy Loyalty at $25/month.',
           `You run a cafe, pub or bar, want no POS change and want to push offers: Scan Perks at ${phrases.en.starterPerMonth}.`,
           'You want a fully custom build: LoyaltyPass, from $9,500.',
@@ -516,7 +528,7 @@ export const blogArticles: BlogArticle[] = [
       {
         question: 'Is Scan Perks a Brewstamp alternative?',
         answer:
-          `Yes, for cafes that also want pubs and bars. Brewstamp is coffee-only: free for the first 50 stamps, then $9/month (as of Nov 2026), and customers do not install an app. Scan Perks is ${phrases.en.starterPerMonth}, customers scan a counter QR in its app, there is no POS, and it covers cafes, pubs and bars. ${phrases.en.trial} at app.scan-perks.com.`,
+          `Yes, for cafes that also want pubs and bars. Brewstamp is coffee-only: free for the first 50 stamps, then $9/month (checked 28 Dec 2026), and customers do not install an app. Scan Perks is ${phrases.en.starterPerMonth}, customers scan a counter QR in its app, there is no POS, and it covers cafes, pubs and bars. ${phrases.en.trial} at app.scan-perks.com.`,
       },
       {
         question: 'Which coffee shop loyalty program does not need a customer download?',
@@ -547,10 +559,10 @@ export const blogArticles: BlogArticle[] = [
   },
   {
     slug: 'best-mobile-loyalty-apps-coffee-shops-2026',
-    title: 'Coffee Shop Loyalty: Wallet Pass vs Customer App (2026)',
-    metaTitle: 'Coffee Shop Loyalty: Wallet Pass vs App (2026) | Scan Perks',
+    title: 'Mobile Rewards Program for Coffee Shops',
+    metaTitle: 'Mobile Rewards Program for Coffee Shops | Scan Perks',
     description:
-      `Do cafe guests need an app? Compare Wallet passes (Loopy, LoyaltyPass), Square checkout, and installed apps (Scan Perks, ${phrases.en.starterPerMo}). Checked ${phrases.en.checkedOn}.`,
+      `Mobile rewards program for coffee shops: Wallet pass, Square checkout, or an installed app. Scan Perks is ${phrases.en.starterPerMo} after a ${phrases.en.trial}, ${phrases.en.noCard}.`,
     keywords: [
       'cafe loyalty app no download',
       'coffee shop loyalty without app',
@@ -560,7 +572,7 @@ export const blogArticles: BlogArticle[] = [
     publishedAt: '2026-01-10',
     updatedAt: '2026-11-28',
     answer:
-      `A customer joins your coffee shop loyalty program one of three ways: a Wallet pass (Loopy, LoyaltyPass) with no extra app, Square checkout by phone number, or an installed app (Scan Perks, ${phrases.en.starterPerMonth} after a ${phrases.en.trial}) that needs one install per customer. The five-tool price comparison is in the main guide.`,
+      `A mobile rewards program for coffee shops lets a regular join one of three ways: a Wallet pass (Loopy, LoyaltyPass) with no extra app, Square checkout by phone number, or an installed app (Scan Perks, ${phrases.en.starterPerMonth} after a ${phrases.en.trial}) that needs one install per customer. The five-tool price comparison is in the main guide. Owners who want the commercial cafe loyalty app should use /cafe-loyalty-app/.`,
     sections: [
       {
         heading: 'The three ways a customer can join',
@@ -574,7 +586,7 @@ export const blogArticles: BlogArticle[] = [
       },
       {
         heading: 'What an app download costs you, and what it buys',
-        body: 'At a busy counter, every extra step costs sign-ups: finding the app, installing it, creating an account. That is the real cost of app-based loyalty. What it buys is a direct line to the customer: push offers for slow days, birthday treats, happy-hour double stamps. With Scan Perks, pointing the phone camera at your QR opens your venue page with the reward and an app link. That page does not add a stamp; the scan inside the app does.',
+        body: 'At a busy counter, every extra step costs sign-ups: finding the app, installing it, creating an account. That is the real cost of app-based loyalty. What it buys is a direct line to the customer: push offers for slow days, birthday treats, and happy-hour offers. Each customer still gets at most one stamp per venue per day. With Scan Perks, pointing the phone camera at your QR opens your venue page with the reward and an app link. That page does not add a stamp; the scan inside the app does.',
       },
       {
         heading: 'How to decide in two questions',
@@ -608,7 +620,7 @@ export const blogArticles: BlogArticle[] = [
       {
         question: 'Is a Wallet pass better than an app for coffee shop loyalty?',
         answer:
-          `A Wallet pass skips the app install but gives you fewer ways to reach the customer later. An app costs one install and lets you push offers. Loopy Loyalty ($25/month) is Wallet-first. Brewstamp ($9/month after 50 stamps, as of Nov 2026) opens in the browser. Scan Perks (${phrases.en.starterPerMonth}) is app-based.`,
+          `A Wallet pass skips the app install but gives you fewer ways to reach the customer later. An app costs one install and lets you push offers. Loopy Loyalty ($25/month) is Wallet-first. Brewstamp ($9/month after 50 stamps, checked 28 Dec 2026) opens in the browser. Scan Perks (${phrases.en.starterPerMonth}) is app-based.`,
       },
       {
         question: 'What happens when a customer points the phone camera at a Scan Perks QR?',

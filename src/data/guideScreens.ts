@@ -78,7 +78,7 @@ export const guideScreens = {
     height: 2154,
     title: 'Happy hour + rewards',
     caption:
-      'Schedule double-stamp windows for quiet hours and set how many stamps earn your reward (for example 8 for a free pizza).',
+      'Schedule a happy-hour offer for quiet hours and set how many stamps earn your reward (for example 8 for a free pizza). Each customer still gets at most one stamp per venue per day.',
     alt: 'Scan Perks Happy Hour Boost schedule and loyalty program settings with 8 stamps for a free pizza',
   },
   createOffer: {

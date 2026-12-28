@@ -61,12 +61,12 @@ export const localizedVerticals: LocalizedPageDef[] = [
       },
       de: {
         slug: 'treueprogramm-cafes',
-        metaTitle: `Treueprogramm Cafés: QR-App — ${phrases.de.starterPerMonth} | Scan Perks`,
-        description: `Treueprogramm Cafés: Theken-QR, Stempel in der App, kein POS. ${phrases.de.trialDays} testen (${phrases.de.noCard}), Starter ${phrases.de.starterPerMonth} (${phrases.de.scans}).`,
-        h1: 'Treueprogramm Cafés: Digitale QR-Stempelkarte',
-        heroLine: `QR-Stempelkarte für unabhängige Cafés — Starter ${phrases.de.starterPerMonth} (${phrases.de.scans}), ${phrases.de.trialDays} testen (${phrases.de.noCard}).`,
+        metaTitle: 'Treueprogramm für Cafés: QR-Stempelkarte | Scan Perks',
+        description: `Treueprogramm für Cafés und Café-Treueprogramm: Theken-QR, Stempel in der App, kein POS. ${phrases.de.trialDays} testen (${phrases.de.noCard}), Starter ${phrases.de.starterPerMonth}.`,
+        h1: 'Treueprogramm für Cafés',
+        heroLine: `Café-Treueprogramm und Loyalty-App für unabhängige Cafés — Starter ${phrases.de.starterPerMonth} (${phrases.de.scans}), ${phrases.de.trialDays} testen (${phrases.de.noCard}).`,
         directAnswer:
-          `Scan Perks ist ein digitales Treueprogramm für Cafés: Du druckst einen Theken-QR, Gäste sammeln Stempel ausschließlich in der kostenlosen Scan-Perks-App (iOS/Android) — z. B. 8 Stempel für 1 Gratis-Kaffee. Verwaltung im Browser auf app.scan-perks.com, ohne Kassensystem, 1 Standort pro Login. ${phrases.de.trialDays} testen (${phrases.de.noCard}), danach ${phrases.de.starterPerMonth} für ${phrases.de.scans}.`,
+          `Ein Treueprogramm für Cafés belohnt Stammgäste mit Stempeln. Scan Perks: Du druckst einen Theken-QR, Gäste sammeln Stempel ausschließlich in der kostenlosen Scan-Perks-App (iOS/Android) — z. B. 8 Stempel für 1 Gratis-Kaffee. Verwaltung im Browser auf app.scan-perks.com, ohne Kassensystem, 1 Standort pro Login. ${phrases.de.trialDays} testen (${phrases.de.noCard}), danach ${phrases.de.starterPerMonth} für ${phrases.de.scans}. Pub- und Bar-Suchen gehören auf /de/treueprogramm-bars/. Allgemeine QR-Suchen auf /de/qr-treueprogramm/.`,
         bullets: ['Treueprogramm Cafés', 'Stempel in der App', '1 Standort pro Login', phrases.de.starterPerMonth],
         sections: [
           {
@@ -116,7 +116,11 @@ export const localizedVerticals: LocalizedPageDef[] = [
             answer: `Für ein Café kostet Scan Perks ${phrases.de.orPerMonth}, nach ${phrases.de.trialDays} Test (${phrases.de.noCard}). Die Kosten für die Gratis-Getränke kommen dazu.`,
           },
         ],
-        keywords: ['Treueprogramm Cafés', 'digitales Treueprogramm Café', 'Treueprogramm Café App'],
+        keywords: ['Treueprogramm für Cafés', 'Café-Treueprogramm', 'Treueprogramm Cafés', 'Loyalty-App für Cafés'],
+        relatedLinks: [
+          { href: '/de/treueprogramm-bars/', label: 'Pub-Treueprogramm und Bar-Treueprogramm' },
+          { href: '/de/qr-treueprogramm/', label: 'QR-Treueprogramm' },
+        ],
       },
       fr: {
         slug: 'programme-fidelite-cafes',
@@ -251,12 +255,12 @@ export const localizedVerticals: LocalizedPageDef[] = [
       },
       de: {
         slug: 'treueprogramm-bars',
-        metaTitle: 'Bar-Treueprogramm und Pub-Treueprogramm | Scan Perks',
-        description: `Bar-Treueprogramm und Pub-Treueprogramm mit Theken-QR. Stempel nur in der Scan-Perks-App, ohne POS. ${phrases.de.trialDays} testen (${phrases.de.noCard}), ab ${phrases.de.starterPerMonth}.`,
-        h1: 'Bar-Treueprogramm und Pub-Treueprogramm',
-        heroLine: `QR-Stempelkarte für unabhängige Bars und Pubs — ab ${phrases.de.starterPerMonth}.`,
+        metaTitle: 'Pub-Treueprogramm und Bar-Treueprogramm | Scan Perks',
+        description: `Pub-Treueprogramm und Bar-Treueprogramm mit Theken-QR. Stempel nur in der Scan-Perks-App, ohne POS. ${phrases.de.trialDays} testen (${phrases.de.noCard}), ab ${phrases.de.starterPerMonth}.`,
+        h1: 'Pub-Treueprogramm und Bar-Treueprogramm',
+        heroLine: `Treuekarten für Pubs und Bars — QR an der Theke, ab ${phrases.de.starterPerMonth}.`,
         directAnswer:
-          `Ein Bar-Treueprogramm belohnt Stammgäste nach Besuchen. Scan Perks: ein QR an der Bar, Stempel nur in der installierten Scan-Perks-App, ein Stempel pro Gast und Tag. Ab ${phrases.de.starterPerMonth}, ohne POS. Die Handykamera allein gibt keinen Stempel.`,
+          `Ein Pub-Treueprogramm oder Bar-Treueprogramm belohnt Stammgäste nach Besuchen. Scan Perks: ein QR an der Bar, Stempel nur in der installierten Scan-Perks-App, ein Stempel pro Gast und Tag. Ab ${phrases.de.starterPerMonth}, ohne POS. Die Handykamera allein gibt keinen Stempel. Café-Suchen gehören auf /de/treueprogramm-cafes/. Allgemeine QR-Suchen auf /de/qr-treueprogramm/.`,
         bullets: ['Digitale Karte', 'Happy-Hour-Push', 'Freigetränke', phrases.de.starterPerMonth],
         sections: [
           {
@@ -270,7 +274,11 @@ export const localizedVerticals: LocalizedPageDef[] = [
             answer: `Belohnungen für Stammgäste. Scan Perks per QR — ab ${phrases.de.starterPerMonth}, ohne POS.`,
           },
         ],
-        keywords: ['Treueprogramm Bar', 'Treueprogramm Pub'],
+        keywords: ['Pub-Treueprogramm', 'Bar-Treueprogramm', 'Treuekarten für Pubs', 'Bar Treue-App'],
+        relatedLinks: [
+          { href: '/de/treueprogramm-cafes/', label: 'Treueprogramm für Cafés' },
+          { href: '/de/qr-treueprogramm/', label: 'QR-Treueprogramm' },
+        ],
       },
       fr: {
         slug: 'programme-fidelite-bars',
@@ -362,12 +370,12 @@ export const localizedVerticals: LocalizedPageDef[] = [
       },
       de: {
         slug: 'qr-treueprogramm',
-        metaTitle: 'QR-Treueprogramm: Stempel per QR-Code | Scan Perks',
-        description: `QR-Treueprogramm für Cafés und Bars: ein gedruckter Code, Stempel nur in der App, ohne POS. ${phrases.de.trialDays} testen (${phrases.de.noCard}), danach ab ${phrases.de.starterPerMonth}.`,
-        h1: 'QR-Treueprogramm für Cafés und Bars',
-        heroLine: `Loyalty-QR für Cafés und Bars — ab ${phrases.de.starterPerMonth}.`,
+        metaTitle: 'QR-Treueprogramm: digitale Stempelkarte | Scan Perks',
+        description: `QR-Treueprogramm und digitale Stempelkarte: ein gedruckter Code, Stempel nur in der App, ohne POS. ${phrases.de.trialDays} testen (${phrases.de.noCard}), danach ab ${phrases.de.starterPerMonth}.`,
+        h1: 'QR-Treueprogramm: Stempel per QR-Code',
+        heroLine: `Allgemeines QR-Treueprogramm und Stempelkarte — ab ${phrases.de.starterPerMonth}.`,
         directAnswer:
-          `Mit einem QR-Treueprogramm scannen Gäste den Venue-Code und sammeln Belohnungen. Scan Perks: einzigartiger QR, digitale Karte, Analytics — ${phrases.de.starterPerMonth}, ohne POS.`,
+          `Ein QR-Treueprogramm ist eine digitale Stempelkarte: Gäste scannen den Venue-Code und sammeln Belohnungen. Scan Perks: einzigartiger QR, Stempel nur in der installierten App, Analytics — ${phrases.de.starterPerMonth}, ohne POS. Café-Suchen gehören auf /de/treueprogramm-cafes/. Pub- und Bar-Suchen auf /de/treueprogramm-bars/.`,
         bullets: ['Einzigartiger QR', 'Digitale Karte', 'Kein POS', '5 Min.'],
         sections: [],
         faqs: [
@@ -376,7 +384,11 @@ export const localizedVerticals: LocalizedPageDef[] = [
             answer: `Gäste scannen den QR und sammeln Prämien. Scan Perks ab ${phrases.de.starterPerMonth} für Cafés und Bars.`,
           },
         ],
-        keywords: ['QR Treueprogramm', 'QR Stempelkarte'],
+        keywords: ['QR-Treueprogramm', 'QR Stempelkarte', 'digitale Stempelkarte'],
+        relatedLinks: [
+          { href: '/de/treueprogramm-cafes/', label: 'Treueprogramm für Cafés' },
+          { href: '/de/treueprogramm-bars/', label: 'Pub-Treueprogramm und Bar-Treueprogramm' },
+        ],
       },
       fr: {
         slug: 'programme-fidelite-qr',

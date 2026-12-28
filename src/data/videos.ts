@@ -19,16 +19,16 @@ export const promoVideos: PromoVideo[] = [
     src: '/videos/scan-perks-promo-9x16.mp4',
     poster: '/videos/scan-perks-promo-9x16.jpg',
     duration: 'PT37S',
-    uploadDate: '2026-09-29',
+    uploadDate: '2026-09-29T00:00:00Z',
   },
   {
     id: 'after-hours',
     title: 'Scan Perks after hours — bar QR stamps in the Scan Perks app',
     description:
-      'Replace paper stamp cards with a bar QR. Regulars open the Scan Perks app, tap Scan, and collect stamps toward a free drink. When a night is quiet, send an offer like double stamps till 6 pm.',
+      'Replace paper stamp cards with a bar QR. Regulars open the Scan Perks app, tap Scan, and collect stamps toward a free drink. When a night is quiet, send members a happy-hour offer.',
     src: '/videos/scan-perks-after-hours-9x16.mp4',
     poster: '/videos/scan-perks-after-hours-9x16.jpg',
     duration: 'PT44S',
-    uploadDate: '2026-09-29',
+    uploadDate: '2026-09-29T00:00:00Z',
   },
 ];

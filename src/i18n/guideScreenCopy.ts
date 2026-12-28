@@ -54,7 +54,7 @@ const es: Record<GuideScreenId, GuideScreenCopy> = {
   happyHour: {
     title: 'Happy hour + recompensas',
     caption:
-      'Programa ventanas de doble sello en horas bajas y define cuántos sellos dan la recompensa (por ejemplo 8 para una pizza gratis).',
+      'Programa una oferta de happy hour en horas bajas y define cuántos sellos dan la recompensa (por ejemplo 8 para una pizza gratis). Cada cliente sigue sumando como máximo un sello por local y día.',
     alt: 'Horario Happy Hour Boost y ajustes del programa de fidelización con 8 sellos por una pizza gratis',
   },
   createOffer: {
@@ -105,7 +105,7 @@ const de: Record<GuideScreenId, GuideScreenCopy> = {
   happyHour: {
     title: 'Happy Hour + Belohnungen',
     caption:
-      'Plane Doppelstempel-Fenster für ruhige Stunden und lege fest, wie viele Stempel die Belohnung bringen (z. B. 8 für eine gratis Pizza).',
+      'Plane ein Happy-Hour-Angebot für ruhige Stunden und lege fest, wie viele Stempel die Belohnung bringen (z. B. 8 für eine gratis Pizza). Jeder Gast erhält weiterhin höchstens einen Stempel pro Standort und Tag.',
     alt: 'Scan-Perks Happy-Hour-Boost-Plan und Loyalty-Einstellungen mit 8 Stempeln für eine gratis Pizza',
   },
   createOffer: {
@@ -156,7 +156,7 @@ const fr: Record<GuideScreenId, GuideScreenCopy> = {
   happyHour: {
     title: 'Happy hour + récompenses',
     caption:
-      'Planifiez des fenêtres double tampon aux heures calmes et définissez combien de tampons ouvrent la récompense (par ex. 8 pour une pizza offerte).',
+      'Planifiez une offre happy hour aux heures calmes et définissez combien de tampons ouvrent la récompense (par ex. 8 pour une pizza offerte). Chaque client garde au plus un tampon par établissement et par jour.',
     alt: 'Planning Happy Hour Boost Scan Perks et paramètres du programme avec 8 tampons pour une pizza offerte',
   },
   createOffer: {
@@ -207,7 +207,7 @@ const it: Record<GuideScreenId, GuideScreenCopy> = {
   happyHour: {
     title: 'Happy hour + premi',
     caption:
-      'Programma finestre a doppio timbro nelle ore lente e definisci quanti timbri danno il premio (ad esempio 8 per una pizza gratis).',
+      'Programma un’offerta happy hour nelle ore lente e definisci quanti timbri danno il premio (ad esempio 8 per una pizza gratis). Ogni cliente riceve comunque al massimo un timbro per locale al giorno.',
     alt: 'Programma Happy Hour Boost Scan Perks e impostazioni loyalty con 8 timbri per una pizza gratis',
   },
   createOffer: {

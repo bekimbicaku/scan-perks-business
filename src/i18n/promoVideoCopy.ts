@@ -21,7 +21,7 @@ const es: Record<PromoVideoId, PromoVideoCopy> = {
   'after-hours': {
     title: 'Scan Perks de noche — fidelización para bares, pubs y cafeterías nocturnas',
     description:
-      'Sustituye las cartillas de papel por un QR que los clientes escanean en la barra. Cada visita queda registrada y, si la noche está floja, envías una oferta como doble sello hasta las 18:00. Convierte primeras visitas en habituales con Scan Perks.',
+      'Sustituye las cartillas de papel por un QR que los clientes escanean en la barra. Cada visita queda registrada y, si la noche está floja, envías una oferta de happy hour. Cada cliente suma como máximo un sello al día. Convierte primeras visitas en habituales con Scan Perks.',
   },
 };
 
@@ -33,7 +33,7 @@ const de: Record<PromoVideoId, PromoVideoCopy> = {
   'after-hours': {
     title: 'Scan Perks nach Feierabend — Loyalty für Bars, Pubs und späte Cafés',
     description:
-      'Ersetze Papier-Stempelkarten durch einen QR, den Gäste an der Bar scannen. Jeder Besuch wird erfasst, und wenn es ruhig ist, schickst du ein Angebot wie Doppelstempel bis 18 Uhr. Mach aus Erstbesuchen Stammgäste mit Scan Perks.',
+      'Ersetze Papier-Stempelkarten durch einen QR, den Gäste an der Bar scannen. Jeder Besuch wird erfasst, und wenn es ruhig ist, schickst du ein Happy-Hour-Angebot. Jeder Gast erhält höchstens einen Stempel pro Tag. Mach aus Erstbesuchen Stammgäste mit Scan Perks.',
   },
 };
 
@@ -45,7 +45,7 @@ const fr: Record<PromoVideoId, PromoVideoCopy> = {
   'after-hours': {
     title: 'Scan Perks en soirée — fidélité pour bars, pubs et cafés tardifs',
     description:
-      'Remplacez les cartes tampon papier par un QR scanné au bar. Chaque visite est enregistrée et, quand la soirée est calme, vous envoyez une offre comme double tampon jusqu’à 18 h. Transformez les premières visites en habitués avec Scan Perks.',
+      'Remplacez les cartes tampon papier par un QR scanné au bar. Chaque visite est enregistrée et, quand la soirée est calme, vous envoyez une offre happy hour. Chaque client gagne au plus un tampon par jour. Transformez les premières visites en habitués avec Scan Perks.',
   },
 };
 
@@ -57,7 +57,7 @@ const it: Record<PromoVideoId, PromoVideoCopy> = {
   'after-hours': {
     title: 'Scan Perks di sera — loyalty per bar, pub e caffè notturni',
     description:
-      'Sostituisci le tessere di cartone con un QR che i clienti scansionano al bancone. Ogni visita è registrata e, se la serata è lenta, invii un’offerta come doppio timbro fino alle 18. Trasforma le prime visite in abituali con Scan Perks.',
+      'Sostituisci le tessere di cartone con un QR che i clienti scansionano al bancone. Ogni visita è registrata e, se la serata è lenta, invii un’offerta happy hour. Ogni cliente riceve al massimo un timbro al giorno. Trasforma le prime visite in abituali con Scan Perks.',
   },
 };
 

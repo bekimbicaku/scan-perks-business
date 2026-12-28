@@ -5,10 +5,10 @@ import { phrases, siteFacts } from './site-facts';
 export const keywordLandings: LoyaltyPage[] = [
   {
     slug: 'cafe-loyalty-app',
-    title: 'Cafe Loyalty App: QR Stamp Card for Coffee Shop Owners',
-    metaTitle: `Cafe Loyalty App for Coffee Shops — ${phrases.en.starterPerMo}`,
+    title: 'Cafe Loyalty App for Coffee Shop Owners',
+    metaTitle: `Cafe Loyalty App for Coffee Shop Owners | Scan Perks`,
     description:
-      `Cafe loyalty app for owners: counter QR, stamps in the installed Scan Perks app, ${phrases.en.trial} (${phrases.en.noCard}), then ${phrases.en.starterPerMo} for ${phrases.en.scans}. No POS.`,
+      `Cafe loyalty app for coffee shop owners: counter QR, stamps in the installed Scan Perks app, ${phrases.en.trial} (${phrases.en.noCard}), then ${phrases.en.starterPerMo}. No POS.`,
     primaryKeyword: 'cafe loyalty app',
     heroSeoLine:
       `Print one QR for the counter. Regulars stamp in the Scan Perks app. You pick the reward and run it from a browser.`,
@@ -102,7 +102,7 @@ export const keywordLandings: LoyaltyPage[] = [
       },
       {
         heading: 'Scan Perks vs Brewstamp, Loopy and Square Loyalty',
-        body: `Choose Square Loyalty if you already run Square: it is included in Square Plus at ${phrases.en.squarePerMonthLocation}. Choose Loopy Loyalty if you only want an Apple or Google Wallet stamp card ($25/month). Choose Brewstamp for a coffee-only card with no customer app: free for the first 50 stamps, then $9/month (as of Nov 2026). Choose Scan Perks if you also run a pub or bar, or want to push offers to members through an app they installed. Prices checked ${phrases.en.checkedOn}; check each vendor before you buy.`,
+        body: `Choose Square Loyalty if you already run Square: it is included in Square Plus at ${phrases.en.squarePerMonthLocation}. Choose Loopy Loyalty if you only want an Apple or Google Wallet stamp card ($25/month). Choose Brewstamp for a coffee-only card with no customer app: free for the first 50 stamps, then $9/month (checked 28 Dec 2026). Choose Scan Perks if you also run a pub or bar, or want to push offers to members through an app they installed. Prices checked ${phrases.en.checkedOn}; check each vendor before you buy.`,
         links: [
           { href: '/blog/best-coffee-loyalty-programs/', label: 'Best loyalty program for coffee shops (2026)' },
           { href: '/brewstamp-alternative/', label: 'Brewstamp alternative' },
@@ -164,7 +164,7 @@ export const keywordLandings: LoyaltyPage[] = [
       {
         question: 'Scan Perks vs Brewstamp: which cafe loyalty app?',
         answer:
-          `Brewstamp is coffee-only: free for the first 50 stamps, then $9/month (as of Nov 2026), and customers do not install an app. Scan Perks is ${phrases.en.starterPerMonth}, uses a counter QR with no POS, also covers pubs and bars, and needs customers to use the Scan Perks app. See /brewstamp-alternative/.`,
+          `Brewstamp is coffee-only: free for the first 50 stamps, then $9/month (checked 28 Dec 2026), and customers do not install an app. Scan Perks is ${phrases.en.starterPerMonth}, uses a counter QR with no POS, also covers pubs and bars, and needs customers to use the Scan Perks app. See /brewstamp-alternative/.`,
       },
       {
         question: 'How many stamps should a coffee loyalty card have?',
@@ -176,27 +176,27 @@ export const keywordLandings: LoyaltyPage[] = [
   },
   {
     slug: 'pub-loyalty-scheme',
-    title: 'Pub Loyalty Scheme: How to Run a Stamp Scheme for Your Pub',
-    metaTitle: `Pub Loyalty Scheme for UK Pubs — ${phrases.en.starterPerMo}`,
+    title: 'Set Up a Pub Loyalty Scheme for Your UK Pub',
+    metaTitle: `Set Up a Pub Loyalty Scheme for UK Pubs | Scan Perks`,
     description:
-      `UK pub loyalty scheme from one bar QR: free pint after 10 stamps, one stamp per visit per day. ${phrases.en.trial}, ${phrases.en.noCard}, then ${phrases.en.starterPerMo}. Billed in USD.`,
+      `UK pub loyalty scheme you can set up between shifts: one bar QR, one stamp per visit per day, no POS. ${phrases.en.trial}, ${phrases.en.noCard}, then ${phrases.en.starterPerMo}.`,
     primaryKeyword: 'pub loyalty scheme',
     heroSeoLine:
-      `One bar QR, one reward rule, double stamps on quiet nights. Set it up in a browser and print the poster.`,
+      `UK pub loyalty scheme: one bar QR, one reward rule, one stamp per visit. Set it up in a browser and print the poster.`,
     quickAnswer:
-      `A pub loyalty scheme is the offer you give regulars: the reward, the number of visits, and how staff hand it over. With Scan Perks you print one bar QR and set a rule such as a free pint after 10 stamps; regulars scan it in the free app. Starter is ${phrases.en.starterPerMonth} after a ${phrases.en.trial}, ${phrases.en.noCard}.`,
+      `A pub loyalty scheme is the offer you give regulars: the reward, the number of visits, and how staff hand it over. With Scan Perks you print one bar QR and set a rule such as a free pint after 10 stamps; regulars scan it in the free app. Each regular gets at most one stamp per day. Starter is ${phrases.en.starterPerMonth} after a ${phrases.en.trial}, ${phrases.en.noCard}.`,
     keywordCluster: [
       'pub loyalty scheme',
       'pub loyalty program',
       'loyalty scheme for pubs',
       'pub loyalty scheme ideas',
     ],
-    highlights: ['Bar QR stamp card', 'Happy-hour double stamps', phrases.en.oneVenuePerLogin, 'No POS'],
+    highlights: ['Bar QR stamp card', 'One stamp per visit per day', phrases.en.oneVenuePerLogin, 'No POS'],
     featureBullets: [
       'Pub loyalty scheme via one QR scan at the bar',
       'Digital card on the regular’s phone',
       'Free-drink reward you configure',
-      'Double stamps on the days and hours you choose',
+      'One stamp per customer per venue per day',
       'Offers pushed to members',
       'Visit analytics for your regulars',
     ],
@@ -207,7 +207,7 @@ export const keywordLandings: LoyaltyPage[] = [
         bullets: [
           'The reward: a free pint or soft drink is the usual UK pub offer.',
           'The threshold: 10 stamps is common. Regulars who come twice a week earn it in about five weeks.',
-          'The quiet night: pick one evening where every scan counts double.',
+          'The quiet night: pick one evening and push a happy-hour offer to members.',
         ],
       },
       {
@@ -216,12 +216,12 @@ export const keywordLandings: LoyaltyPage[] = [
           'The bar QR is on the counter. Staff say: “Open Scan Perks, tap Scan, point it at this.”',
           'Each regular gets one stamp per visit. Scanning twice in a day adds nothing.',
           'A full card shows a reward QR in the app. You scan it from the Scan Perks app signed in as the venue, and it works once.',
-          'On your quiet night, double stamps apply automatically in the hours you set.',
+          'On your quiet night, send members a happy-hour offer. Each regular still gets at most one stamp that day.',
         ],
       },
       {
         heading: 'Designing the scheme: threshold, reward, quiet nights',
-        body: 'Keep the rule one sentence long. A free pint after 10 stamps is easy for staff to say and for regulars to remember. Use happy hour for quiet nights: set it to, say, Tuesday 7–11pm and each scan in that window counts double. Turn on birthday treats for members who add a birthday. Do not change the reward every week.',
+        body: 'Keep the rule one sentence long. A free pint after 10 stamps is easy for staff to say and for regulars to remember. Use a happy-hour push for quiet nights, for example Tuesday 7–11pm. Each regular still gets at most one stamp per day. Turn on birthday treats for members who add a birthday. Do not change the reward every week.',
       },
       {
         heading: 'Pub loyalty scheme vs paper punch cards',
@@ -275,7 +275,7 @@ export const keywordLandings: LoyaltyPage[] = [
     ],
     comparison: [
       { feature: 'Pub loyalty card', scanPerks: 'Digital QR', traditional: 'Paper card', enterprise: 'App + card' },
-      { feature: 'Happy-hour double stamps', scanPerks: 'Included', traditional: 'No', enterprise: 'Varies' },
+      { feature: 'Happy-hour push offers', scanPerks: 'Included', traditional: 'No', enterprise: 'Varies' },
       { feature: 'Monthly cost', scanPerks: phrases.en.rangeBare, traditional: 'Free', enterprise: 'Varies by vendor' },
       { feature: 'Lost cards', scanPerks: 'Never', traditional: 'Often', enterprise: 'Rare' },
     ],
@@ -292,7 +292,7 @@ export const keywordLandings: LoyaltyPage[] = [
       {
         question: 'What is the best pub loyalty scheme for small pubs?',
         answer:
-          `One that staff can explain in a sentence and that needs no new till. Scan Perks is a QR stamp scheme with double-stamp nights and no POS, ${phrases.en.starterPerMonth} after a ${phrases.en.trial}.`,
+          `One that staff can explain in a sentence and that needs no new till. Scan Perks is a QR stamp scheme with one stamp per visit per day and no POS, ${phrases.en.starterPerMonth} after a ${phrases.en.trial}.`,
       },
       {
         question: 'Is a pub loyalty scheme allowed under UK licensing rules?',
@@ -302,7 +302,7 @@ export const keywordLandings: LoyaltyPage[] = [
       {
         question: 'What reward works best for a pub loyalty scheme?',
         answer:
-          'A free pint or soft drink after 10 visits is the most common, because staff can explain it in one sentence. Add double stamps on a quiet night with Scan Perks happy hour.',
+          'A free pint or soft drink after 10 visits is the most common, because staff can explain it in one sentence. On a quiet night, push a happy-hour offer. Each regular still gets one stamp that day.',
       },
       {
         question: 'Can I run a pub loyalty scheme without changing my till?',
@@ -315,14 +315,14 @@ export const keywordLandings: LoyaltyPage[] = [
       },
     ],
     supportingPosts: ['bar-customer-retention-tips', 'pub-loyalty-scheme-ideas'],
-    localMarkets: ['Independent pubs', 'UK free houses', 'US sports bars', 'Craft beer bars'],
+    localMarkets: ['Independent UK pubs', 'UK free houses', 'Country pubs', 'Town-centre pubs'],
   },
   {
     slug: 'pub-loyalty-card',
-    title: 'Pub Loyalty Card: A Digital Stamp Card for Pub Owners',
-    metaTitle: `Pub Loyalty Card for UK Locals — ${phrases.en.starterPerMo}`,
+    title: 'Digital Pub Loyalty Cards for UK Pubs',
+    metaTitle: `Digital Pub Loyalty Cards for UK Pubs | Scan Perks`,
     description:
-      `Replace paper pub loyalty cards with one bar QR. Regulars stamp pints in the Scan Perks app. ${phrases.en.trial}, ${phrases.en.noCard}, then ${phrases.en.starterPerMo}. USD billing.`,
+      `Pub loyalty cards for UK pubs: replace paper with one bar QR. Regulars stamp in the Scan Perks app. ${phrases.en.trial}, ${phrases.en.noCard}, then ${phrases.en.starterPerMo}.`,
     primaryKeyword: 'pub loyalty card',
     heroSeoLine:
       `Replace paper punch cards with one QR on the bar. Regulars stamp in the Scan Perks app; you pick the free drink.`,
@@ -339,7 +339,7 @@ export const keywordLandings: LoyaltyPage[] = [
       'Digital pub loyalty card on the regular’s phone (iOS and Android)',
       'One bar QR, no card printing or reordering',
       'Free-drink reward when the stamp threshold is met',
-      'Double stamps on the nights you choose',
+      'One stamp per customer per venue per day',
       'Owner dashboard with a list of regulars',
       `${phrases.en.starterPerMonth} Starter after a ${phrases.en.trial}`,
     ],
@@ -352,7 +352,7 @@ export const keywordLandings: LoyaltyPage[] = [
           'The regular orders. Staff say: “Open Scan Perks, tap Scan, point it at this. Ten visits and the pint is on us.”',
           'The first scan opens their card. After that, one stamp per visit; more scans on the same day add nothing.',
           'When the card is full, the regular shows a reward QR in the app. You scan it from the Scan Perks app signed in as the venue, and each reward can be used once.',
-          'On a quiet Tuesday, you switch on double stamps for that evening from app.scan-perks.com.',
+          'On a quiet Tuesday, you can push a happy-hour offer from app.scan-perks.com. Each regular still gets one stamp that day.',
         ],
       },
       {
@@ -372,7 +372,7 @@ export const keywordLandings: LoyaltyPage[] = [
         heading: 'Pub loyalty card ideas that work',
         bullets: [
           'Free pint (or soft drink) after 10 stamps: the classic, and the easiest for staff to explain.',
-          'Quiz night: set happy hour to that evening so every scan counts double.',
+          'Quiz night: push a happy-hour offer that evening. Each regular still gets one stamp.',
           'Birthday drink: leave birthday treats on for members who add a birthday.',
           'Pick one reward and keep it for a few months. Changing it weekly confuses regulars.',
         ],
@@ -404,9 +404,9 @@ export const keywordLandings: LoyaltyPage[] = [
         links: [{ href: '/pricing/', label: 'Starter vs Growth' }],
       },
       {
-        heading: 'Bar loyalty cards in the US',
-        body: 'US owners say “bar loyalty card” or “bar loyalty program” for the same thing: a stamp card for regulars at the bar. The product is identical. The US-worded guide is the bar loyalty program page.',
-        links: [{ href: '/bar-loyalty-program/', label: 'Bar loyalty programs' }],
+        heading: 'US bars: use the bar loyalty program page',
+        body: 'This page is for UK pub loyalty cards. US owners searching for a bar loyalty card or bar loyalty program should use the US bar page. The product is the same QR stamp card.',
+        links: [{ href: '/bar-loyalty-program/', label: 'Bar loyalty programs for US bars' }],
       },
     ],
     comparison: [
@@ -432,8 +432,8 @@ export const keywordLandings: LoyaltyPage[] = [
           `For an independent pub, a card staff can explain in one sentence. Scan Perks is a QR stamp card with analytics and push offers at ${phrases.en.starterPerMonth} after a ${phrases.en.trial}. Paper cards cost less but give no visit data.`,
       },
       {
-        question: 'Can I give double stamps on quiz night?',
-        answer: 'Yes. Scan Perks happy hour lets you choose days and hours; every scan in that window counts double.',
+        question: 'Can quiz night earn extra stamps?',
+        answer: 'No. Scan Perks gives at most one stamp per customer per venue per day. On quiz night you can push a happy-hour offer to members.',
       },
       {
         question: 'How do regulars redeem a free pint?',
@@ -447,23 +447,23 @@ export const keywordLandings: LoyaltyPage[] = [
       {
         question: 'Pub loyalty card vs pub loyalty scheme: what is the difference?',
         answer:
-          'The card is what the regular holds. The scheme is the whole offer: the rules, the reward, the happy-hour nights and how staff redeem it. Scan Perks covers both. See /pub-loyalty-scheme/.',
+          'The card is what the regular holds. The scheme is the whole offer: the rules, the reward, and how staff redeem it. Scan Perks covers both. See /pub-loyalty-scheme/.',
       },
     ],
     supportingPosts: ['bar-customer-retention-tips', 'pub-loyalty-scheme-ideas'],
-    localMarkets: ['UK pubs', 'US sports bars', 'Neighborhood bars', 'Craft beer bars'],
+    localMarkets: ['UK pubs', 'Independent locals', 'Free houses', 'Town-centre pubs'],
   },
   {
     slug: 'coffee-shop-loyalty-programs',
-    title: 'Types of Coffee Shop Loyalty Programs: Paper vs POS vs QR',
-    metaTitle: 'Types of Coffee Shop Loyalty Programs for Owners',
+    title: 'Coffee Shop Loyalty Programs for Independent Cafes',
+    metaTitle: `Coffee Shop Loyalty Program, ${phrases.en.trialShort} | Scan Perks`,
     description:
-      `Paper cards, Square points, Wallet passes, or a QR stamp app: how coffee shops pick a loyalty program. Scan Perks is ${phrases.en.starterPerMo} after a ${phrases.en.trialShort}, ${phrases.en.noCard}.`,
+      `Small cafe loyalty program: ${phrases.en.trial}, ${phrases.en.noCard}, then ${phrases.en.starterPerMo}. Stamp card at the till, no POS. Customers use the app. Not forever-free.`,
     primaryKeyword: 'coffee shop loyalty programs',
     heroSeoLine:
       `Owner QR stamp card for coffee shops — Starter ${phrases.en.starterPerMo} (${phrases.en.scans}) after a ${phrases.en.trialShort} with ${phrases.en.noCard}.`,
     quickAnswer:
-      `Coffee shop loyalty programs for independent owners are stamp cards you run at your till — not Starbucks Rewards for customers. Scan Perks is a counter QR stamp card: customers collect stamps in the free Scan Perks app toward a free drink you set. Owners manage the program at app.scan-perks.com with no POS change.`,
+      `A small cafe can start a loyalty program with a ${phrases.en.trial} and ${phrases.en.noCard}. Scan Perks is not a forever-free plan: after the trial, Starter is ${phrases.en.starterPerMonth}. Coffee shop loyalty programs for independent owners are stamp cards you run at your till — not Starbucks Rewards for customers. Customers collect stamps in the free Scan Perks app toward a free drink you set.`,
     keywordCluster: [
       'coffee shop loyalty programs',
       'coffee shop loyalty program',

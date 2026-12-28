@@ -34,15 +34,15 @@ export interface LoyaltyPage {
 export const loyaltyPages: LoyaltyPage[] = [
   {
     slug: 'bar-loyalty-program',
-    title: 'Bar Loyalty Program: QR Stamp Card for Bar Owners',
-    metaTitle: `Bar Loyalty Program for US Bars — ${phrases.en.starterPerMo}`,
+    title: 'Bar Loyalty Program: QR Stamp Card for US Bar Owners',
+    metaTitle: `Bar Loyalty Program and Bar Loyalty App | Scan Perks`,
     description:
-      `Bar loyalty program for US bar owners: bar QR stamp card, happy-hour double stamps, no POS. ${phrases.en.trial} (${phrases.en.noCard}), then ${phrases.en.starterPerMo} for ${phrases.en.scans}.`,
+      `Bar loyalty program for US bar owners: bar QR stamp card, one stamp per guest per day, no POS. ${phrases.en.trial} (${phrases.en.noCard}), then ${phrases.en.starterPerMo} for ${phrases.en.scans}.`,
     primaryKeyword: 'bar loyalty programs',
     heroSeoLine:
-      `US bar QR stamp card — Starter ${phrases.en.starterPerMo} (${phrases.en.scans}) after a ${phrases.en.trialShort} with ${phrases.en.noCard}.`,
+      `US bar loyalty app and stamp card — Starter ${phrases.en.starterPerMo} (${phrases.en.scans}) after a ${phrases.en.trialShort} with ${phrases.en.noCard}.`,
     quickAnswer:
-      `A bar loyalty program rewards regulars with a free drink after repeat visits. Scan Perks runs it from one bar QR scanned in the free app, with happy-hour double stamps and no POS. Starter is ${phrases.en.starterPerMonth} after a ${phrases.en.trial} with ${phrases.en.noCard}. This page is for US bars; UK pubs should read the pub loyalty card page.`,
+      `A bar loyalty program rewards regulars with a free drink after repeat visits. Scan Perks runs it from one bar QR scanned in the free app, with one stamp per customer per venue per day and no POS. Starter is ${phrases.en.starterPerMonth} after a ${phrases.en.trial} with ${phrases.en.noCard}. This page is for US bars. UK pubs should use the pub loyalty card or pub loyalty scheme pages.`,
     keywordCluster: [
       'bar loyalty programs',
       'bar loyalty program',
@@ -54,7 +54,7 @@ export const loyaltyPages: LoyaltyPage[] = [
     ],
     highlights: [
       'Bar QR stamp card',
-      'Happy-hour double stamps',
+      'One stamp per guest per day',
       phrases.en.oneVenuePerLogin,
       'No POS',
     ],
@@ -75,7 +75,7 @@ export const loyaltyPages: LoyaltyPage[] = [
           'A regular orders. Staff say: “Open Scan Perks, tap Scan, point it at this.”',
           'The guest gets one stamp per visit. Scanning again the same day adds nothing.',
           'A full card shows a reward QR in the app. You scan it from the Scan Perks app signed in as the venue, and it works once.',
-          'On a slow night, double stamps apply in the hours you set, and you can push an offer to members.',
+          'On a slow night, push a happy-hour offer to members. Each guest still gets at most one stamp that day.',
         ],
       },
       {
@@ -92,8 +92,8 @@ export const loyaltyPages: LoyaltyPage[] = [
         ],
       },
       {
-        heading: 'Fill slow nights with double stamps and one offer a week',
-        body: `Pick the quiet evening and set happy hour for it. Every scan in that window counts double. Send members one offer a week, such as trivia night, rather than a message every day. Growth is ${phrases.en.unlimitedScans}, which is about scans, not unlimited messages.`,
+        heading: 'Fill slow nights with one offer a week',
+        body: `Pick the quiet evening and send members one offer, such as trivia night, rather than a message every day. Each guest still gets at most one stamp per venue per day. Growth is ${phrases.en.unlimitedScans}, which is about scans, not unlimited messages.`,
       },
       {
         heading: 'What guests have to do',
@@ -114,8 +114,8 @@ export const loyaltyPages: LoyaltyPage[] = [
         ],
       },
       {
-        heading: 'Pub loyalty card and scheme: same product, UK wording',
-        body: 'UK owners search for a pub loyalty card or a pub loyalty scheme. It is the same QR stamp card, with the same setup and pricing.',
+        heading: 'UK pubs: use the pub loyalty card or scheme pages',
+        body: 'This page is for US bars. UK owners searching for a pub loyalty card or a pub loyalty scheme should use those UK pages. The product is the same QR stamp card.',
         links: [
           { href: '/pub-loyalty-card/', label: 'Pub loyalty card' },
           { href: '/pub-loyalty-scheme/', label: 'Pub loyalty scheme' },
@@ -138,7 +138,7 @@ export const loyaltyPages: LoyaltyPage[] = [
       {
         question: 'What are the best bar loyalty programs for independent bars?',
         answer:
-          `For independent US bars: Scan Perks — QR stamp card, happy-hour double stamps, visit tracking. ${phrases.en.trial} with ${phrases.en.noCard}, then Starter ${phrases.en.starterPerMonth} for ${phrases.en.scans}.`,
+          `For independent US bars: Scan Perks — QR stamp card, one stamp per guest per day, visit tracking. ${phrases.en.trial} with ${phrases.en.noCard}, then Starter ${phrases.en.starterPerMonth} for ${phrases.en.scans}.`,
       },
       {
         question: 'How does stamping work at a busy bar without slowing down service?',
@@ -158,7 +158,7 @@ export const loyaltyPages: LoyaltyPage[] = [
       {
         question: 'Looking for a UK pub loyalty card or pub loyalty scheme instead?',
         answer:
-          'It is the same QR stamp card and pricing. See our dedicated UK guides for pub loyalty cards and pub loyalty schemes.',
+          'Use the UK pages: pub loyalty card for card searches, pub loyalty scheme for scheme searches. This bar loyalty program page is written for US bars.',
       },
       {
         question: 'How do bar loyalty programs increase repeat visits?',
@@ -201,8 +201,11 @@ export const loyaltyPages: LoyaltyPage[] = [
         body: 'A restaurant loyalty program gives regulars a reason to come back. Scan Perks is a counter QR stamp card: diners collect stamps in the installed Scan Perks app, and you can push a slow-night offer to members. It does not publish repeat-visit percentages.',
         links: [
           { href: '/blog/how-to-increase-repeat-customers-restaurant/', label: 'How to increase repeat customers at a restaurant' },
+          { href: '/blog/how-to-increase-customers-restaurant-bar/', label: 'How to increase customers at a restaurant or bar' },
+          { href: '/blog/increase-restaurant-revenue-profits/', label: 'Increase restaurant revenue with loyalty' },
           { href: '/grow-restaurant-business/', label: 'Grow your restaurant business' },
           { href: '/blog/build-customer-trust-hospitality-business/', label: 'Build customer trust in hospitality' },
+          { href: '/loyalty-program-for-food-trucks/', label: 'Loyalty program for food trucks' },
         ],
       },
       {

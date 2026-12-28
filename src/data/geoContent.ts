@@ -20,7 +20,7 @@ export const directAnswers = {
   home:
     `Scan Perks is a QR stamp card for independent cafes, pubs, and bars. The venue prints one counter QR; customers scan it in the free Scan Perks app and collect stamps toward a reward the owner sets. Starter is ${phrases.en.starterPerMonth} after a ${phrases.en.trial} with ${phrases.en.noCard}. ${phrases.en.oneVenuePerLoginCap}; no POS.`,
   features:
-    'Scan Perks includes a counter QR, digital stamp cards with an owner-set reward, an optional welcome stamp, birthday treats, happy-hour double stamps, offers that are pushed to members, and visit analytics. It does not need POS integration or hardware — setup takes about 5 minutes at app.scan-perks.com. Customers use the Scan Perks app on iPhone or Android.',
+    'Scan Perks includes a counter QR, digital stamp cards with an owner-set reward, birthday treats, happy-hour offers, offers that are pushed to members, and visit analytics. It does not need POS integration or hardware — setup takes about 5 minutes at app.scan-perks.com. Customers collect at most one stamp per venue per day in the Scan Perks app on iPhone or Android.',
   pricing:
     `Scan Perks costs ${phrases.en.starterPerMonth} (Starter, ${phrases.en.scansUpTo}) or ${phrases.en.growthPerMonth} (Growth, ${phrases.en.unlimitedScans}). Every venue starts with a ${phrases.en.trial} with ${phrases.en.noCard}; no annual contract. Scan Perks is built for single-location independents.`,
   cafe:
@@ -28,7 +28,7 @@ export const directAnswers = {
   qr:
     'A QR code loyalty program is one code at the counter that customers scan to earn a stamp per visit. With Scan Perks the customer scans it in the free Scan Perks app; a phone camera opens the venue page with the reward and the app link. Owners run the venue at app.scan-perks.com — about 5 minutes, no POS.',
   bar:
-    `Scan Perks runs pub loyalty schemes and bar loyalty cards with a QR at the bar: regulars scan it in the Scan Perks app, collect stamps toward a free drink, and can earn double stamps during your happy hour. Owners manage the venue at app.scan-perks.com — no POS. It replaces paper and plastic pub loyalty cards.`,
+    `Scan Perks runs pub loyalty schemes and bar loyalty cards with a QR at the bar: regulars scan it in the Scan Perks app and collect one stamp per venue per day toward a free drink. Owners can push a happy-hour offer to members. The dashboard is at app.scan-perks.com — no POS. It replaces paper and plastic pub loyalty cards.`,
 } as const;
 
 export const platformStats = {
@@ -59,7 +59,7 @@ export const howItWorksSteps = [
   },
   {
     name: 'Bring regulars back',
-    text: 'Post an offer and members get a push notification. Turn on happy hour for double stamps in a slow window, and leave birthday treats on.',
+    text: 'Post an offer and members get a push notification. Send a happy-hour offer in a slow window, and leave birthday treats on. Each customer still gets at most one stamp per venue per day.',
   },
 ] as const;
 
@@ -81,7 +81,7 @@ export const scanPerksFeatureList = [
   'Customer apps: iOS and Android',
   'Owner setup and dashboard at app.scan-perks.com',
   'Visit analytics',
-  'Offers pushed to members, happy-hour double stamps, birthday treats',
+  'Offers pushed to members, happy-hour offers, birthday treats',
   'Listing in the Scan Perks app\'s Nearby list',
   'No POS integration or hardware required',
   `${phrases.en.trial} with ${phrases.en.noCard}; ${phrases.en.rangeBareMonth} after`,

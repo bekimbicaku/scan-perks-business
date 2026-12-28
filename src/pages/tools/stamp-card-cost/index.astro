@@ -9,8 +9,8 @@ const path = '/tools/stamp-card-cost/';
 ---
 
 <BaseLayout
-  title="Stamp Card Cost Calculator | Scan Perks"
-  description="Enter the stamps for a reward, the usual price, and how many rewards you expect to give. The page shows that arithmetic and labels it as your numbers."
+  title="Stamp Card Cost Calculator: Reward Maths | Scan Perks"
+  description={`Work out stamp-card reward cost from stamps, usual price, and expected redemptions. Your numbers only. Then try Scan Perks with a ${phrases.en.trial}, ${phrases.en.noCard}.`}
   path={path}
   breadcrumbs={[
     { name: 'Home', path: '/' },
@@ -22,10 +22,10 @@ const path = '/tools/stamp-card-cost/';
   <section class="page-hero">
     <div class="container reveal">
       <span class="section__label">Free tool</span>
-      <h1 class="page-hero__title">Stamp card cost</h1>
+      <h1 class="page-hero__title">Stamp Card Cost Calculator</h1>
       <p class="page-hero__desc">
-        Type how many stamps a reward takes, the usual price, and how many rewards you expect to give.
-        The page multiplies those numbers and labels them as yours.
+        A stamp card cost calculator multiplies the stamps a reward takes, the usual price, and how many rewards you expect to give.
+        The page labels those figures as yours. Scan Perks itself is {phrases.en.starterPerMo} after a {phrases.en.trial}.
       </p>
       <div class="hero__actions" style="justify-content:center; margin-top:1.5rem;">
         <AppCta class="btn btn--primary btn--lg" position="hero">Start free trial</AppCta>
@@ -82,6 +82,13 @@ const path = '/tools/stamp-card-cost/';
     </div>
   </section>
 
+  <p class="container" style="margin: 0 auto 2rem; text-align:center;">
+    <a href="/blog/how-many-stamps-for-a-free-coffee/" style="color:var(--cyan-400); font-weight:600;">How many stamps for a free coffee →</a>
+    {' · '}
+    <a href="/cafe-loyalty-app/" style="color:var(--cyan-400); font-weight:600;">Cafe loyalty app →</a>
+    {' · '}
+    <a href="/pricing/" style="color:var(--cyan-400); font-weight:600;">Pricing →</a>
+  </p>
   <Footer />
   <script is:inline src="/js/stamp-cost.js" defer></script>
 </BaseLayout>

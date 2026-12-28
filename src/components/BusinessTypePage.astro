@@ -54,6 +54,20 @@ const sections = [
     </div>
   </section>
 
+  {page.relatedLinks && page.relatedLinks.length > 0 && (
+    <section class="section section--sm">
+      <div class="container">
+        <p>
+          {page.relatedLinks.map((link, i) => (
+            <>
+              {i > 0 && ' · '}
+              <a href={link.href} style="color:var(--cyan-400); font-weight:600;">{link.label} →</a>
+            </>
+          ))}
+        </p>
+      </div>
+    </section>
+  )}
   <FAQSection faqs={page.faqs} title="Owner questions" />
   <InternalLinks />
 

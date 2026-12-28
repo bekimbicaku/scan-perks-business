@@ -47,6 +47,16 @@ const showHowMedia = pageId === 'how-it-works';
           <p class="feature-card__desc" style="margin-top:0.5rem;">{s.body}</p>
         </div>
       ))}
+      {content.relatedLinks && content.relatedLinks.length > 0 && (
+        <p style="margin-top:0.5rem;">
+          {content.relatedLinks.map((link, i) => (
+            <>
+              {i > 0 && ' · '}
+              <a href={link.href} style="color:var(--cyan-400); font-weight:600;">{link.label} →</a>
+            </>
+          ))}
+        </p>
+      )}
     </div>
   </section>
 

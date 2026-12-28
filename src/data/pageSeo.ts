@@ -11,14 +11,14 @@ export const featuresSeo = {
   heroDesc:
     'QR stamps, push offers, visit analytics, and print-ready posters. No POS. Setup in about 5 minutes — then open the app and go live.',
   directAnswer:
-    'Scan Perks includes a counter QR, digital stamp cards, push offers, happy-hour double stamps, birthday treats, and visit analytics. It needs no POS or extra hardware, and setup takes about 5 minutes. Customers collect stamps in the installed Scan Perks app; owners use the web dashboard.',
+    'Scan Perks includes a counter QR, digital stamp cards, push offers, happy-hour offers, birthday treats, and visit analytics. It needs no POS or extra hardware, and setup takes about 5 minutes. Customers collect stamps in the installed Scan Perks app, at most one stamp per customer per venue per day. Owners use the web dashboard.',
 };
 
 export const pricingSeo = {
-  title: `Pricing: ${phrases.en.starterPerMo} QR Stamp Card, ${phrases.en.trialShort}`,
+  title: `Scan Perks Pricing: ${phrases.en.starterPerMo} Stamp Card, ${phrases.en.trialShort}`,
   description:
-    `Starter ${phrases.en.starterPerMo} (${phrases.en.scansSlash}), Growth ${phrases.en.growthPerMo} (${phrases.en.unlimitedScans}). ${phrases.en.trial}, ${phrases.en.noCard}. No POS. One venue per login. USD billing. Cancel anytime.`,
-  h1: 'Scan Perks pricing for cafes, pubs and bars',
+    `Scan Perks pricing for owners: Starter ${phrases.en.starterPerMo} (${phrases.en.scansSlash}), Growth ${phrases.en.growthPerMo} (${phrases.en.unlimitedScans}). ${phrases.en.trial}, ${phrases.en.noCard}. No POS. USD billing.`,
+  h1: `Scan Perks pricing: ${phrases.en.starterPerMo} or ${phrases.en.growthPerMo}`,
   heroSeoLine:
     `Starter ${phrases.en.starterPerMo} (${phrases.en.scans}) or Growth ${phrases.en.growthPerMo} (${phrases.en.unlimitedScans}) after a ${phrases.en.trialShort} with ${phrases.en.noCard}.`,
   directAnswer:

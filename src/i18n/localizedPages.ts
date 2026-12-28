@@ -19,6 +19,7 @@ export interface LocalizedPageContent {
   sections: { heading: string; body: string }[];
   faqs: LocalizedFaq[];
   keywords: string[];
+  relatedLinks?: { href: string; label: string }[];
 }
 
 export interface LocalizedPageDef {
@@ -84,18 +85,18 @@ export const localizedPages: LocalizedPageDef[] = [
     },
     de: {
       slug: '',
-      metaTitle: 'Scan Perks — QR-Stempelkarte für Cafés und Bars',
+      metaTitle: 'Scan Perks Übersicht: QR-Stempelkarte für Betriebe',
       description:
-        `Scan Perks ist die QR-Stempelkarte für unabhängige Cafés, Bars und Pubs. ${phrases.de.trialDays} testen (${phrases.de.noCard}), Starter ${phrases.de.starterPerMonth} (${phrases.de.scans}).`,
-      h1: 'QR-Stempelkarte für Cafés, Pubs und Bars',
-      heroLine: `Treueprogramm Cafés & Bars — Starter ${phrases.de.starterPerMonth} (${phrases.de.scans}), ${phrases.de.trialDays} testen (${phrases.de.noCard}).`,
+        `Scan Perks ist die Markenübersicht zur QR-Stempelkarte für unabhängige Betriebe. ${phrases.de.trialDays} testen (${phrases.de.noCard}), Starter ${phrases.de.starterPerMonth} (${phrases.de.scans}).`,
+      h1: 'Scan Perks: QR-Stempelkarte für unabhängige Betriebe',
+      heroLine: `Markenübersicht für Inhaber — Starter ${phrases.de.starterPerMonth} (${phrases.de.scans}), ${phrases.de.trialDays} testen (${phrases.de.noCard}). Café-, Bar- und QR-Seiten stehen darunter.`,
       directAnswer:
-        `Scan Perks ist eine QR-Stempelkarte für unabhängige Cafés, Bars und Restaurants. Gäste sammeln Stempel in der kostenlosen Scan-Perks-App (iOS/Android); Betreiber verwalten alles unter app.scan-perks.com ab ${phrases.de.starterPerMonth} — ohne Kassensystem und 1 Standort pro Login.`,
-      bullets: ['Treueprogramm Cafés', 'Stempel in der App', '1 Standort pro Login', `Ab ${phrases.de.starterPerMonth}`],
+        `Scan Perks ist eine QR-Stempelkarte für unabhängige Betriebe. Gäste sammeln Stempel in der kostenlosen Scan-Perks-App (iOS/Android); Betreiber verwalten alles unter app.scan-perks.com ab ${phrases.de.starterPerMonth} — ohne Kassensystem und 1 Standort pro Login. Café-Suchen gehören auf /de/treueprogramm-cafes/, Pub- und Bar-Suchen auf /de/treueprogramm-bars/, allgemeine QR- und Stempel-Suchen auf /de/qr-treueprogramm/.`,
+      bullets: ['Markenübersicht', 'Stempel in der App', '1 Standort pro Login', `Ab ${phrases.de.starterPerMonth}`],
       sections: [
         {
-          heading: 'Treueprogramm Cafés — Ablauf an der Theke',
-          body: 'Du druckst einen QR-Code für die Theke und legst fest, ab wie vielen Stempeln es ein Gratisgetränk gibt (z. B. 8 Stempel). Gäste scannen in der kostenlosen Scan-Perks-App; die Handykamera allein öffnet nur die Standort-Seite mit App-Link ohne Stempel. Maximal 1 Scan pro Gast und Tag.',
+          heading: 'Welche Seite welche Suche bedient',
+          body: 'Diese Startseite ist die Übersicht zu Scan Perks. Treueprogramm für Cafés: /de/treueprogramm-cafes/. Pub-Treueprogramm und Bar-Treueprogramm: /de/treueprogramm-bars/. QR-Treueprogramm und Stempelkarte: /de/qr-treueprogramm/.',
         },
         {
           heading: 'Feste monatliche Preise ohne Enterprise-Vertrag',
@@ -104,9 +105,9 @@ export const localizedPages: LocalizedPageDef[] = [
       ],
       faqs: [
         {
-          question: 'Was ist ein digitales Treueprogramm für Cafés?',
+          question: 'Was ist Scan Perks?',
           answer:
-            `Ein System, das Stammgäste mit Stempeln und Gratisgetränken belohnt. Scan Perks digitalisiert das per Theken-QR — ${phrases.de.starterPerMonth}, ohne POS-Integration.`,
+            `Scan Perks ist eine QR-Stempelkarte für unabhängige Betriebe. Gäste sammeln Stempel in der App, Inhaber verwalten den Standort im Browser. ${phrases.de.starterPerMonth}, ohne POS-Integration. Café-Details: /de/treueprogramm-cafes/.`,
         },
         {
           question: 'Müssen Gäste für Scan Perks eine App installieren?',
@@ -114,7 +115,13 @@ export const localizedPages: LocalizedPageDef[] = [
             'Ja, die kostenlose Scan-Perks-App für iPhone oder Android. Nur in der installierten App werden Stempel gutgeschrieben; über die App kannst du auch Push-Angebote senden.',
         },
       ],
-      keywords: ['Treueprogramm Cafés', 'QR-Stempelkarte Café', 'Treueprogramm für Cafés'],
+      keywords: ['Scan Perks', 'QR-Stempelkarte', 'Scan Perks Übersicht'],
+      relatedLinks: [
+        { href: '/de/treueprogramm-cafes/', label: 'Treueprogramm für Cafés' },
+        { href: '/de/treueprogramm-bars/', label: 'Pub-Treueprogramm und Bar-Treueprogramm' },
+        { href: '/de/qr-treueprogramm/', label: 'QR-Treueprogramm' },
+        { href: '/de/scanbucks/', label: 'Scanbucks' },
+      ],
     },
     fr: {
       slug: '',

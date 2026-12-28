@@ -173,8 +173,8 @@ export const longtailArticles: BlogArticle[] = [
   {
     slug: 'how-many-stamps-for-a-free-coffee',
     title: 'How Many Stamps Should a Free Coffee Take?',
-    metaTitle: 'How Many Stamps for a Free Coffee? Worked Examples',
-    description: `Pick the stamp count from how often your regulars visit. Weeks-to-reward table, what the free coffee costs you, and how Scan Perks counts one stamp a day.`,
+    metaTitle: 'How Many Stamps for a Free Coffee? 6–10 Stamp Guide',
+    description: `How many stamps for a free coffee: 6, 8 or 10 from how often regulars visit. Weeks-to-reward table and cost. Scan Perks: one stamp a day, ${p.trial}.`,
     keywords: ['how many stamps for a free coffee', 'coffee loyalty card how many stamps', 'stamp card reward math'],
     publishedAt: '2026-11-28',
     answer: `Use 6 stamps for weekly regulars, 8 for two or three visits a week, and 10 only for near-daily visitors. Divide stamps by visits per week to get the wait: 8 stamps at 2 visits a week is 4 weeks. Past about 8 weeks, many customers forget the card. Scan Perks gives at most one stamp per venue per day.`,
@@ -250,9 +250,9 @@ export const longtailArticles: BlogArticle[] = [
 
   {
     slug: 'pub-loyalty-scheme-ideas',
-    title: 'Pub Loyalty Scheme Ideas for Quiet Midweek Nights',
-    metaTitle: 'Pub Loyalty Scheme Ideas for Quiet Midweek Nights',
-    description: `UK pub loyalty ideas for quiet Tuesdays: pint stamp cards, quiz nights, food rewards. One stamp per visit, no POS. ${p.trial}, then ${p.starterPerMo}. Billed USD.`,
+    title: 'Pub Loyalty Scheme Ideas for UK Pubs',
+    metaTitle: 'UK Quiet-Night Pub Loyalty Scheme Ideas | Scan Perks',
+    description: `Pub loyalty scheme ideas for UK pubs: stamp the visit, not the round. Quiz nights, food rewards, one stamp a day. ${p.trial}, then ${p.starterPerMo}.`,
     keywords: ['pub loyalty scheme ideas', 'pub loyalty ideas', 'pub rewards ideas', 'loyalty scheme for pubs'],
     publishedAt: '2026-11-28',
     updatedAt: '2026-12-20',

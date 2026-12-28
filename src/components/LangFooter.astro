@@ -15,7 +15,7 @@ const t = ui[locale];
 const home = getPageDef('home')!;
 
 const moneyLinks = allLocalizedPageDefs
-  .filter((p) => ['cafe-loyalty', 'pub-loyalty', 'qr-loyalty', 'bakery', 'pizza', 'dessert', 'bubble-tea', 'ice-cream'].includes(p.id))
+  .filter((p) => ['cafe-loyalty', 'pub-loyalty', 'qr-loyalty', 'bakery', 'pizza', 'dessert', 'bubble-tea', 'ice-cream', 'juice-bar', 'restaurants'].includes(p.id))
   .map((p) => ({
     href: pageHref(p, locale),
     label: p.content[locale].h1.length > 40 ? p.content[locale].h1.slice(0, 38) + '…' : p.content[locale].h1,
@@ -88,6 +88,7 @@ const moneyLinks = allLocalizedPageDefs
               <li><a href="/impressum/">Impressum</a></li>
               <li><a href={pageHref(getPageDef('faq')!, locale)}>{t.nav.faq}</a></li>
               <li><a href={pageHref(getPageDef('how-it-works')!, locale)}>{t.nav.how}</a></li>
+              <li><a href={pageHref(getPageDef('scanbucks')!, locale)}>Scanbucks</a></li>
             </>
           )}
           <li><a href={G2_LISTING.profileUrl} rel="noopener noreferrer" target="_blank">{t.cta.leaveReview}</a></li>

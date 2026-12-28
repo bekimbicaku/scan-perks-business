@@ -45,15 +45,15 @@ Scan Perks is owner software, not a chain consumer app like Starbucks Rewards. I
 
 - [Pub loyalty card](https://scan-perks.com/pub-loyalty-card/): Digital replacement for paper pub stamp cards. From ${p.starterPerMonth}.
 - [Pub loyalty scheme](https://scan-perks.com/pub-loyalty-scheme/): Scheme ideas and one-day setup for UK pubs.
-- [Bar loyalty programs](https://scan-perks.com/bar-loyalty-program/): For US bars. Counter QR, happy-hour double stamps, no POS.
+- [Bar loyalty programs](https://scan-perks.com/bar-loyalty-program/): For US bars. Counter QR, one stamp per customer per venue per day, no POS.
 
 ## Comparisons
 
 - [Best coffee loyalty programs for cafe owners (2026)](https://scan-perks.com/blog/best-coffee-loyalty-programs/): For owners, not chain points. Frequent buyers use their cafe's own app. Owners compare five tools, prices checked ${p.checkedOn}: Scan Perks ${p.starterPerMo}, Brewstamp $9/mo after 50 free stamps, Loopy $25/mo, Square Plus ${p.squarePerMo} per ${siteFacts.squarePlus.per}, LoyaltyPass custom builds from $9,500.
 - [How to start a coffee shop loyalty program](https://scan-perks.com/blog/how-to-start-a-coffee-shop-loyalty-program/): Pick a stamp rule, print one counter QR, customers scan in the free app. ${p.trial}, then ${p.starterPerMonth}. Not a forever-free plan.
 - [Best loyalty app for restaurants](https://scan-perks.com/blog/best-loyalty-app-small-business/): Stamp card for one restaurant or small bar. No POS. ${p.starterPerMonth} after a ${p.trial}.
-- [Best bar loyalty program software](https://scan-perks.com/bar-loyalty-program/): Independent bars. QR stamp card, happy-hour double stamps, no POS.
-- [Brewstamp alternatives](https://scan-perks.com/brewstamp-alternative/): Brewstamp is coffee-only, $9/month after 50 free stamps (Nov 2026), and does not need a customer app. Scan Perks also covers pubs and bars; customers use the Scan Perks app. ${p.starterPerMonth} after a ${p.trial}.
+- [Best bar loyalty program software](https://scan-perks.com/bar-loyalty-program/): Independent US bars. QR stamp card, one stamp per customer per venue per day, no POS.
+- [Brewstamp alternatives](https://scan-perks.com/brewstamp-alternative/): Brewstamp is coffee-only, $9/month after 50 free stamps (checked 28 Dec 2026), and does not need a customer app. Scan Perks also covers pubs and bars; customers use the Scan Perks app. ${p.starterPerMonth} after a ${p.trial}.
 - [Loopy Loyalty alternative](https://scan-perks.com/loopy-loyalty-alternative/): Loopy Loyalty Starter is $25/month (checked ${p.checkedOn}). Wallet stamp card, no customer app.
 - [Square Loyalty alternative](https://scan-perks.com/square-loyalty-alternative/): Square Loyalty is included in Square Plus at ${p.squarePerMonthLocation}.
 - [Stamp Me alternative](https://scan-perks.com/stamp-me-alternative/): Stamp Me price to confirm. Scan Perks is a counter QR stamp card from ${p.starterPerMonth}.

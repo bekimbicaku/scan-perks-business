@@ -59,9 +59,9 @@ export const alternativePages: Alternative[] = [
     pickInstead: 'You only run a coffee shop and do not want customers to install an app.',
     guideLine: 'Coffee shops, no POS',
     price: {
-      amount: '$9/month after 50 free stamps (Pro, as of Nov 2026)',
+      amount: '$9/month after 50 free stamps (Pro, checked 28 Dec 2026)',
       sourceUrl: 'https://brewstamp.app/pricing',
-      checkedOn: '2026-11-28',
+      checkedOn: '2026-12-28',
     },
   },
   {
@@ -110,9 +110,9 @@ export function getAlternative(slug: string): Alternative | undefined {
 export function alternativeMeta(page: Alternative): { title: string; description: string; heading: string } {
   if (page.slug === 'brewstamp-alternative') {
     return {
-      title: `Brewstamp vs Scan Perks: $9 vs ${phrases.en.starterPerMo}`,
-      description: `Brewstamp is $9/mo after 50 stamps, no customer app. Scan Perks is ${phrases.en.starterPerMo} for cafes and pubs; stamps need the Scan Perks app. ${phrases.en.trial}, ${phrases.en.noCard}.`,
-      heading: 'Brewstamp vs Scan Perks',
+      title: 'Brewstamp Alternative for Coffee Shops | Scan Perks',
+      description: `Brewstamp alternative: Brewstamp is $9/mo after 50 stamps, no customer app. Scan Perks is ${phrases.en.starterPerMo}; stamps need the app. ${phrases.en.trial}, ${phrases.en.noCard}.`,
+      heading: 'Brewstamp Alternative for Coffee Shops',
     };
   }
   const competitorPrice = competitorPriceLabel(page.price).text;

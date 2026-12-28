@@ -26,6 +26,9 @@ export interface BusinessType {
   limitBody: string;
   guideLine: string;
   faqs: { question: string; answer: string }[];
+  metaTitle?: string;
+  metaDescription?: string;
+  relatedLinks?: { href: string; label: string }[];
 }
 
 const perDay =
@@ -54,7 +57,12 @@ export const businessTypePages: BusinessType[] = [
   {
     slug: 'loyalty-program-for-barbers',
     name: 'Barbers',
-    heading: 'Loyalty Program for Barbers',
+    heading: 'Loyalty Program for Barbershops',
+    metaTitle: 'Best Loyalty Program App for a Barbershop | Scan Perks',
+    metaDescription: `Barbershop loyalty program app: QR by the chair, stamps in the installed Scan Perks app. ${phrases.en.trial}, ${phrases.en.noCard}, then ${phrases.en.starterPerMo}. No POS. USD.`,
+    relatedLinks: [
+      { href: '/loyalty-program-for-salons/', label: 'Loyalty program for hair and nail salons' },
+    ],
     qrPlace: 'by the chair or at the front desk',
     rewardExample: '8 haircuts, then one free cut',
     limitHeading: 'One stamp for the visit',
@@ -93,6 +101,11 @@ export const businessTypePages: BusinessType[] = [
     slug: 'loyalty-program-for-salons',
     name: 'Hair and nail salons',
     heading: 'Loyalty Program for Hair and Nail Salons',
+    metaTitle: 'Best Loyalty Program App for a Nail Salon | Scan Perks',
+    metaDescription: `Nail salon loyalty app: QR at reception, one stamp a visit, scanned in the free Scan Perks app. ${phrases.en.trial}, ${phrases.en.noCard}, then ${phrases.en.starterPerMo}. No POS.`,
+    relatedLinks: [
+      { href: '/loyalty-program-for-barbers/', label: 'Loyalty program for barbershops' },
+    ],
     qrPlace: 'at reception',
     rewardExample: '8 visits, then a free blow-dry or a free polish',
     limitHeading: 'One card for the whole shop',
@@ -171,6 +184,11 @@ export const businessTypePages: BusinessType[] = [
     slug: 'loyalty-program-for-ice-cream-shops',
     name: 'Ice cream shops',
     heading: 'Loyalty Program for Ice Cream Shops',
+    metaTitle: 'Ice Cream Shop Loyalty Program Setup Guide | Scan Perks',
+    metaDescription: `Ice cream shop loyalty setup: counter QR, one stamp a visit, reward you set. Customers use the installed Scan Perks app. ${phrases.en.trial}, then ${phrases.en.starterPerMo}.`,
+    relatedLinks: [
+      { href: '/loyalty-program-for-juice-bars/', label: 'Loyalty program for juice bars' },
+    ],
     qrPlace: 'on the counter',
     rewardExample: '8 visits, then a free scoop',
     limitHeading: 'One stamp for the visit, not the scoop',
@@ -209,6 +227,10 @@ export const businessTypePages: BusinessType[] = [
     slug: 'loyalty-program-for-food-trucks',
     name: 'Food trucks',
     heading: 'Loyalty Program for Food Trucks',
+    relatedLinks: [
+      { href: '/restaurant-loyalty-program/', label: 'Restaurant loyalty program' },
+      { href: '/cafe-loyalty-app/', label: 'Cafe loyalty app' },
+    ],
     qrPlace: 'on the service window',
     rewardExample: '8 visits, then a free item you name',
     limitHeading: 'The QR rides on the truck',
@@ -261,8 +283,10 @@ export function getBusinessType(slug: string): BusinessType | undefined {
 
 export function businessTypeMeta(page: BusinessType): { title: string; description: string } {
   return {
-    title: `${page.heading} — ${phrases.en.starterPerMo}, No POS | Scan Perks`,
-    description: `${page.name} stamp card: one QR ${page.qrPlace}, scanned in the Scan Perks app. ${phrases.en.trial}, then ${phrases.en.starterPerMo}. No POS.`,
+    title: page.metaTitle ?? `${page.heading} — ${phrases.en.starterPerMo}, No POS | Scan Perks`,
+    description:
+      page.metaDescription ??
+      `${page.name} stamp card: one QR ${page.qrPlace}, scanned in the Scan Perks app. ${phrases.en.trial}, then ${phrases.en.starterPerMo}. No POS.`,
   };
 }
 

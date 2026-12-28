@@ -113,6 +113,21 @@ const how = getPageDef('how-it-works')!;
     </div>
   </section>
 
+  {content.relatedLinks && content.relatedLinks.length > 0 && (
+    <section class="section section--sm">
+      <div class="container">
+        <p>
+          {content.relatedLinks.map((link, i) => (
+            <>
+              {i > 0 && ' · '}
+              <a href={link.href}>{link.label}</a>
+            </>
+          ))}
+        </p>
+      </div>
+    </section>
+  )}
+
   {content.faqs.length > 0 && <FAQSection faqs={content.faqs} locale={lang} />}
 
   <CTASection title={content.h1} description={content.heroLine}>
