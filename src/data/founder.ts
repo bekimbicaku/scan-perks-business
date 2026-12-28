@@ -1,6 +1,6 @@
 import { SITE } from './content';
 
-/** Machine-readable founder identity (schema, llms.txt, humans.txt) — not shown in public UI. */
+/** Founder identity for schema, llms.txt, humans.txt, and the About page. */
 export const FOUNDER = {
   name: 'Bekim Biçaku',
   alternateName: ['Bekim Bicaku', 'Bekim Biçaku'],
