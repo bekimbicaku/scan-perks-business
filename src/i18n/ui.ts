@@ -87,7 +87,7 @@ export const ui: Record<Locale, UiStrings> = {
       blog: 'Blog',
       about: 'Nosotros',
       contact: 'Contacto',
-      getStarted: 'Abrir app',
+      getStarted: 'Probar gratis',
     },
     footer: {
       tagline: `Fidelización QR para cafeterías, bares y restaurantes — desde ${phrases.es.starterPerMonth}.`,
@@ -96,7 +96,7 @@ export const ui: Record<Locale, UiStrings> = {
       company: 'Empresa',
       language: 'Idioma',
     },
-    cta: { startTrial: 'Abrir app — prueba gratis', viewPricing: 'Ver precios', leaveReview: 'Dejar reseña en G2 →' },
+    cta: { startTrial: `Probar ${phrases.es.trialDays} gratis`, viewPricing: 'Ver precios', leaveReview: 'Dejar reseña en G2 →' },
     common: {
       quickAnswer: 'Respuesta directa',
       alsoSee: 'Ver también',
@@ -138,7 +138,7 @@ export const ui: Record<Locale, UiStrings> = {
       blog: 'Blog',
       about: 'Über uns',
       contact: 'Kontakt',
-      getStarted: 'App öffnen',
+      getStarted: 'Kostenlos testen',
     },
     footer: {
       tagline: `QR-Treueprogramm für Cafés, Bars & Restaurants — ab ${phrases.de.starterPerMonth}.`,
@@ -147,7 +147,7 @@ export const ui: Record<Locale, UiStrings> = {
       company: 'Unternehmen',
       language: 'Sprache',
     },
-    cta: { startTrial: `App öffnen — ${phrases.de.trialDays} gratis`, viewPricing: 'Preise ansehen', leaveReview: 'G2-Bewertung schreiben →' },
+    cta: { startTrial: `${phrases.de.trialDays} gratis testen`, viewPricing: 'Preise ansehen', leaveReview: 'G2-Bewertung schreiben →' },
     common: {
       quickAnswer: 'Kurze Antwort',
       alsoSee: 'Siehe auch',
@@ -189,7 +189,7 @@ export const ui: Record<Locale, UiStrings> = {
       blog: 'Blog',
       about: 'À propos',
       contact: 'Contact',
-      getStarted: 'Ouvrir l’app',
+      getStarted: 'Essai gratuit',
     },
     footer: {
       tagline: `Fidélité QR pour cafés, bars et restaurants — dès ${phrases.fr.starterPerMonth}.`,
@@ -198,7 +198,7 @@ export const ui: Record<Locale, UiStrings> = {
       company: 'Entreprise',
       language: 'Langue',
     },
-    cta: { startTrial: 'Ouvrir l’app — essai gratuit', viewPricing: 'Voir les tarifs', leaveReview: 'Laisser un avis G2 →' },
+    cta: { startTrial: `Essai ${phrases.fr.trialDays} gratuit`, viewPricing: 'Voir les tarifs', leaveReview: 'Laisser un avis G2 →' },
     common: {
       quickAnswer: 'Réponse directe',
       alsoSee: 'Voir aussi',
@@ -240,7 +240,7 @@ export const ui: Record<Locale, UiStrings> = {
       blog: 'Blog',
       about: 'Chi siamo',
       contact: 'Contatti',
-      getStarted: 'Apri app',
+      getStarted: 'Prova gratis',
     },
     footer: {
       tagline: `Loyalty QR per caffè, bar e ristoranti — da ${phrases.it.starterPerMonth}.`,
@@ -249,7 +249,7 @@ export const ui: Record<Locale, UiStrings> = {
       company: 'Azienda',
       language: 'Lingua',
     },
-    cta: { startTrial: 'Apri app — prova gratis', viewPricing: 'Vedi prezzi', leaveReview: 'Lascia una recensione G2 →' },
+    cta: { startTrial: `Prova ${phrases.it.trialDays} gratis`, viewPricing: 'Vedi prezzi', leaveReview: 'Lascia una recensione G2 →' },
     common: {
       quickAnswer: 'Risposta diretta',
       alsoSee: 'Vedi anche',

@@ -12,11 +12,10 @@ import StepList from '../../components/StepList.astro';
 import Step from '../../components/Step.astro';
 import CTASection from '../../components/CTASection.astro';
 import FAQSection from '../../components/FAQSection.astro';
+import AnswerFirst from '../../components/AnswerFirst.astro';
 import type { Locale } from '../../i18n/config';
 import { ui } from '../../i18n/ui';
 import { getPageDef, pageHref, getHreflangLinks } from '../../i18n/pages';
-import { G2_LISTING } from '../../data/g2AndOutreach';
-import { SITE } from '../../data/content';
 import { promoVideos } from '../../data/videos';
 import { homeGuideScreenIds } from '../../data/guideScreens';
 import { buildVideoSchema } from '../../seo/schema';
@@ -30,7 +29,6 @@ const home = getPageDef('home')!;
 const content = home.content[lang];
 const t = ui[lang];
 const path = pageHref(home, lang);
-const g2Url = G2_LISTING.profileUrl || SITE.social.g2;
 
 const cafe = getPageDef('cafe-loyalty')!;
 const pub = getPageDef('pub-loyalty')!;
@@ -63,18 +61,19 @@ const how = getPageDef('how-it-works')!;
       </p>
       <div class="hero__actions">
         <AppCta class="btn btn--primary btn--lg">{t.cta.startTrial}</AppCta>
-        <a href={g2Url} class="btn btn--glass btn--lg" rel="noopener noreferrer" target="_blank">
-          {t.cta.leaveReview}
-        </a>
-      </div>
-      <div class="hero__store-row">
-        <StoreBadges showHint={false} centered={false} locale={lang} />
+        <a href={pageHref(how, lang)} class="btn btn--glass btn--lg">{t.nav.how}</a>
       </div>
     </div>
     <div class="hero__visual">
       <ScanDemo locale={lang} />
     </div>
   </Hero>
+
+  <section class="section section--sm">
+    <div class="container">
+      <AnswerFirst answer={content.directAnswer} label={t.common.quickAnswer} />
+    </div>
+  </section>
 
   <section class="section section--sm">
     <div class="container">
@@ -85,12 +84,25 @@ const how = getPageDef('how-it-works')!;
         <Step n={2} title={t.nav.how} description={t.home.stepHowDesc}>
           <a href={pageHref(how, lang)} class="btn btn--glass">{t.nav.how}</a>
         </Step>
-        <Step n={3} title="G2" description={t.cta.leaveReview}>
-          <a href={g2Url} class="btn btn--glass" rel="noopener noreferrer" target="_blank">{t.cta.leaveReview}</a>
+        <Step n={3} title={t.nav.pricing} description={t.cta.viewPricing}>
+          <a href={pageHref(pricing, lang)} class="btn btn--glass">{t.cta.viewPricing}</a>
         </Step>
       </StepList>
     </div>
   </section>
+
+  {content.sections.length > 0 && (
+    <section class="section section--sm">
+      <div class="container">
+        {content.sections.map((s) => (
+          <div class="glass-card reveal" style="margin-bottom:1.5rem;">
+            <h2 class="feature-card__title" style="font-size:1.25rem;">{s.heading}</h2>
+            <p class="feature-card__desc" style="margin-top:0.5rem;">{s.body}</p>
+          </div>
+        ))}
+      </div>
+    </section>
+  )}
 
   <GuideScreens
     ids={homeGuideScreenIds}
@@ -130,23 +142,25 @@ const how = getPageDef('how-it-works')!;
 
   {content.faqs.length > 0 && <FAQSection faqs={content.faqs} locale={lang} />}
 
+  <section class="section section--sm">
+    <div class="container reveal">
+      <StoreBadges showHint={false} locale={lang} />
+    </div>
+  </section>
+
   <CTASection title={content.h1} description={content.heroLine}>
     <AppCta class="btn btn--primary btn--lg">{t.cta.startTrial}</AppCta>
-    <a href={g2Url} class="btn btn--glass btn--lg" rel="noopener noreferrer" target="_blank">{t.cta.leaveReview}</a>
+    <a href={pageHref(pricing, lang)} class="btn btn--glass btn--lg">{t.cta.viewPricing}</a>
   </CTASection>
+
+  <div class="trial-bar">
+    <AppCta class="btn btn--primary btn--lg" position="sticky">{t.cta.startTrial}</AppCta>
+  </div>
 
   <LangFooter locale={lang} />
 </BaseLayout>
 
 <style>
-  .hero__store-row {
-    margin-top: var(--space-5);
-  }
-
-  .hero__store-row :global(.store-badges) {
-    justify-content: flex-start;
-  }
-
   .venue-cta {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
@@ -180,8 +194,35 @@ const how = getPageDef('how-it-works')!;
     color: var(--color-accent);
   }
 
+  .trial-bar {
+    display: none;
+  }
+
   @media (max-width: 900px) {
     .venue-cta { grid-template-columns: 1fr 1fr; }
-    .hero__store-row :global(.store-badges) { justify-content: center; }
+  }
+
+  @media (max-width: 768px) {
+    .trial-bar {
+      display: flex;
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 1001;
+      justify-content: center;
+      padding: 0.75rem 1rem calc(0.75rem + env(safe-area-inset-bottom));
+      background: rgba(2, 6, 23, 0.94);
+      border-top: 1px solid var(--glass-border);
+    }
+
+    .trial-bar :global(.btn) {
+      width: 100%;
+      max-width: 28rem;
+    }
+
+    :global(.footer) {
+      padding-bottom: calc(5.5rem + env(safe-area-inset-bottom));
+    }
   }
 </style>

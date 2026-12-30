@@ -6,6 +6,7 @@ import FAQSection from '../../components/FAQSection.astro';
 import AppCta from '../../components/AppCta.astro';
 import InternalLinks from '../../components/InternalLinks.astro';
 import ClaimBlock from '../../components/ClaimBlock.astro';
+import CTASection from '../../components/CTASection.astro';
 import AnswerFirst from '../../components/AnswerFirst.astro';
 import ComparisonTableGeo from '../../components/ComparisonTableGeo.astro';
 import Hero from '../../components/Hero.astro';
@@ -35,7 +36,7 @@ import { phrases, siteFacts } from '../../data/site-facts';
     <p class="page-hero__seo-line">{pricingSeo.heroSeoLine}</p>
     <div class="hero__actions hero__actions--center">
       <AppCta class="btn btn--primary btn--lg" position="hero">Start free trial</AppCta>
-      <a href="/cafe-loyalty-app/" class="btn btn--glass btn--lg">Cafe Loyalty App</a>
+      <a href="/how-it-works/" class="btn btn--glass btn--lg">See how it works</a>
     </div>
     <p class="page-hero__note">
       Owners: web dashboard at app.scan-perks.com · No POS · Cancel anytime
@@ -89,5 +90,11 @@ import { phrases, siteFacts } from '../../data/site-facts';
   <ClaimBlock keys={['pricing', 'trial', 'oneVenue']} title="Scan Perks pricing in three facts" />
 
   <FAQSection faqs={pricingFaqs} title="Pricing FAQ" />
+  <CTASection
+    title="Start the free trial"
+    description={`${phrases.en.trial} with ${phrases.en.noCard}. Then Starter ${phrases.en.starterPerMo} or Growth ${phrases.en.growthPerMo}.`}
+  >
+    <AppCta class="btn btn--primary btn--lg" position="bottom">Start free trial</AppCta>
+  </CTASection>
   <Footer />
 </BaseLayout>

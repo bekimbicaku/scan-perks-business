@@ -5,11 +5,13 @@ interface Props {
   class?: string;
   /** Button position, sent as utm_content. */
   position?: string;
+  /** Owner trial goes to /business/start. Customer app stays on the app home. */
+  intent?: 'owner' | 'customer';
 }
 
-const { class: className = 'btn btn--primary', position = 'cta' } = Astro.props;
+const { class: className = 'btn btn--primary', position = 'cta', intent = 'owner' } = Astro.props;
 const label = (await Astro.slots.render('default')).replace(/\s+/g, ' ').trim();
-const appPath = label === 'Start free trial' ? '/business/start' : '/';
+const appPath = intent === 'customer' ? '/' : '/business/start';
 const href = appSignupUrl(Astro.url.pathname, position, appPath);
 ---
 
